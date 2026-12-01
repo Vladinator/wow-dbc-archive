@@ -546,19 +546,54 @@ transFront = transFront +
 	(sin((rand3 * 1000) + (time * 300)) + cos((rand2 * 1000) + (time * 100))) * magnitude
 
 speedScalar = 1 - (progress * .5)",0,0
-5216,Arcane Wrath bottom spin,"local modelRoll = 0
-local modelPitch = 180
-local modelYaw = 180
+5216,Arcane Wrath bottom spin,"local turns = 2
+local startRadius = 0.65
+local endRadius = 0.02
 
+-- Second missile starts 180 degrees opposite
+local missileOffset = (missileIndex % 2) * 180
 
-modelRoll = (time * 200)
+-- Both follow the same spiral direction
+transAngle = missileOffset + (progress * turns * 360)
 
-speedScalar = 0.2 + 2 * (progress ^ 1.2)",0,1
-5217,Arcane Wrath spin,"local modelRoll = 0
+-- Start tight and narrow further into the target
+transMag = startRadius + ((endRadius - startRadius) * (progress ^ 0.8))
 
+transFront = 0
 
-modelRoll = time * 200
+-- Slow, accelerating travel
+speedScalar = 0.12 + (1.25 * (progress ^ 1.4))
 
-speedScalar = 0.2 + 2 * (progress ^ 1.2)",0,1
-5218,"Accelerated Missile (Slower, then Really Fast)","
-speedScalar = 0.2 + 2 * (progress ^ 1.2)",0,1
+modelRoll = time * 250",0,4
+5217,Arcane Wrath spin,"local turns = 2
+local startRadius = 0.45
+
+local p = math.max(0, math.min(progress, 1))
+local missileOffset = (missileIndex % 4) * 90
+
+transAngle = missileOffset + (p * turns * 360)
+transMag = startRadius * ((1 - p) ^ 1.25)
+transFront = 0
+
+speedScalar = 0.8
+modelRoll = time * 250",0,4
+5218,"Accelerated Missile (Slower, then Really Fast)","transAngle = 0
+transMag = 0
+transFront = 0
+
+speedScalar = 0.8
+modelRoll = time * 250",0,1
+5220,Frost Blast Spiral,"	local turns = 2.5
+	local startRadius = 0.1
+	local endRadius = 0.2
+	local spiralLength = 2
+	local startOffset = 0.5
+
+	local pathProgress = startOffset + (progress * (1 - startOffset))
+	local angleOffset = (missileIndex % 4) * 90
+
+	transAngle = angleOffset + (pathProgress * turns * 360)
+
+	transMag = startRadius + ((endRadius - startRadius) * pathProgress)
+
+	transFront = -spiralLength * (1 - pathProgress)",0,4

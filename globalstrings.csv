@@ -9122,7 +9122,7 @@ ID,BaseTag,TagText_lang,Flags
 21008,QUEST_SPELL_NEEDED,Learn Spell: %s,1
 21009,MANA_COMBAT_REGEN_TOOLTIP,%s mana regenerated every 5 seconds while in combat.,1
 21010,STAT_SPELLPOWER,Spell Damage,1
-21011,STAT_SPELLPOWER_TOOLTIP,Increases the damage of your |cFFFFFFFFSpells|r by up to %d\n\nIncreased by |cFFFFFFFFSpell Damage|r and |cFFFFFFFFSpell Power|r\n\n|cffBCBCBCLonger cast times typically benefit more from Spell Damage\n\nSpell ranks far below your current level benefit less from Spell Damage and trigger class abilities less often|r,1
+21011,STAT_SPELLPOWER_TOOLTIP,Increases the damage of your |cFFFFFFFFSpells|r by up to %d\n\nIncreased by |cFFFFFFFFSpell Damage|r and |cFFFFFFFFSpell Power|r\n\n|cffBCBCBCLonger cast times typically benefit more from Spell Damage\n\nSpell ranks far below your current level benefit less from Spell Damage|r,1
 21012,STATS_EXPAND_TOOLTIP,Show Character Information,1
 21013,STATS_COLLAPSE_TOOLTIP,Hide Character Information,1
 21014,PET_BONUS_TOOLTIP_WARLOCK_SPELLDMG,|cFFBCBCBC\nIncreases your pet's Attack Power by %d and Spell Damage by %d|r,1
@@ -9749,7 +9749,7 @@ ID,BaseTag,TagText_lang,Flags
 21682,STAT_SPELLDAMAGE,Spell Damage,1
 21683,STAT_SPELLDAMAGE_TOOLTIP,Increases the power of damaging spells.,1
 21684,STAT_SPELLHEALING,Spell Healing,1
-21685,STAT_SPELLHEALING_TOOLTIP,Increases the healing of your |cFFFFFFFFSpells|r by up to %d\n\nIncreased by |cFFFFFFFFSpell Healing|r and |cFFFFFFFFSpell Power|r\n\n|cffBCBCBCLonger cast times typically benefit more from Spell Healing\n\nSpell ranks far below your current level benefit less from Spell Healing and trigger class abilities less often|r,1
+21685,STAT_SPELLHEALING_TOOLTIP,Increases the healing of your |cFFFFFFFFSpells|r by up to %d\n\nIncreased by |cFFFFFFFFSpell Healing|r and |cFFFFFFFFSpell Power|r\n\n|cffBCBCBCLonger cast times typically benefit more from Spell Healing\n\nSpell ranks far below your current level benefit less from Spell Healing|r,1
 21686,PET_LEVEL_UP,%s has reached |cffFF4E00|Hlevelup:%d:LEVEL_UP_TYPE_PET:%s|h[Level %d]|h|r!,1
 21687,PET_LEVEL_UP_REACHED,%s Has Reached,1
 21688,PET_LEVEL_UP_TALENTPOINT_LINK,New |cffFF4E00|Hpettalentpane:|h[Pet Talent]|h|r Available!,1
@@ -13459,7 +13459,7 @@ You can find trainers for them in some settlements and cities.",1
 25751,ERR_LFG_NO_SPEC,You must choose a class specialization before starting this event,1
 25752,INSTANCE_UNAVAILABLE_OTHER_NO_SPEC,%s must choose a class specialization before entering this dungeon,1
 25753,INSTANCE_UNAVAILABLE_SELF_NO_SPEC,You must choose a class specialization before entering this dungeon,1
-25755,TOKEN_CURRENT_AUCTION_VALUE,Current Auction Value: |cffffffff%s|r|n(subject to change),1
+25755,TOKEN_CURRENT_AUCTION_VALUE,Current Auction Value: |cffffffff%s|r|n(subject to change),3
 25757,TOKEN_REDEEM_GAME_TIME_BUTTON_LABEL_MINUTES,2700 Minutes of Game Time,1
 25759,TOKEN_CONFIRM_GAME_TIME_DESCRIPTION_MINUTES,2700 minutes of game time will be added to your World of Warcraft account.  This game time is nonrefundable.,1
 25760,TOKEN_COMPLETE_GAME_TIME_DESCRIPTION_MINUTES,2700 minutes of game time will be added to your World of Warcraft account.  You will receive a confirmation email shortly.,1
@@ -14358,7 +14358,7 @@ You can find trainers for them in some settlements and cities.",1
 33804,ACCOUNT_REACTIVATE_OPTION_UNAVAILABLE,This game time option is not available at this time.,2
 33805,ACCOUNT_REACTIVATE_SUBSCRIPTION,Reactivate Subscription,2
 33806,ACCOUNT_REACTIVATE_SUCCESS,Account Reactivated!,2
-33807,ACCOUNT_REACTIVATE_TEXT,You must have an active subscription to play characters above level 10. \n\nWould you like to reactivate now and continue where you left off?,2
+33807,ACCOUNT_REACTIVATE_TEXT,You must have an active subscription to play characters above level 10. \n\nWould you like to activate now and continue where you left off?,2
 33808,ACCOUNT_REACTIVATE_TOKEN_ACCEPT,Use WoW Token,2
 33809,ACCOUNT_REACTIVATE_TOKEN_DESC,You have an unused WoW Token. You can use it now to add 30 days of game time.,2
 33811,ACCOUNT_REACTIVATE_TOKEN_TITLE,Reactivate Now with WoW Token,2
@@ -15041,7 +15041,7 @@ You can find trainers for them in some settlements and cities.",1
 34494,RACE_INFO_WORGEN,"The worgen were first unleashed upon the Eastern Kingdoms by Archmage Arugal during the Third War. Primarily used as a weapon against the Scourge, the beasts soon proved to be a burden greater than the humans of Lordaeron could bear. A mysterious curse began to spread among those who fought alongside the wolf-men, causing them to become worgen themselves.  The curse rapidly spread as it reached Gilneas, trapping its inhabitants behind the very walls built to protect them.  The survivors of the curse now seek to find a new fate for their people -- their destiny unwritten...",3
 34495,RACIAL_ABILITIES,Racial Abilities,2
 34496,RANDOMIZE,Randomize,2
-34497,REACTIVATE_ACCOUNT_NOW,Reactivate Now,2
+34497,REACTIVATE_ACCOUNT_NOW,Activate Now,2
 34498,REALMLIST_NOT_CONNECTED_TO_BATTLENET,You have been disconnected from Blizzard services. You need to log in again to change realms.,2
 34499,REALMLIST_NUMCHARACTERS_TOOLTIP,"All characters are displayed in your\ncharacter list, regardless of their realm.",2
 34500,REALMLIST_POPULATION_TOOLTIP,"""New Players"" realms will give you the best play experience.\n""Full"" realms are the most crowded, and you will often\nexperience a wait time to play.",2
@@ -15936,7 +15936,7 @@ You can find trainers for them in some settlements and cities.",1
 35489,BONUS_ROLL_REWARD_ARTIFACT_POWER,Artifact Power,1
 35490,SPELL_FAILED_GARRISON_FOLLOWER_MIN_ITEM_LEVEL,That follower's power level is too low for the power of this spell.,1
 35491,CHAR_CREATE_TIMEOUT,Character creation timed out.,2
-35492,CHAR_CREATE_THROTTLE,Creation of that type of character is currently throttled.,2
+35492,CHAR_CREATE_THROTTLE,Too many character creation attempts in a short period of time. Please close the client and try again in a few minutes.,2
 35494,TOKEN_CONSUMABLE_DESCRIPTION_30_DAYS_BALANCE,Use: Adds 30 days of game time to your World of Warcraft account or %s to your Blizzard Balance.,1
 35495,TUTORIAL_TOKEN_GAME_TIME_STEP_2_BALANCE,2. Redeem it for 30 days of game|ntime (or %s of Blizzard Balance).,1
 35496,TOKEN_COMPLETE_BALANCE_DESCRIPTION,%s will be added to your Blizzard Balance. You will receive a confirmation email shortly.,1
@@ -19012,18 +19012,18 @@ You can find trainers for them in some settlements and cities.",1
 42813,RENOWN_REWARD_CAPSTONE_TOOLTIP_DESC2,Rewards:,1
 42814,RENOWN_REWARD_TOOLTIP_REWARD_LINE,- %s,1
 42815,SOULBIND_DIALOG_MOVE_CONDUIT,"A Conduit can only be placed in one slot at a time, so it has been removed from its previous slot.",1
-42816,SUBSCRIPTION_INTERSTITIAL_SUBSCRIBE_FIRST_LINE,CONTINUE,1
-42817,SUBSCRIPTION_INTERSTITIAL_SUBSCRIBE_SECOND_LINE,YOUR,1
-42818,SUBSCRIPTION_INTERSTITIAL_SUBSCRIBE_THIRD_LINE,ADVENTURE,1
-42819,SUBSCRIPTION_INTERSTITIAL_SUBSCRIBE_BUTTON,SUBSCRIBE NOW,1
-42820,SUBSCRIPTION_INTERSTITIAL_UPGRADE_TITLE,SUBSCRIBE NOW,1
-42821,SUBSCRIPTION_INTERSTITIAL_UPGRADE_TITLE_SUBTEXT,Subscribe to continue your epic journey,1
-42822,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET1,PLAY TO LEVEL 60,1
-42823,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET2,EMBARK ON DARING ADVENTURES ACROSS AZEROTH AND BEYOND,1
-42824,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET3,"GET ACCESS TO WORLD OF WARCRAFT, INCLUDING WOW: FOREVER AND CLASSIC",1
-42825,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET4,AND MORE!,1
-42826,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET5,,1
-42827,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BUTTON,SUBSCRIBE NOW,1
+42816,SUBSCRIPTION_INTERSTITIAL_SUBSCRIBE_FIRST_LINE,CONTINUE,3
+42817,SUBSCRIPTION_INTERSTITIAL_SUBSCRIBE_SECOND_LINE,YOUR,3
+42818,SUBSCRIPTION_INTERSTITIAL_SUBSCRIBE_THIRD_LINE,ADVENTURE,3
+42819,SUBSCRIPTION_INTERSTITIAL_SUBSCRIBE_BUTTON,SUBSCRIBE NOW,3
+42820,SUBSCRIPTION_INTERSTITIAL_UPGRADE_TITLE,SUBSCRIBE NOW,3
+42821,SUBSCRIPTION_INTERSTITIAL_UPGRADE_TITLE_SUBTEXT,Subscribe to continue your epic journey,3
+42822,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET1,PLAY TO LEVEL 60,3
+42823,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET2,EMBARK ON DARING ADVENTURES ACROSS AZEROTH,3
+42824,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET3,"GET ACCESS TO WORLD OF WARCRAFT, INCLUDING WOW: FOREVER AND CLASSIC",3
+42825,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET4,,3
+42826,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BULLET5,,3
+42827,SUBSCRIPTION_INTERSTITIAL_UPGRADE_BUTTON,SUBSCRIBE NOW,3
 42828,NPEV2_CHAT_WELCOME_TO_CHANNEL_NEWCOMER1,|A:newplayerchat-chaticon-guide:0:0:0:0|a|cff81b558Guides|r are here to help if you have any questions.,1
 42829,NPEV2_CHAT_WELCOME_TO_CHANNEL_NEWCOMER2,"To chat, type |cff00ff00%s|r and your message.",1
 42830,SOULBIND_APPLY_CONDUITS_BUTTON,Apply Conduits,1
@@ -22078,11 +22078,11 @@ And spread his flame to all Azeroth.",1
 51555,WEEKLY_REWARDS_UNLOCK_REWARD,Unlock Reward,1
 51558,GREAT_VAULT_REWARDS_CURRENT_LEVEL_MYTHIC,The item level of this reward will be based on the lowest of your top %1$d runs this week (currently Mythic Level %2$d).,1
 51559,GREAT_VAULT_REWARDS_CURRENT_LEVEL_HEROIC,The item level of this reward will be based on the lowest of your top %1$d runs this week (currently Heroic).,1
-51560,QUEST_BG_DEFAULT,Default,1
-51561,QUEST_BG_LIGHT1,Brown,1
-51562,QUEST_BG_LIGHT2,White,1
-51563,QUEST_BG_DARK,Black,1
-51565,QUEST_BG_LIGHT3,Grey,1
+51560,QUEST_BG_DEFAULT,Default,3
+51561,QUEST_BG_LIGHT1,Brown,3
+51562,QUEST_BG_LIGHT2,White,3
+51563,QUEST_BG_DARK,Black,3
+51565,QUEST_BG_LIGHT3,Grey,3
 51566,GREAT_VAULT_REWARDS_HEROIC_IMPROVE,Complete %1$d dungeons on Mythic difficulty to improve your reward.,1
 51567,AUCTION_HOUSE_ITEM_QUANTITY_FORMAT,|cff808080x%s|r,1
 51568,SPELL_FAILED_CUSTOM_ERROR_860,You have not proven yourself to this spirit.,1
@@ -22707,10 +22707,10 @@ These restrictions can be removed at any time by talking to an in-game character
 52288,CURRENCY_TRANSFER_DISABLED_UNMET_REQUIREMENTS,You do not meet the requirements to use this currency.,1
 52289,INSPECT_GUILD_REALM,Realm: %s,1
 52290,CLUB_FINDER_REALM_NAME,Realm: |cffffffff%s|r,1
-52291,EXPANSION_NAME11,Expansion 11,7
+52291,EXPANSION_NAME11,Midnight,7
 52292,EXPANSION_NAME12,Expansion 12,7
 52293,EXPANSION_NAME_CAPS10,THE WAR WITHIN,7
-52294,EXPANSION_NAME_CAPS11,EXPANSION 11,7
+52294,EXPANSION_NAME_CAPS11,MIDNIGHT,7
 52295,EXPANSION_NAME_CAPS12,EXPANSION 12,7
 52296,MAP_LEGEND_CAMPAIGN,Campaign,1
 52297,MAP_LEGEND_CAMPAIGN_TOOLTIP,Quests that continue the main story,1
@@ -24442,8 +24442,8 @@ Items from the event have been removed.
 55788,HOUSING_DYE_TOOLTIP_DESCRIPTION,Housing Dye,1
 55790,HOUSING_DECOR_CUSTOMIZATION_DYE_SPEND_LABEL,Cost:,1
 55791,HOUSING_DECOR_CUSTOMIZATION_DYE_SLOT_LABEL,Dye Slot %d,1
-55792,COOLDOWN_VIEWER_SETTINGS_ERROR_TOO_MANY_LAYOUTS_TO_AUTO_MAKE_NEW_LAYOUT,[PH] You have too many layouts to automatically create a new layout from the starter set.,1
-55793,COOLDOWN_VIEWER_SETTINGS_ERROR_INVALID_LAYOUT_NAME,"[PH] Cannot create layout named [%s], pick a different name",1
+55792,COOLDOWN_VIEWER_SETTINGS_ERROR_TOO_MANY_LAYOUTS_TO_AUTO_MAKE_NEW_LAYOUT,You have too many layouts to automatically create a new layout from the starter set.,1
+55793,COOLDOWN_VIEWER_SETTINGS_ERROR_INVALID_LAYOUT_NAME,"Cannot create layout named [%s], pick a different name",1
 55795,HOUSING_EXTERIOR_CUSTOMIZATION_SIZE_SMALL,Small,1
 55797,HOUSING_EXTERIOR_CUSTOMIZATION_LOCKED_TOOLTIP,Not Collected,1
 55798,HOUSING_EXTERIOR_CUSTOMIZATION_CANT_REMOVE,"Doors can't be removed, they can only be moved to a different location",1
@@ -24941,8 +24941,8 @@ Items from the event have been removed.
 56894,HOUSING_BUNDLE_BUNDLE_ITEM_PLACED,[DNT] All items of this type from this bundle have been placed.,1
 56898,HUD_EDIT_MODE_SETTING_UNIT_FRAME_AURA_ORGANIZATION,Template,1
 56899,HUD_EDIT_MODE_SETTING_UNIT_FRAME_AURA_ORGANIZATION_LEGACY,Legacy,1
-56900,HUD_EDIT_MODE_SETTING_UNIT_FRAME_AURA_ORGANIZATION_BUFFS_TOP,[PH] Buffs On Top,1
-56901,HUD_EDIT_MODE_SETTING_UNIT_FRAME_AURA_ORGANIZATION_BUFFS_RIGHT,[PH] Buffs On Right,1
+56900,HUD_EDIT_MODE_SETTING_UNIT_FRAME_AURA_ORGANIZATION_BUFFS_TOP,Buffs On Top,1
+56901,HUD_EDIT_MODE_SETTING_UNIT_FRAME_AURA_ORGANIZATION_BUFFS_RIGHT,Buffs On Right,1
 56902,HUD_EDIT_MODE_SETTING_UNIT_FRAME_CONTAINER_OPACITY,Opacity,1
 56903,HUD_EDIT_MODE_SETTING_UNIT_FRAME_AURA_ICON_SIZE,Icon Size,1
 56905,DAMAGE_METER_TYPE_ABSORBS,Absorbs,1
@@ -25745,7 +25745,7 @@ Items from the event have been removed.
 58303,ACTION_LABEL_CYCLE_ERRORS,Cycle Errors,3
 58304,ACTION_LABEL_ADJUST_COLOR,Adjust Color,3
 58305,ACTION_LABEL_ADJUST_BRIGHTNESS,Adjust Brightness,3
-58306,ENABLE_GAMEPAD_UI,Enable Gamepad UI (Alpha),3
+58306,ENABLE_GAMEPAD_UI,Enable Gamepad UI (Beta),3
 58307,OPTION_TOOLTIP_ENABLE_GAMEPAD_UI,"When this is true, the gamepad UI will be enabled",3
 58308,CONFIRM_CHAR_DELETE_INSTRUCTIONS_GAMEPAD,Press the button sequence to confirm.,3
 58310,FRAME_ACTION_TOGGLE_ITEM_COMPARE,Toggle Item Compare,1
@@ -26031,7 +26031,7 @@ Items from the event have been removed.
 58597,CENSORED_LFG_CREATE_GROUP_EDIT,Edit,1
 58598,CENSORED_LFG_EDIT_GROUP,Your listing may still contain inappropriate content.\n\n|cffffd200The updated title or description has been flagged as potentially inappropriate. Do you want to edit it?|h,1
 58599,CENSORED_LFG_GROUP_HEADER_WARNNG,Title or description flagged as inappropriate,1
-58600,GAMEPAD_LABEL,Gamepad (Alpha),3
+58600,GAMEPAD_LABEL,Gamepad (Beta),3
 58601,INVERT_GAMEPAD_PITCH,Invert Vertical Axis,1
 58602,OPTION_TOOLTIP_INVERT_GAMEPAD_PITCH,Invert the direction the gamepad's right stick rotates the camera vertically.,1
 58603,INVERT_GAMEPAD_YAW,Invert Horizontal Axis,1
@@ -26586,7 +26586,7 @@ Items from the event have been removed.
 59365,PNC_FLOW_NEW_SECONDARY_NAME_LABEL,New secondary name:,3
 59366,PNC_FLOW_SLECT_FULL_NAME_ACTIVE,Select new full name,3
 59367,PNC_FLOW_SLECT_FULL_NAME_RESULTS,New full name:,3
-59368,TALENT_SPEC_LOCKED,Locked,1
+59368,TALENT_SPEC_LOCKED,Unlock at your class trainer,1
 59369,ITEM_MOD_ATTACK_POWER_VS_HUMANOID_SHORT,Attack Power Vs Humanoids,1
 59370,ITEM_MOD_ATTACK_POWER_VS_ELEMENTAL_SHORT,Attack Power Vs Elementals,1
 59371,ITEM_MOD_ATTACK_POWER_VS_DEMON_SHORT,Attack Power Vs Demons,1
@@ -27330,7 +27330,7 @@ Items from the event have been removed.
 60269,CR_HASTE_RANGED_TOOLTIP,Increases |cFFFFFFFFRanged|r attack speed by %.2f%%,1
 60274,SHARE_IN_CHAT,Share in Chat,1
 60275,FRAME_ACTION_OPEN_MAP,Standard Map,1
-60276,STAT_WARLOCK_HEALTH_PET_TOOLTIP,The maximum amount of |cFFFFFFFFDamage|r this pet can endure before dying\n\nIncreased by |cFFFFFFFFMaster's Stamina|r\n\n|cFFBCBCBCEvery 1 Stamina adds 7.5 Health|r,1
+60276,STAT_WARLOCK_HEALTH_PET_TOOLTIP,The maximum amount of |cFFFFFFFFDamage|r this pet can endure before dying\n\nIncreased by |cFFFFFFFFMaster's Stamina|r\n\n|cFFBCBCBCEvery 1 Stamina adds 2 Health|r,1
 60277,FRAME_ACTION_CHANGE_MAP,Change Map,1
 60278,MAP_PIN_SHARING_TOOLTIP_GAMEPAD,You can share this location with other players by inserting a link into chat.,1
 60279,MAP_PIN_TOGGLE_FOCUS,Toggle Focus on Marker,1
@@ -27349,6 +27349,7 @@ Items from the event have been removed.
 60298,SPELL_FAILED_CUSTOM_ERROR_6014,Not enough items.,1
 60302,HUD_EDIT_MODE_SETTING_PERSONAL_RESOURCE_DISPLAY_ALLOW_MOUSEOVER_THROUGH,Allow Mouseover Through,1
 60304,CATEGORIZE,Categorize,1
+60308,SPELL_FAILED_CUSTOM_ERROR_2717,Requires an ancient masterwork,1
 60315,TOOLTIP_COMPARISON_STAT_CRIT_PERCENT,Critical Strike Chance,1
 60317,TOOLTIP_COMPARISON_STAT_HIT_PERCENT,Hit Chance,1
 60319,TOOLTIP_COMPARISON_STAT_BLOCK_CHANCE,Block Chance,1
@@ -27455,7 +27456,7 @@ Items from the event have been removed.
 60479,STAT_PET_HIT_TOOLTIP,Increases |cFFFFFFFFMelee|r and |cFFFFFFFFSpell|r hit chance\n\nIncreased by 100% of |cFFFFFFFFMaster's Hit Chance|r\n\n|cffBCBCBCTo never miss|r |cFFFF5A5ARaid Bosses|r|cffBCBCBC:\n  8.00%% Melee\n17.00%% Spells\n\nTo never miss|r |cFF52E31EEqual-Level Targets|r|cffBCBCBC:\n  5.00%% Melee\n  4.00%% Spells|r,1
 60480,CR_PET_EXPERTISE_TOOLTIP,Increase the chance |cFFFFFFFFMelee|r attacks are not |cFFFFFFFFDodged|r or |cFFFFFFFFParried|r\n\nIncreased by 100% of |cFFFFFFFFMaster's Expertise|r\n\n|cFFFF5A5ARaid Boss|r|cffBCBCBC chance to:\n  6.50%% Dodge\n16.50%% Parry\n\n|r|cFF52E31EEqual-Level Creature|r|cffBCBCBC chance to:\n  5.00%% Dodge\n  5.00%% Parry|r,1
 60481,CR_PET_DODGE_BASE_STAT_TOOLTIP,"Increases chance to |cFFFFFFFFDodge|r by %.2f%%\n\n|cFFBCBCBCDodging nullifies the attack|r\n\n|cFFBCBCBCFor Players, only Melee attacks from the front may be Dodged\n\nFor Creatures, Melee attacks may be Dodged from any direction|r",1
-60482,WOW_ERROR_331_HTML,"<html><body><p align=""CENTER"">Active game time is required in order to play World of Warcraft Forever. <a href=""https://support.blizzard.com/help/article/386682"">https://support.blizzard.com/help/article/386682</a></p></body></html>",1
+60482,WOW_ERROR_331_HTML,"<html><body><p align=""CENTER"">Active game time is required in order to play World of Warcraft Forever. <a href=""https://shop.battle.net/product/world-of-warcraft-subscription"">Add Game Time</a></p></body></html>",2
 60485,STAT_CATEGORY_COMBAT,Combat,1
 60486,STAT_WARLOCK_PET_MANA_REGEN_TOOLTIP,The amount of |cFFFFFFFFMana|r regenerated every 5 sec\n\nIncreased by %d%% of |cFFFFFFFFMaster's Intellect|r\n\n|cFFBCBCBCImps benefit more from their Master's Intellect than other demons|r,1
 60488,CR_HIT_OFFHAND_TOOLTIP,Increases |cFFFFFFFFOff-Hand Melee|r hit chance by %.2f%%,1
@@ -27466,3 +27467,17 @@ Items from the event have been removed.
 60497,COMMUNITIES_INVITE_MANAGER_REVOKE_INVITE,Revoke,1
 60499,EXPANSION_NAME_FOREVER0,Forever,3
 60500,SHARD_TRANSFER_COMBAT,You can't refresh the world while in combat.,1
+60519,PRESET_LABEL,Preset,3
+60520,CURRENT_SETTING_TEXT_CLASSIC_LABEL,|cnNORMAL_FONT_COLOR:Current setting:|r |cnHIGHLIGHT_FONT_COLOR:Classic|r,3
+60521,CURRENT_SETTING_TEXT_ENHANCED_LABEL,|cnNORMAL_FONT_COLOR:Current setting:|r |cnHIGHLIGHT_FONT_COLOR:Enhanced|r,3
+60524,SET_PRESET_OPTION_BUTTON_CLASSIC_LABEL,Set to Classic,3
+60525,SET_PRESET_OPTION_BUTTON_ENHANCED_LABEL,Set to Enhanced,3
+60528,OPTIONS_MENU_QUEST_POIS_TEXT,Show Quest POIs & Blobs,1
+60529,OPTIONS_MENU_QUEST_POIS_TOOLTIP,When checked quest objectives and blobs will display on the map and minimap,1
+60530,OPTIONS_MENU_INTERFACE_TOASTS_TEXT,Show Interface Toasts,1
+60531,OPTIONS_MENU_INTERFACE_TOASTS_TOOLTIP,Controls which interface toasts will appear,1
+60532,CLASSIC_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT,Classic Turn/Strafe Keys,1
+60533,ENHANCED_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT,Enhanced Turn/Strafe Keys,1
+60535,UNDELETE_PVP_TEAMS_VIOLATION,You cannot have both a Horde and an Alliance character on the same PvP ruleset. You can't restore this character at this time.,2
+60658,INVITATION_XSHARD,%s invites you to a group.\n\n|TInterface\\DialogFrame\\UI-Dialog-Icon-AlertNew:0:0:0:-1|t Accepting this invitation may cause the world to refresh around you.,1
+60692,COD_DISABLED,Cash on Delivery is currently disabled.,1
