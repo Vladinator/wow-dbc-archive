@@ -269,8 +269,11 @@ pingtype.csv !filter !diff !merge text
 questxp.csv !filter !diff !merge text
 importpriceweapon.csv !filter !diff !merge text
 manifestinterfacedata.csv !filter !diff !merge text
+itemdamageranged.csv !filter !diff !merge text
 paragonreputation.csv !filter !diff !merge text
 journalinstance.csv !filter !diff !merge text
+spellimplicittargeting.csv !filter !diff !merge text
+spellrangevisualization.csv !filter !diff !merge text
 uiwidgetxwidgetset.csv !filter !diff !merge text
 spellscaling.csv !filter !diff !merge text
 chrclasses.csv !filter !diff !merge text
@@ -300,6 +303,7 @@ spelltgtfilterruletemplate.csv !filter !diff !merge text
 textureblendset.csv !filter !diff !merge text
 spellmissilemotion.csv !filter !diff !merge text
 uicinematicintroinfo.csv !filter !diff !merge text
+petpersonality.csv !filter !diff !merge text
 gameobjectanimgroupmember.csv !filter !diff !merge text
 itembonuslist.csv !filter !diff !merge text
 garrability.csv !filter !diff !merge text
@@ -506,6 +510,7 @@ waypointedge.csv !filter !diff !merge text
 itemdisplayinfomodelmatres.csv !filter !diff !merge text
 liquidobject.csv !filter !diff !merge text
 positionerstate.csv !filter !diff !merge text
+skilllinecategory.csv !filter !diff !merge text
 uideadlydebuff.csv !filter !diff !merge text
 damagemeteroverride.csv !filter !diff !merge text
 traitcond.csv !filter !diff !merge text
@@ -556,6 +561,7 @@ texturefiledata.csv !filter !diff !merge text
 journalinstancequeueloc.csv !filter !diff !merge text
 spelloverridename.csv !filter !diff !merge text
 neighborhoodmap.csv !filter !diff !merge text
+modelproperties.csv !filter !diff !merge text
 factiongroup.csv !filter !diff !merge text
 positioner.csv !filter !diff !merge text
 pathnode.csv !filter !diff !merge text
@@ -701,6 +707,7 @@ contenttuningxexpected.csv !filter !diff !merge text
 entrynode.csv !filter !diff !merge text
 specializationspells.csv !filter !diff !merge text
 decorxdecorsubcategory.csv !filter !diff !merge text
+playerexpectedstat.csv !filter !diff !merge text
 craftingdifficulty.csv !filter !diff !merge text
 initiativextask.csv !filter !diff !merge text
 charcomponenttexturelayouts.csv !filter !diff !merge text
@@ -723,12 +730,14 @@ weaponimpactsounds.csv !filter !diff !merge text
 exteriorcomponentexitpoint.csv !filter !diff !merge text
 lock.csv !filter !diff !merge text
 managedworldstatebuff.csv !filter !diff !merge text
+itemdamagewand.csv !filter !diff !merge text
 garrstring.csv !filter !diff !merge text
 loadingscreentaxisplines.csv !filter !diff !merge text
 craftingdataenchantquality.csv !filter !diff !merge text
 charcomponenttexturesections.csv !filter !diff !merge text
 lightdata.csv !filter !diff !merge text
 soundoverride.csv !filter !diff !merge text
+tieredentrancetierprog.csv !filter !diff !merge text
 phaseshiftzonesounds.csv !filter !diff !merge text
 commentatortrackedcooldown.csv !filter !diff !merge text
 questmoneyreward.csv !filter !diff !merge text
@@ -768,6 +777,7 @@ powertype.csv !filter !diff !merge text
 runeforgelegendaryability.csv !filter !diff !merge text
 pvptier.csv !filter !diff !merge text
 professioneffect.csv !filter !diff !merge text
+battlepettypemodifier.csv !filter !diff !merge text
 itempricebase.csv !filter !diff !merge text
 maploadingscreen.csv !filter !diff !merge text
 itemdamageonehandcaster.csv !filter !diff !merge text
@@ -815,6 +825,7 @@ spellprocsperminutemod.csv !filter !diff !merge text
 areatriggercylinder.csv !filter !diff !merge text
 holidaydescriptions.csv !filter !diff !merge text
 positionerstateentry.csv !filter !diff !merge text
+battlepetxp.csv !filter !diff !merge text
 craftingorderhouse.csv !filter !diff !merge text
 spellxspellvisual.csv !filter !diff !merge text
 traittreeloadoutentry.csv !filter !diff !merge text
@@ -976,6 +987,7 @@ spellchaineffects.csv !filter !diff !merge text
 traittreextraitcost.csv !filter !diff !merge text
 uiwidget.csv !filter !diff !merge text
 commentatorstartlocation.csv !filter !diff !merge text
+itemdamagethrown.csv !filter !diff !merge text
 mountxspellvisualkitpicker.csv !filter !diff !merge text
 assistedcombat.csv !filter !diff !merge text
 proftraitpathnode.csv !filter !diff !merge text
@@ -985,6 +997,7 @@ garrmechanicsetxmechanic.csv !filter !diff !merge text
 gossipnpcoptiondisplayinfo.csv !filter !diff !merge text
 playercondition.csv !filter !diff !merge text
 collectablesourcequestsparse.csv !filter !diff !merge text
+petloyalty.csv !filter !diff !merge text
 cinematicsequences.csv !filter !diff !merge text
 artifactcategory.csv !filter !diff !merge text
 spelltotems.csv !filter !diff !merge text
@@ -1001,6 +1014,7 @@ languagewords.csv !filter !diff !merge text
 transportphysics.csv !filter !diff !merge text
 modifiedcraftingreagentitem.csv !filter !diff !merge text
 datatagxhousedecorrecord.csv !filter !diff !merge text
+levelexperience.csv !filter !diff !merge text
 mounttypexcapability.csv !filter !diff !merge text
 loretextpublic.csv !filter !diff !merge text
 itemspec.csv !filter !diff !merge text
@@ -1027,6 +1041,7 @@ durabilitycosts.csv !filter !diff !merge text
 animreplacement.csv !filter !diff !merge text
 soundfilter.csv !filter !diff !merge text
 actionbargroup.csv !filter !diff !merge text
+tieredentrancetierprogset.csv !filter !diff !merge text
 globalstrings.csv !filter !diff !merge text
 exteriorcomponentgroup.csv !filter !diff !merge text
 itemlimitcategorycondition.csv !filter !diff !merge text
@@ -1055,6 +1070,7 @@ professiontraitxeffect.csv !filter !diff !merge text
 objecteffectmodifier.csv !filter !diff !merge text
 chartitles.csv !filter !diff !merge text
 soundbusoverride.csv !filter !diff !merge text
+stableslotprices.csv !filter !diff !merge text
 itemextendedcost.csv !filter !diff !merge text
 battlemasterlist.csv !filter !diff !merge text
 material.csv !filter !diff !merge text
@@ -1064,6 +1080,7 @@ itemvisuals.csv !filter !diff !merge text
 itemarmorshield.csv !filter !diff !merge text
 chrspecialization.csv !filter !diff !merge text
 garrbuildingplotinst.csv !filter !diff !merge text
+racestat.csv !filter !diff !merge text
 itemdisplayinfomaterialres.csv !filter !diff !merge text
 chrmodeltexturelayer.csv !filter !diff !merge text
 garritemlevelupgradedata.csv !filter !diff !merge text

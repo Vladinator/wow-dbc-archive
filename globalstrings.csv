@@ -19559,11 +19559,11 @@ You can find trainers for them in some settlements and cities.",1
 43967,DUNGEON_SCORE_DUNGEON_RATING,%s: %s |cffffffff(Level %d)|r,1
 43968,COMPUTE_EFFECTS,Compute Effects,3
 43969,OPTION_TOOLTIP_COMPUTE_EFFECTS,Controls the quality of Compute-based effects such as Volumetric Fog and some particle effects. Compute-based effects may be more expensive for older graphics cards.,3
-43970,VIDEO_OPTIONS_COMPUTE_EFFECTS_DISABLED,Volume Fog disabled. Compute-based particle collision disabled.,3
+43970,VIDEO_OPTIONS_COMPUTE_EFFECTS_DISABLED,Low-resolution volume fog with no placements. Compute-based particle collision disabled.,3
 43971,VIDEO_OPTIONS_COMPUTE_EFFECTS_ULTRA,Ultra-resolution volume fog with additional placements.,3
 43972,VIDEO_OPTIONS_COMPUTE_EFFECTS_HIGH,High-resolution volume fog.,3
 43973,VIDEO_OPTIONS_COMPUTE_EFFECTS_MEDIUM,Medium-resolution volume fog.,3
-43974,VIDEO_OPTIONS_COMPUTE_EFFECTS_LOW,"Low-resolution, single pass volume fog with reduced placements.",3
+43974,VIDEO_OPTIONS_COMPUTE_EFFECTS_LOW,Low-resolution volume fog with reduced placements.,3
 43975,TORGHAST_EARN_TOWER_KNOWLEDGE_TUTORIAL_TEXT,Earn %s by performing well in Torghast,1
 43976,TORGHAST_SPEND_TOWER_KNOWLEDGE_TUTORIAL_TEXT,Spend %s on available talents. Continue spending to make additional talents become available.,1
 43977,GARRISON_TALENT_TREE_REQUIRED_CURRENCY_SPENT_FORMAT,Must spend %i more %s,1
@@ -21573,17 +21573,24 @@ Failed to load, next attempt on restart.",3
 50393,RAF_LATEST_REWARDS_HELP_TEXT,Current Active Recruits: |cnHIGHLIGHT_FONT_COLOR:%d|r|nUnclaimed Rewards: |cnHIGHLIGHT_FONT_COLOR:%d|r,1
 50394,BASE_SETTINGS_TAB,Base,3
 50395,BASE_GRAPHICS_QUALITY,Base Game Quality,3
+50396,HARDCORE_RECOVER_CORPSE,Death is permanent and you cannot be resurrected.,1
+50397,HARDCORE_DEATH,You have died. Your deeds of heroism will be remembered.,1
+50398,HARDCORE_GO_AGAIN,Try again!,1
 50399,RAF_NEXT_EARN_DATE,Next Earn Date: %s,1
-50400,HUD_EDIT_MODE_SETTING_MICRO_MENU_EYE_SIZE,Eye Size,1
+50400,HUD_EDIT_MODE_SETTING_GROUP_FINDER_SIZE,Size,1
 50401,EXPANSION_TRIAL_THANKS_TEXT_FINISHED_CAMPAIGN,You have reached the end of the Waking Shores campaign.|n|nContinue exploring the Dragon Isles on your own or purchase Dragonflight to continue the campaign!,1
 50402,EXPANSION_TRIAL_GAINED_LEVEL_HEADER,Buy the Expansion to Unlock,1
 50403,EXPANSION_TRIAL_GAINED_LEVEL_TEXT,Level %d,1
 50404,EXPANSION_TRIAL_THANKS_TEXT_GAINED_BANKED_LEVEL,"You can't level past 60 during this trial, but any experience you earn will be banked.|n|nBuy Dragonflight to apply your banked XP and continue leveling to 70!",1
 50405,SPELL_FAILED_CUSTOM_ERROR_831,Requires a Djaradin Pillar Shard.,1
+50406,HARDCORE_WARNING,"|cffffffffDeath is permanent|r|n|n|cffffd200Hold, adventurer. The realm you are selecting is a HARDCORE realm. If you choose to play on this realm, character death is permanent.|r|n|n|cffffffffCustomer Support will not restore fallen hardcore characters for any reason",2
+50407,HARDCORE_CHARACTER_CREATE_WARNING,"Welcome to WoW Classic Hardcore Realms. Any character that dies on a Hardcore realm can never resurrect on that realm for ANY reason. Customer Support cannot resurrect a dead Hardcore character.|n|nBy agreeing to play on these realms, you accept that your character's death is permanent for whatever the reason. This includes disconnections, lag, server outages, gameplay bugs, or any other reason. Dying due to consensual PvP activity-- such as a Duel to the Death or deliberately PvP flagging-- is part of the game.|n|n",2
 50409,VISITABLE_URL58,https://support-api.battlenet.com.cn/auth/home/index,2
 50410,VISITABLE_URL59,https://support-api.battlenet.com.cn/auth/home/service,2
 50411,VISITABLE_URL60,https://support-api.battlenet.com.cn/auth/home/question,2
+50420,HARDCORE_REALM_NAME,Hardcore,2
 50422,HUD_EDIT_MODE_ENABLE_ADVANCED_OPTIONS,Advanced Options,1
+50424,HARDCORE_REALM_TOOLTIP,Hardcore realms feature perma-death of characters.,2
 50425,HUD_EDIT_MODE_SETTINGS_CATEGORY_TITLE_FRAMES,Frames,1
 50426,HUD_EDIT_MODE_SETTINGS_CATEGORY_TITLE_COMBAT,Combat,1
 50427,HUD_EDIT_MODE_SETTINGS_CATEGORY_TITLE_MISC,Misc,1
@@ -21591,6 +21598,7 @@ Failed to load, next attempt on restart.",3
 50429,EDIT_MODE_HELPTIPS_ADVANCED_OPTIONS,Use the advanced options to see more UI elements,1
 50430,HUD_EDIT_MODE_BUFFS_AND_DEBUFFS_LABEL,Buffs and Debuffs,1
 50431,SPELL_FAILED_CUSTOM_ERROR_833,You are not mounted on a rolling mount.,1
+50432,HARDCORE_GUILDLEADER_DEATH,You have died. You must hand the mantle of leadership of %s to another. Type the player's name below.,1
 50433,SPELL_FAILED_CUSTOM_ERROR_834,You are not rolling.,1
 50434,10_1_5_TIME_RIFTS_MINIGAME_01_WRONG_ELEMENT,Find the creature from the wrong timeline!,1
 50435,HUD_EDIT_MODE_PET_FRAME_LABEL,Pet Frame,1
@@ -21632,6 +21640,7 @@ Failed to load, next attempt on restart.",3
 50475,RATING_CHANGE_TOOLTIP_SOLO_SHUFFLE,"Personal Rating is gained or lost based on your performance against opponents of the same role
 ",1
 50476,SEARCH_RESULTS_SHOW_COUNT,Show All %d Results,1
+50477,DUEL_TO_DEATH,Duel to the Death,1
 50478,ITEM_UPGRADE_PROGRESS_LEVEL_FORMAT,Level %d/%d  %d |cnDISABLED_FONT_COLOR:(%d-%d)|r,1
 50479,ITEM_UPGRADE_PROGRESS_LEVEL_FORMAT_STRING,%s %d/%d  %d |cnDISABLED_FONT_COLOR:(%d-%d)|r,1
 50480,ITEM_UPGRADE_PROGRESS_ITEM_LEVEL_FORMAT,%d |cnDISABLED_FONT_COLOR:(%d-%d)|r,1
@@ -21669,6 +21678,8 @@ You can't do outdoor and queued content with this character.",1
 50511,HUD_EDIT_MODE_SETTING_UNIT_FRAME_VIEW_ARENA_SIZE_TWO,2v2,1
 50512,HUD_EDIT_MODE_SETTING_UNIT_FRAME_VIEW_ARENA_SIZE_THREE,3v3,1
 50513,HUD_EDIT_MODE_SETTING_UNIT_FRAME_VIEW_ARENA_SIZE_FIVE,5v5,1
+50514,DUEL_TO_THE_DEATH_REQUESTED,|Hplayer:%s|h[%s]|h has challenged you to a duel to the death.,1
+50515,DUEL_TO_THE_DEATH_REQUEST_CONFIRM,"Are you sure you want to accept this duel to the death?\n\nYour opponent will be able to kill you, and death is permanent on Hardcore Realms.\n\nType ""I Agree"" to accept the challenge.",1
 50516,ITEM_UPGRADE_DISCOUNT_TOOLTIP_CURRENT_CHARACTER,This upgrade costs fewer %s because you have already acquired an item with higher item level (%d) in this slot.,1
 50517,ITEM_UPGRADE_DISCOUNT_TOOLTIP_OTHER_CHARACTER,This upgrade costs fewer %s because a character in your Warband has already acquired an item with higher item level (%d) in this slot.,1
 50518,ITEM_UPGRADE_DISCOUNT_TOOLTIP_TWO_SLOT_CURRENT_CHARACTER,This upgrade costs fewer %s because you have already acquired two %s with higher item level (%d).,1
@@ -21681,6 +21692,10 @@ You can't do outdoor and queued content with this character.",1
 50525,ITEM_UPGRADE_DISCOUNT_ITEM_TYPE_FINGER,rings,1
 50526,ITEM_UPGRADE_DISCOUNT_ITEM_TYPE_ONE_HANDED_WEAPON,one-handed weapons,1
 50527,HUD_EDIT_MODE_PVP_FRAME_SETTINGS,Arena Enemy Frames Settings,1
+50528,HARDCORE_DUEL_CONFIRMATION,I AGREE,1
+50529,DUEL_TO_THE_DEATH_CHALLENGE_CONFIRM,"Are you sure you want to challenge %s to a duel to the death?\n\nYour opponent will be able to kill you, and death is permanent on Hardcore Realms.\n\nType ""I Agree"" to issue the challenge.",1
+50530,SLASH_DUEL_TO_THE_DEATH1,/makgora,1
+50531,SLASH_DUEL_TO_THE_DEATH2,/makgora,1
 50532,101_CutsceneName_Ref2,The Unbound Legacy,1
 50533,LOOT_HISTORY_CURRENT_WINNER,%s (%d),1
 50534,LOOT_HISTORY_PASSED,Passed,1
@@ -21737,6 +21752,7 @@ You can't do outdoor and queued content with this character.",1
 51204,RPE_GEAR_UPDATE_GREEN,|cffaaffaaGear Update|r,3
 51205,BATTLE_PET_SOURCE_12,Trading Post,1
 51206,SPELL_FAILED_CUSTOM_ERROR_660,You have already learned this.,1
+51207,ERR_DUEL_TO_THE_DEATH_FORFEIT,"There is no concession in a Duel to the Death, coward!",1
 51208,CONTAINER_CAMPAIGN_PROGRESS,Campaign,1
 51209,SPELL_FAILED_CUSTOM_ERROR_856,You don't have any Glimmer of Lights active.,1
 51210,RPE_GEAR_UPDATE,Gear Update,3
@@ -21833,8 +21849,10 @@ Are you sure you want to proceed?",1
 51322,RPE_UPGRADE_QUEST_CLEAR_CONFIRMATION,|cnHIGHLIGHT_FONT_COLOR:Would you like to clear your |rQuest Log|cnHIGHLIGHT_FONT_COLOR: \nfor a fresh start?|r,3
 51323,RPE_CLEAR_QUESTS,Clear Quests,3
 51324,RPE_KEEP_QUESTS,Keep Quests,3
+51325,HARDCORE_CHARACTER_CREATE_WARNING_TWO,"By agreeing to play on these realms, you agree to conduct yourself in a positive manner, not engage in harassment, hate speech, or bullying towards any other player or group. Azeroth is a dangerous place, but remember that this is a game that you are playing for fun. Be good to each other.|n|nBlizzard Entertainment reserves the right to take the most severe actions in response to deliberate negative behavior on these realms. Any players willfully and deliberately causing player death outside consensual PvP or disrupting the play environment will find their accounts subject to disciplinary action.|n|nPress ""I Agree"" to accept these conditions and continue.",2
 51326,CONFIRM_AZEROTHIANARCHIVES_PUBLICEVENT_CONTRIBUTION,This will consume your chosen resource. Continue?,1
 51327,PROFESSIONS_ORDER_FAILED_NO_CLAIMS,You have no remaining daily public orders and can only fill expiring orders at this time.,1
+51328,SPELL_FAILED_NO_HEARTH_WHILE_DIVINE_SHIELD,You cannot use Hearthstone during Divine Shield on Hardcore.,1
 51332,RAID_MANAGER_RESTRICT_PINGS,Restrict Pings to Assistants,1
 51337,PING,Ping,1
 51338,ERR_PERKS_PROGRAM_COMMUNICATION_ERROR,"The trading post is experiencing difficulty communicating with the server.
@@ -21895,6 +21913,13 @@ Are you sure you want to proceed?",1
 51396,TALENT_FRAME_TAB_LABEL_SPELLBOOK,Spellbook,1
 51398,BLIZZARD_STORE_CLICK_TO_OPEN_FAQ,|cnPURE_GREEN_COLOR:<Shift click to view Frequently Asked Questions in your browser>|r,3
 51399,BLIZZARD_STORE_DISCLAIMER_GUILD_TRANSFER,This process may take %s to complete.|n|HurlIndex:44|h|cff006995Frequently Asked Questions|r|h,3
+51400,HARDCORE_ANNOUNCE_DEATH,Hardcore death announcements,1
+51401,HARDCORE_ANNOUNCE_DEATH_GUILD,Guild Deaths,1
+51402,HARDCORE_DEATHS,Hardcore Deaths,1
+51404,HARDCORE_CAUSEOFDEATH_SLIME,|Hplayer:%s|h[%s]|h was slimed to death in %s! They w,1
+51405,CHAT_HARDCORE_DEATHS_GET,\21,1
+51406,HARDCORE_CAUSEOFDEATH_PVP,|Hplayer:%s|h[%s]|h has been slain by %s in %s! They were level %d,1
+51407,HARDCORE_CAUSEOFDEATH_NONE,|Hplayer:%s|h[%s]|h has died at level %d,1
 51408,SELL_ALL_JUNK_ITEMS_EXCLUDE_FLAG,Sell Junk,1
 51409,SELL_ALL_JUNK_ITEMS_EXCLUDE_HEADER,Vendor Junk,1
 51414,PING_MODE_KEY_DOWN,Quick Ping,1
@@ -21955,15 +21980,20 @@ Are you sure you want to proceed?",1
 51478,ACCOUNT_BANK_TAB_PURCHASE_PROMPT,The Warband Bank offers storage that is shared with all members of your Warband.|n|nDo you wish to purchase this tab?,1
 51479,ACCOUNT_BANK_DEPOSIT_BUTTON_LABEL,Deposit All Warbound Items,1
 51480,PERSONALTABARDVENDORGREETING,Greetings! Choose the symbol and colors for your personal tabard.,1
+51481,HARDCORE_CAUSEOFDEATH_CREATURE,|Hplayer:%s|h[%s]|h has been slain by a %s in %s! They were level %d,1
+51482,HARDCORE_CAUSEOFDEATH_DROWNING,|Hplayer:%s|h[%s]|h drowned to death in %s! They were level %d,1
+51483,HARDCORE_CAUSEOFDEATH_DUEL,|Hplayer:%s|h[%s]|h has been slain in a duel by %s in $s! They were level %d,1
 51484,RAID_MANAGER_RESTRICT_PINGS_PARTY,Restrict Pings to Lead,1
 51490,REPUTATION_SORT_TYPE_SHOW_ALL,All,1
 51491,REPUTATION_SORT_TYPE_ACCOUNT,Warband,1
 51492,REPUTATION_CHECKBOX_SHOW_LEGACY_REPUTATIONS,Show Legacy Reputations,1
 51495,SPELL_FAILED_CUSTOM_ERROR_1007,The target has already had some feathers plucked. It would be rude to take more.,1
 51496,WEEKLY_REWARDS_THRESHOLD_DUNGEONS,"Complete %d Heroic, Mythic, or Timewalking |4Dungeon:Dungeons",1
+51497,HARDCORE_CAUSEOFDEATH_FALLING,|Hplayer:%s|h[%s]|h fell to their death in %s! They were level %d,1
 51498,SPELL_FAILED_CUSTOM_ERROR_859,You can only open this chest in your dreams.,1
 51499,PING_CHAT_SETTINGS,Chat Settings,1
 51500,DELVES_DIFFICULTY_PICKER_ENTER,Enter,1
+51502,HARDCORE_CAUSEOFDEATH_FATIGUE,|Hplayer:%s|h[%s]|h died of fatigue in %s! They were level %d,1
 51503,ADV_FLY_PITCH_CONTROL,Pitch Control,1
 51504,ADV_FLY_PITCH_CONTROL_FORWARD_UP,Forward/Up,1
 51505,ADV_FLY_PITCH_CONTROL_BACKWARD_UP,Backward/Up,1
@@ -22265,6 +22295,8 @@ And spread his flame to all Azeroth.",1
 51849,WOW_LABS_VIEW_REWARDS,View Rewards,1
 51850,EXPANSION_SEASON_NAME,%s Season %d,1
 51851,ACCOUNT_LEVEL_TOY,Warband Toy,1
+51852,HARDCORE_CAUSEOFDEATH_LAVA,|Hplayer:%s|h[%s]|h was burnt to a crisp by lava in %s! They were level %d,1
+51853,HARDCORE_CAUSEOFDEATH_FIRE,|Hplayer:%s|h[%s]|h was burnt to death by fire in %s! They were level %d,1
 51854,SPELL_FAILED_CUSTOM_ERROR_873,This Delve is not available for testing. Check back later!,1
 51855,ITEM_BIND_TO_ACCOUNT_UNTIL_EQUIP,Binds to Warband until equipped,1
 51856,WOW_LABS_PARTY_RESURRECTABLE_INDICATOR,Resurrectable,1
@@ -22278,6 +22310,13 @@ And spread his flame to all Azeroth.",1
 51867,LIMITED_TIME_EVENT,LIMITED TIME EVENT,3
 51868,WOW_LABS_PRESENCE_GAME_MODE_BATTLE_ROYAL,Plunderstorm,1
 51870,PLUNDERSTORM_INTERACT_REMINDER_TEXT,Interact,1
+51871,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_DISPLAY1,Only show guild deaths in chat,1
+51872,HARDCORE_ANNOUNCE_DEATH_ALL,All deaths,1
+51873,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_DISPLAY2,Announce all deaths on the realm,1
+51874,HARDCORE_ANNOUNCE_DEATH_ALERT,Hardcore death alerts,1
+51875,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY1,Never show a raid-style warning for any deaths,1
+51876,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY2,Only show raid-style warnings for guilds member deaths,1
+51877,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY3,Show raid-style warnings for all deaths on the realm,1
 51878,SPELL_FAILED_CUSTOM_ERROR_1026,You cannot swap spells on cooldown while in combat.,1
 51880,TRACKER_ALL_OBJECTIVES,All Objectives,1
 51881,GROUPMANAGER_GROUND_MARKER,Ground,1
@@ -23209,6 +23248,7 @@ And spread his flame to all Azeroth.",1
 53239,ACCESSIBILITY_DRIVE_LABEL,D.R.I.V.E.,1
 53240,EVENT_SCHEDULER_ONGOING_HEADER,Ongoing Events,1
 53241,EVENT_SCHEDULER_SCHEDULED_HEADER,Event Schedule,1
+53244,CLASSIC_PRESENCE_PREFIX_HC,WoW Classic Hardcore,0
 53247,SPELL_FAILED_CUSTOM_ERROR_1068,Only a rogue could pick this lock.,1
 53248,CHARACTER_SELECT_ADD_GROUP_HELPTIP,Create a new camp. Each one can have its own campsite assigned.,2
 53249,CHARACTER_SELECT_NAV_BAR_CAMPS_HELPTIP,Use this option to customize which campsites your characters use.,2
@@ -23715,6 +23755,10 @@ And spread his flame to all Azeroth.",1
 54782,VIDEO_OPTIONS_SFX_DENSITY_REDUCED_TOOLTIP,Reduces the non-essential spells shown.,3
 54783,VIDEO_OPTIONS_SFX_DENSITY_FULL_TOOLTIP,Always show all spells.,3
 54789,TRANSMOG_PURCHASE_OUTFIT_SLOT,Purchase Outfit Slot,1
+54790,OUTFITTER_ARMOR_HEADER,Armor Traits,1
+54791,OUTFITTER_GEM_HEADER,Gem Upgrades,1
+54792,OUTFITTER_FRAME_TITLE,The Outfitter,1
+54793,OUTFITTER_EQUIP_ARMOR,Equip Armor,1
 54794,BCSHORTDATENOYEAR,%1$s %2$02d,1
 54795,HOUSING_DECOR_CUSTOMIZATION_DOOR_TYPE_LABEL,Doorway Type,1
 54797,HOUSING_DECOR_CUSTOMIZATION_WALLPAPER_LABEL_WALL,Wall Material,1
@@ -23734,6 +23778,9 @@ And spread his flame to all Azeroth.",1
 54827,HOUSING_DECOR_CUSTOMIZATION_LABEL_CEILING,Ceiling,1
 54828,HOUSING_DECOR_CUSTOMIZATION_LABEL_WALL,Wall,1
 54829,HOUSING_DECOR_CUSTOMIZATION_LABEL_FLOOR,Floor,1
+54832,WOW_LABS_PRESENCE_GM3,Talebound,3
+54833,WOW_LABS_PRESENCE_GM3_STATE_HUB,Quillgrave,3
+54834,WOW_LABS_PRESENCE_GM3_STATE_RUN,Tales of the Storyteller,3
 54835,NOTIFY_ASSIST_ACTION_PLACED_VO,%1$s listened to your message in %2$s.,1
 54836,NOTIFY_ASSIST_ACTION_PLAYER_SLAYER,%1$s avenged your defeat to %2$s in %3$s.,1
 54838,NOTIFY_ASSIST_ACTION_CAPTURED_BUFF,%1$s received your %2$s in %3$s.,1
@@ -23777,6 +23824,8 @@ And spread his flame to all Azeroth.",1
 54915,TEXT_SCALE_PREVIEW_TITLE,Example,3
 54916,TEXT_SCALE_PREVIEW_BODY,"This is a preview of the text size. Adjust this setting to change text size in most dialogs, some social menus, and Text-to-Speech options.",3
 54925,TRANSMOG_SITUATION_CATEGORY_LIST_SEPARATOR,", ",1
+54944,GENERIC_TRAIT_FRAME_WOWHACK_ALCHEMIST_TITLE,Arcanist,1
+54945,GENERIC_TRAIT_FRAME_WOWHACK_JEWELER_TITLE,Curiosities,1
 54949,ACCESSIBILITY_INTERFACE_LABEL,Interface,3
 54950,ACCESSIBILITY_FONT_SIZE_LABEL,Text Scale,3
 54951,OPTION_TOOLTIP_ACCESSIBILITY_FONT_SIZE,"Adjust the display size of text for most dialogs, some social menus like Who, Quick Join, and Add Friend as well as the Text-to-Speech options",3
@@ -23811,6 +23860,11 @@ And spread his flame to all Azeroth.",1
 55018,HOUSING_CATALOG_FILTERS_INDOORS,Indoors,1
 55019,HOUSING_CATALOG_FILTERS_OUTDOORS,Outdoors,1
 55022,TRANSMOG_SHOW_EQUIPPED_GEAR,Clear Current Transmogrifications,1
+55024,WOWHACK_SPELLS_FRAME_TITLE,The Scribe,1
+55025,WOWHACK_SPELLS_FRAME_CLASS_HEADER,Classes,1
+55026,WOWHACK_SPELLS_FRAME_ABILITIES_HEADER,Abilities,1
+55027,WOWHACK_SPELLS_FRAME_ACTIVE_ABILITIES_HEADER,Active Abilities,1
+55028,WOW_HACK_SPELLS_FRAME_ABILITY_HINT,Drag and drop abilities here to activate them.,1
 55029,REMIX_EARLY_CHARACTER_CONVERSION_NOTICE,Your Timerunner character has been transported to the main timeline.|n|nRemix event items have been removed.,1
 55032,CONVERT_TIMERUNNER_EARLY_DIALOG_TEXT,"Do you want to convert this Timerunner character to a Standard character?|n|nThe character will gain full access to the main game, but will lose access to Remix content. Timerunners converted above level 70 require The War Within to play.|n|n|cffff2020You cannot undo this action|r",2
 55033,TIMERUNNING_CONVERSION_ENABLED_TOOLTIP,Convert Timerunner to Standard,2
@@ -23870,9 +23924,17 @@ And spread his flame to all Azeroth.",1
 55129,UNIT_NAMEPLATES_SHOW_OFFSCREEN_TOOLTIP,Controls whether Nameplates for offscreen units are displayed.,1
 55130,TRANSMOG_SITUATIONS_NO_VALID_OPTIONS,No valid options selected,1
 55132,SPELL_FAILED_CUSTOM_ERROR_2002,Only one Ethereal Scroll Power can be used at a time.,1
+55134,WOWHACK_ARMOR_EFFECT_HEADER_TITLE,Armor Effects,1
 55135,JOURNEYS_GREAT_VAULT_TOOLTIP,Complete Journeys challenges to earn Rewards.,1
+55137,WOWHACK_STAT_LINE_HEALTH,Health,1
+55138,WOWHACK_STAT_LINE_ENERGY,Energy,1
+55139,WOWHACK_STAT_LINE_MANA,Focus,1
+55140,WOWHACK_STAT_LINE_ABILITY_POWER,Power,1
+55141,WOWHACK_STAT_LINE_SPELL_POWER,Unused Stat,1
 55142,ERR_HOUSING_LAYOUT_ROTATE_RESTRICTION_SINGLE_DOOR,This Room cannot be rotated,1
 55143,ERR_HOUSING_LAYOUT_RESTRICTION_SINGLE_DOOR,You cannot change which door is used if the Room has only one.,1
+55144,WOWHACK_WEAPON_ABILITIES_HEADER_TITLE,Weapon Abilities,1
+55145,WOWHACK_SLOT_EFFECTS_HEADER_TITLE,Curios,1
 55146,KIOSK_HOUSING_RESET_IN_PROGRESS,The House is being reset. Please wait.,1
 55147,KIOSK_HOUSING_RESET_FAILED,The House reset failed. Please notify an attendant.,1
 55151,HOUSEFINDER_SEARCH_DEFAULT_TEXT,Search Battle.net Friends,1
@@ -23892,6 +23954,12 @@ And spread his flame to all Azeroth.",1
 55174,ERR_HOUSE_MOVED,The House you were in has moved to a new location.,1
 55176,JOURNEYS_RENOWN_LABEL,Renowns,1
 55177,JOURNEYS_LEVEL_LABEL,Level %d/%d,1
+55183,BINDING_NAME_WOWHACKITEM1,Item Slot 1,1
+55184,BINDING_NAME_WOWHACKITEM2,Item Slot 2,1
+55185,BINDING_NAME_WOWHACKITEM3,Item Slot 3,1
+55186,BINDING_NAME_WOWHACKITEM4,Item Slot 4,1
+55192,WOWHACK_ACCOUNT_STORE_TITLE,Reward Catalog,3
+55195,OUTFITTER_EQUIPPED_ARMOR,Equipped,1
 55197,ACCOUNT_STORE_INCOMPLETE_TRANSACTION,The transaction could not be completed.,3
 55198,SPELL_FAILED_CUSTOM_ERROR_2431,This mount cannot enter Untethered Space.,1
 55199,TRANSMOG_SITUATIONS_APPLY,Apply Changes,1
@@ -23906,6 +23974,9 @@ And spread his flame to all Azeroth.",1
 55209,COOLDOWN_VIEWER_SETTINGS_SHOW_OPTIONS,Options,1
 55210,BINDING_NAME_TOGGLECOOLDOWNVIEWERSETTINGS,Toggle Cooldown Settings,1
 55211,TRANSMOG_SITUATIONS_APPLY_DISABLED_TOOLTIP,You must select a valid option to apply changes,1
+55212,OUTFITTER_UPGRADE_BUTTON_TEXT_FORMAT,Upgrade Armor %d/%d %s,1
+55213,OUTFITTER_UPGRADE_INDICATOR_TEXT_FORMAT,|A:plunderstorm-icon-upgrade:16:14:2|a|cnGREEN_FONT_COLOR:+%d|r,1
+55215,OUTFITTER_UPGRADE_TOOLTIP_SUBTEXT,Upgrade to Next Rank,1
 55218,HOUSING_DASHBOARD_ENDEAVOR,Endeavors,1
 55219,JOURNEYS_TOOLTIP_VIEW_JOURNEY,<Click to view Journey>,1
 55220,HOUSING_DASHBOARD_TELEPORT_TO_PLOT,Teleport to Plot,1
@@ -24053,6 +24124,10 @@ And spread his flame to all Azeroth.",1
 55423,RECENT_ALLY_RAID_NAME_STRING_FORMAT,%s (%s),1
 55424,RECENT_ALLY_DELVE_NAME_STRING_FORMAT,%s (%s),1
 55425,RECENT_ALLY_MYTHIC_PLUS_DUNGEON_NAME_STRING_FORMAT,%s (%s),1
+55429,QUEUE_STATUS_WOWHACK_TITLE,Tales of the Storyteller,1
+55430,QUEUE_STATUS_WOWHACK_TELEPORT_OUT,Teleport to Quillgrave,1
+55431,QUEUE_STATUS_WOWHACK_TELEPORT_IN,Return to the Story,1
+55432,QUEUE_STATUS_WOWHACK_LEAVE,Leave Story,1
 55433,UNIT_NAMEPLATES_TARGET_NAME_PREVIEW,Target Name,1
 55434,UNIT_NAMEPLATES_SPELL_NAME_PREVIEW,Spell Name,1
 55435,JOURNEYS_MAX_LEVEL_LABEL,Maximum Renown,1
@@ -24078,8 +24153,8 @@ And spread his flame to all Azeroth.",1
 55476,HOUSING_EXTERIOR_CUSTOMIZATION_HOOKPOINT_EMPTY_TOOLTIP,Attach Fixture,1
 55477,HOUSING_EXTERIOR_CUSTOMIZATION_HOOKPOINT_OCCUPIED_TOOLTIP,Change Fixture,1
 55487,GAME_MENU_SHOW_REWARDS,Rewards,1
-55488,CHARACTER_SELECT_SHOW_REWARDS,[PH] Rewards,2
-55489,CHARACTER_SELECT_INFO_BUTTON,[PH] Info,2
+55488,CHARACTER_SELECT_SHOW_REWARDS,Talebound Rewards,2
+55489,CHARACTER_SELECT_INFO_BUTTON,Talebound Info,2
 55490,JOURNEYS_COMPANION_CONFIG_LABEL,Configure,1
 55493,REPORTING_MAJOR_CATEGORY_INAPPROPRIATE_DECOR,Inappropriate Decor Placement,1
 55494,HOUSING_DASHBOARD_REWARD_INTERIOR_TOOLTIP,Increase your Placed Decor Budget,1
@@ -24617,7 +24692,7 @@ And spread his flame to all Azeroth.",1
 56734,HOUSEFINDER_FRIEND,Friend,1
 56735,HUD_EDIT_MODE_SETTING_DAMAGE_METER_TEXT_SIZE,Text Size,1
 56736,HOUSING_ADVANCED_MODE_TUTORIAL_TEXT,"Advanced Mode gives you additional control over Decor using Move, Rotate, and Scale.",1
-56737,HOUSING_CLEANUP_MODE_TUTORIAL_TEXT,Cleanup Mode lets you remove multiple Decor quickly from you House.,1
+56737,HOUSING_CLEANUP_MODE_TUTORIAL_TEXT,Cleanup Mode lets you remove multiple Decor quickly from your House.,1
 56738,HOUSING_MODES_TUTORIAL_TEXT,There are multiple different Modes you can use to decorate your House however you want!,1
 56739,HOUSING_LAYOUT_MODE_STAIRS_TUTORIAL_TEXT,"Adding a Stairwell Room will create additional floors, which you can navigate here!",1
 56740,DAMAGE_METER_CURRENT_SESSION_SHORT,C,1
@@ -24831,6 +24906,11 @@ And spread his flame to all Azeroth.",1
 57070,CATALOG_SHOP_WOW_FLAVOR_TRR,Titan Reforged Realm,3
 57077,UNIT_NAMEPLATES_THREAT_DISPLAY_HEALTHBAR_COLOR,Health Bar Color,1
 57078,UNIT_NAMEPLATES_THREAT_DISPLAY_HEALTHBAR_COLOR_TOOLTIP,The Nameplate Health Bar will change color to reflect the current state of Threat on a unit.,1
+57079,WOWHACK_SPELLS_TREE_TITLE_CLASS1,Witch,1
+57080,WOWHACK_SPELLS_TREE_TITLE_CLASS2,Harbinger,1
+57081,WOWHACK_SPELLS_TREE_TITLE_CLASS3,Risen,1
+57082,WOWHACK_SPELLS_TREE_TITLE_CLASS4,Slayer,1
+57083,WOWHACK_SPELLS_TREE_TITLE_CLASS5,Inquisitor,1
 57084,RAID_CHAT_BUBBLES_TEXT,Instance and Raid Chat Bubbles,1
 57088,CAA_INTERRUPTIBLE_CAST_TEXT,Interruptible Cast,1
 57089,CAA_INTERRUPTED_CAST_TEXT,Target interrupted,1
@@ -25457,6 +25537,138 @@ And spread his flame to all Azeroth.",1
 58259,SLASH_COOLDOWNMANAGER4,/cooldownmanager,1
 58261,SLASH_CLICKCASTING2,/clickcasting,1
 58262,SLASH_CLICKCASTING4,/cc,1
+58265,FRAME_ACTION_EXIT,Exit,3
+58266,FRAME_ACTION_MENU,Menu,3
+58267,FRAME_ACTION_ROTATE_CHARACTER,Rotate Character,3
+58268,FRAME_ACTION_BACK,Back,3
+58269,FRAME_ACTION_QUICK_SELECT,Quick Select,3
+58270,FRAME_ACTION_CANCEL,Cancel,3
+58271,FRAME_ACTION_CLOSE,Close,3
+58272,FRAME_ACTION_INFO,Info,3
+58273,FRAME_ACTION_CHANGE_PAGE,Change Page,3
+58274,FRAME_ACTION_ZOOM,Zoom,3
+58275,FRAME_ACTION_ACCEPT,Accept,3
+58276,FRAME_ACTION_CONTINUE,Continue,3
+58277,FRAME_ACTION_COMPLETE,Complete,3
+58278,FRAME_ACTION_RELOAD_UI,Reload UI,3
+58279,FRAME_ACTION_PREVIOUS_ERROR,Previous Error,3
+58280,FRAME_ACTION_NEXT_ERROR,Next Error,3
+58281,FRAME_ACTION_CONFIRM,Confirm,3
+58282,FRAME_ACTION_FILTER,Filter,3
+58283,FRAME_ACTION_SIGNAL,Signal,3
+58284,FRAME_LABEL_MAIN_MENU,Main Menu,3
+58285,FRAME_LABEL_CUSTOM_RADIAL,Custom Radial,3
+58286,CONTEXT_ACTION_LABEL_MORE_ACTIONS,More,3
+58287,CONTEXT_ACTION_LABEL_OPTIONS,Options,3
+58288,CONTEXT_ACTION_LABEL_RESET_FILTERS,Reset Filters,3
+58289,CONTEXT_ACTION_LABEL_OPEN,Open,3
+58290,CONTEXT_ACTION_LABEL_DETAILS,Details,3
+58291,CONTEXT_ACTION_LABEL_MOVE,Move,3
+58292,CONTEXT_ACTION_LABEL_DELETE,Delete,3
+58293,CONTEXT_ACTION_LABEL_EXPAND,Expand,3
+58294,ACTION_LABEL_SELECT,Select,3
+58295,ACTION_LABEL_ROTATE,Rotate,3
+58296,ACTION_LABEL_MORE_INFO,More Info,3
+58297,ACTION_LABEL_LESS_INFO,Less Info,3
+58298,ACTION_LABEL_RESET_VIEW,Reset View,3
+58299,ACTION_LABEL_ZOOM_SLASH_ROTATE,Zoom/Rotate,3
+58300,ACTION_LABEL_RANDOMIZE_NAME,Randomize Name,3
+58301,ACTION_LABEL_RANDOMIZE_APPEARANCE,Randomize Appearance,3
+58302,ACTION_LABEL_TOGGLE_UI,Toggle UI,3
+58303,ACTION_LABEL_CYCLE_ERRORS,Cycle Errors,3
+58304,ACTION_LABEL_ADJUST_COLOR,Adjust Color,3
+58305,ACTION_LABEL_ADJUST_BRIGHTNESS,Adjust Brightness,3
+58306,ENABLE_GAMEPAD_UI,Enable Gamepad UI,3
+58307,OPTION_TOOLTIP_ENABLE_GAMEPAD_UI,When this is true the gamepad UI will be enabled,3
+58308,CONFIRM_CHAR_DELETE_INSTRUCTIONS_GAMEPAD,Press the button sequence to confirm.,3
+58310,FRAME_ACTION_TOGGLE_ITEM_COMPARE,Toggle Item Compare,1
+58311,FRAME_ACTION_HIDE_QUESTS,Hide Quests,1
+58312,FRAME_ACTION_SHOW_QUESTS,Show Quests,1
+58313,FRAME_ACTION_OPEN_FULLMAP,Fullscreen Map,1
+58314,FRAME_ACTION_OPEN_MAP_AND_QUESTS,Map & Quest Log,1
+58315,FRAME_ACTION_MAP_MARKER,Marker,1
+58316,FRAME_ACTION_MAP_LEVEL_CONTINENT,Continent,1
+58317,FRAME_ACTION_LOOT,Loot,1
+58318,FRAME_ACTION_GIVE,Give,1
+58319,CHARACTER_FRAME_FOCUS_ATTRIBUTES,Attributes,1
+58320,CONTEXT_ACTION_LABEL_BIND_TO_GAMEPAD_ACTION_BAR,Bind,1
+58321,CONTEXT_ACTION_LABEL_SELL,Sell,1
+58322,CONTEXT_ACTION_LABEL_USE,Use,1
+58323,CONTEXT_ACTION_LABEL_DESTROY_ITEM,Destroy,1
+58324,CONTEXT_ACTION_LABEL_EQUIP,Equip,1
+58325,CONTEXT_ACTION_LABEL_READ,Read,1
+58326,CONTEXT_ACTION_LABEL_SPLIT_ITEM_STACK,Split,1
+58327,CONTEXT_ACTION_LABEL_UNEQUIP_BAG,Unequip,1
+58328,CONTEXT_ACTION_LABEL_CLOSE_BAG,Close Bag,1
+58329,CONTEXT_ACTION_LABEL_MOVE_RAID_UNIT,Move,1
+58330,CONTEXT_ACTION_LABEL_MANAGE_BAG,Manage Bag,1
+58331,CONTEXT_ACTION_LABEL_BUY,Buy,1
+58332,CONTEXT_ACTION_LABEL_MULTI_BUY,Multi-Buy,1
+58333,CONTEXT_ACTION_LABEL_INSPECT,Inspect,1
+58334,CONTEXT_ACTION_LABEL_PLACE_RAID_UNIT,Place,1
+58335,CONTEXT_ACTION_LABEL_CANCEL_MOVE_RAID_UNIT,Cancel,1
+58336,CONTEXT_ACTION_LABEL_CAST,Cast,1
+58337,CONTEXT_ACTION_LABEL_AUTO_CAST,Toggle Auto Cast,1
+58338,CONTEXT_ACTION_LABEL_TRACK,Track,1
+58339,CONTEXT_ACTION_LABEL_FOCUS,Focus,1
+58340,CONTEXT_ACTION_LABEL_BUFFS,Buffs,1
+58341,CONTEXT_ACTION_LABEL_CANCEL_BUFF,Cancel Buff,1
+58342,CONTEXT_ACTION_LABEL_REPAIR,Repair,1
+58343,CONTEXT_ACTION_LABEL_CHARACTER_VIEWER,Character Viewer,1
+58344,CONTEXT_ACTION_LABEL_CHOOSE_REWARD,Choose Reward,1
+58345,ACTION_LABEL_CHANGE_NAME_AND_ICON_FOR_SET,Change Name/Icon,1
+58346,ACTION_LABEL_EQUIP_SET,Equip Set,1
+58347,ACTION_LABEL_SAVE_SET,Save Set,1
+58348,ACTION_LABEL_BIND_SET,Bind Set,1
+58349,ACTION_LABEL_DELETE_SET,Delete Set,1
+58350,ACTION_LABEL_CHAT_CHANNELS,Chat Channels,1
+58351,ACTION_LABEL_TAB_SETTINGS,Tab Settings,1
+58352,ACTION_LABEL_SEND,Send,1
+58353,RADIAL_LABEL_BAGS,Bags,1
+58354,RADIAL_LABEL_HUD_MODE,HUD Mode,1
+58355,RADIAL_LABEL_CHARACTER,Character,1
+58356,RADIAL_LABEL_TALENTS,Talents,1
+58357,RADIAL_LABEL_QUEST_MAPS,Quest & Maps,1
+58358,RADIAL_LABEL_GAME_MENU,Game Menu,1
+58359,RADIAL_LABEL_SPELLBOOK,Spellbook,1
+58360,RADIAL_LABEL_EDIT_CROSSBARS,Edit Crossbar,1
+58361,RADIAL_LABEL_MACROS,Macros,1
+58362,RADIAL_LABEL_SOCIAL,Social,1
+58363,RADIAL_LABEL_COMMUNITIES,Communities,1
+58364,RADIAL_LABEL_EDIT_RADIALS,Edit Radials,1
+58365,RADIAL_LABEL_FULL_MAP,Full Map,1
+58366,RADIAL_LABEL_SHOP,Shop,1
+58367,RADIAL_LABEL_CLOCK,Clock,1
+58368,RADIAL_LABEL_PROFESSIONS,Professions,1
+58369,RADIAL_LABEL_LOOT_ROLLS,Loot Rolls,1
+58370,RADIAL_LABEL_INSPECT,Inspect,1
+58371,RADIAL_LABEL_INVITE_UNINVITE,Invite/Uninvite,1
+58372,RADIAL_LABEL_TRADE,Trade,1
+58373,RADIAL_LABEL_FOLLOW,Follow,1
+58374,RADIAL_LABEL_LEAVE_PARTY,Leave Party,1
+58375,RADIAL_LABEL_READY_CHECK,Ready Check,1
+58376,RADIAL_LABEL_DANCE,Dance,1
+58377,RADIAL_LABEL_POINT,Point,1
+58378,RADIAL_LABEL_WAVE,Wave,1
+58379,RADIAL_LABEL_KNEEL,Kneel,1
+58380,RADIAL_LABEL_TRAIN,Train,1
+58381,RADIAL_LABEL_CHICKEN,Chicken,1
+58382,RADIAL_LABEL_ANGRY,Angry,1
+58383,RADIAL_LABEL_CHEER,Cheer,1
+58384,RADIAL_LABEL_TARGET_MENU,Target Menu,1
+58385,RADIAL_LABEL_TARGET_REPORT,Report Target,1
+58386,RADIAL_LABEL_NO_TARGET,No target,1
+58387,RADIAL_LABEL_NO_PLAYER_TARGET,No player target,1
+58388,RADIAL_LABEL_NO_PARTY,Not in party,1
+58389,RADIAL_LABEL_TALENTS_LOCKED,Talents locked,1
+58390,RADIAL_LABEL_NO_PERMISSIONS,You do not have group permissions,1
+58391,RADIAL_LABEL_TARGET_ACTIONS,Target Actions,1
+58392,RADIAL_LABEL_TARGET_EMOTES,Emotes,1
+58393,RADIAL_LABEL_GENERAL_CHAT,General Chat,1
+58394,RADIAL_LABEL_TARGET_CHAT,Target Chat,1
+58395,DELETE_GOOD_ITEM_GAMEPAD,Do you want to destroy %s?\n\nPress the button sequence to confirm.,1
+58396,DELETE_GOOD_QUEST_ITEM_GAMEPAD,Do you want to destroy %s?\n|cffff2020Destroying this item will also abandon any related quests.|r\n\nPress the button sequence to confirm.,1
+58397,GROUP_TARGETING_CLOSE,Close,1
 58398,TRANSMOG_SETS_NONE,You don't have any Set appearances,1
 58399,TRANSMOG_CUSTOM_SETS_NONE,You don't have any Custom Sets,1
 58401,SPELL_FAILED_CUSTOM_ERROR_2525,You have no secondary stats.,1
@@ -25478,6 +25690,164 @@ And spread his flame to all Azeroth.",1
 58420,OPTION_TOOLTIP_DECOR_LIGHT_RADIUS_INDICATOR_ENABLED,Enables Light Radius Indicators to show when placing Decor,1
 58423,HOUSING_SETTINGS_LABEL,Housing,1
 58424,SPELL_FAILED_CUSTOM_ERROR_2526,You must be near a major Loa temple in Zul'Aman to sound this drum.,1
+58425,OPTIONS_LABEL,IG Gamepad General,3
+58426,SKIP,Hold to Skip,3
+58427,TARGETING_HEADER,Targeting,1
+58428,PHRASES_DUNGEON,Dungeon,1
+58429,PHRASES_TARGET,Target,1
+58430,PHRASES_PRIMARY,Primary,1
+58431,PHRASES_SECONDARY,Secondary,1
+58432,PHRASES_DUNGEON_EVERY_ONE_READY,Everyone ready?,1
+58433,PHRASES_DUNGEON_READY,I'm ready,1
+58434,PHRASES_DUNGEON_NOT_READY,"Wait, don't pull",1
+58435,PHRASES_DUNGEON_THIS_WAY,This way,1
+58436,PHRASES_DUNGEON_WIPE,Run or wipe!,1
+58437,PHRASES_DUNGEON_ON_MY_WAY,On my way!,1
+58438,PHRASES_DUNGEON_INCOMING,Incoming!,1
+58439,PHRASES_DUNGEON_NEED_BUFF,Need Buffs,1
+58440,PHRASES_DUNGEON_HELP,Need help!,1
+58441,PHRASES_DUNGEON_OOM,Out of mana,1
+58442,PHRASES_DUNGEON_BRB,Be right back,1
+58443,PHRASES_TARGET_ATTACK,Attack %s,1
+58444,PHRASES_TARGET_INTERRUPT,Interrupt %s,1
+58445,PHRASES_TARGET_CROWD_CONTROL,Crowd control %s,1
+58446,PHRASES_TARGET_ATTACK_LAST,Attack %s last,1
+58447,PHRASES_TARGET_GET_AGGRO,Get aggro on %s,1
+58448,PHRASES_TARGET_HEAL,Heal %s,1
+58449,PHRASES_TARGET_CLEANSE,Cleanse %s,1
+58450,PHRASES_TARGET_RESURRECT,Battle rez %s,1
+58451,PHRASES_GENERAL_NEED_BUFF,Need Buff,1
+58452,PHRASES_GENERAL_WAIT,Wait!,1
+58453,PHRASES_GENERAL_SUMMON,I need a summon,1
+58454,PHRASES_GENERAL_OK,OK,1
+58455,PHRASES_GENERAL_LOOK_HERE,Look over here,1
+58456,PHRASES_GENERAL_LOOK_OUT,Look out!,1
+58457,PHRASES_GENERAL_REGROUP,Regroup on me,1
+58458,PHRASES_GENERAL_NEED_GROUP,Looking for group!,1
+58459,PHRASES_GENERAL_HURT,Need healing!,1
+58460,PHRASES_GENERAL_NO,No,1
+58461,PHRASES_GENERAL_YES,Yes,1
+58462,PHRASES_GENERAL_THANKS,Thanks!,1
+58463,PHRASES_GENERAL_NICE,Nice job!,1
+58464,EDIT_SLOT,|cFF7F7F7FSlot %i|r,1
+58465,ASSIGN_TEXT,Assign Text,1
+58466,DELETE_TEXT,Delete Text,1
+58467,CUSTOM_TAG,[Custom Text],1
+58468,EDIT_RADIAL_ENTRY,Entry,1
+58469,CLEAR_SLOT,Clear Slot,1
+58470,ERROR_NO_INTERACT_TARGET,Nothing to interact with!,1
+58471,ERROR_NO_FRAME_TO_FOCUS,No interface frame to focus!,1
+58472,TAB_LABEL_MAIN,Main,1
+58473,TAB_LABEL_EMOTE,Emote,1
+58474,TAB_LABEL_CHAT,Chat,1
+58475,TAB_LABEL_TARGET,Target,1
+58476,TAB_LABEL_PARTY,Party,1
+58477,TAB_LABEL_RAID,Raid,1
+58478,PAGE_LABEL_MAIN,Main Menu,1
+58479,PAGE_LABEL_MAIN_EXTRAS,Main Menu Extras,1
+58480,PAGE_LABEL_EMOTES,Emotes,1
+58481,PAGE_LABEL_CHAT_DUNGEON,Chat: Dungeon,1
+58482,PAGE_LABEL_CHAT_TARGET,Chat: Target,1
+58483,PAGE_LABEL_CHAT_PRIMARY,Chat: Primary,1
+58484,PAGE_LABEL_CHAT_SECONDARY,Chat: Secondary,1
+58485,PAGE_LABEL_TARGET_SOCIAL,Target: Social,1
+58486,PAGE_LABEL_TARGET_PARTY,Target: Party,1
+58487,PAGE_LABEL_TARGET_MARKERS,Target: Markers,1
+58488,PAGE_LABEL_PARTY_OPTIONS,Party: Options,1
+58489,PAGE_LABEL_RAID_OPTIONS,Raid: Options,1
+58490,PROMPT_SHORTCUTS,(Hold) Shortcuts,1
+58491,PROMPT_TARGETING,"(Tap) Target Enemy, (Hold) Targeting",1
+58492,PROMPT_PING,"Ping, (Hold) Ping Menu",1
+58493,PROMPT_AUTO_RUN,Auto-Run,1
+58494,PROMPT_SHORTCUT_ACTIONS,Shortcut Actions,1
+58495,PROMPT_TARGETING_ACTIONS,Targeting Actions,1
+58496,PROMPT_INSPECT_HUD,Inspect HUD,1
+58497,PROMPT_PARTY_TARGETING_ACTIONS,Party Targeting,1
+58498,PROMPT_TARGET_ENEMY,Target Enemy,1
+58499,PROMPT_NEXT_ACTION_PAGE,Next Action Page,1
+58500,PROMPT_PREVIOUS_ACTION_PAGE,Previous Action Page,1
+58501,PROMPT_CLEAR_TARGET_MARKER,Clear Target Marker,1
+58502,PROMPT_CLEAR_ALL_MARKERS,Clear All Markers,1
+58503,PROMPT_APPLY_TARGET_MARKER,Mark Target,1
+58504,PROMPT_SAY_IM_READY,Say: 'I'm ready!',1
+58505,PROMPT_OPEN_QUESTS,Open Quests,1
+58506,PROMPT_OPEN_BAGS,Open Bags,1
+58507,PROMPT_VIEW_QUEST_TRACKER,View Quest Tracker,1
+58508,PROMPT_VIEW_BUFFS,View Buffs,1
+58509,PROMPT_VIEW_CHAT,View Chat,1
+58510,PROMPT_INTERACT_TARGET,Target Interactions,1
+58511,PROMPT_SIT_DESCEND,Sit / Descend,1
+58512,PROMPT_FLIP_CAMERA,(Hold) Flip Camera,1
+58513,PROMPT_CENTER_CAMERA,Center Camera,1
+58514,PROMPT_ZOOM_OUT_CAMERA,Camera Zoom Out,1
+58515,PROMPT_ZOOM_IN_CAMERA,Camera Zoom In,1
+58516,PROMPT_TARGET_PREVIOUS_ENEMY,Previous Enemy Target,1
+58517,PROMPT_TARGET_NEXT_ENEMY,Next Enemy Target,1
+58518,PROMPT_TARGET_PREVIOUS_FRIEND,Previous Friendly Target,1
+58519,PROMPT_TARGET_NEXT_FRIEND,Next Friendly Target,1
+58520,PROMPT_TARGET_SELF,Target Self,1
+58521,PROMPT_GROUP_TARGETING,Party/Raid Targeting,1
+58522,PROMPT_CLEAR_TARGET,Clear Target,1
+58523,PROMPT_TARGET_FOCUS,Target Focus,1
+58524,PROMPT_TARGET_OF_TARGET,Target Of Target,1
+58525,PROMPT_TARGET_PREVIOUS,Previous Target,1
+58526,PROMPT_NAVIGATE_PARTY_FRAMES,Navigate Party Frames,1
+58527,PROMPT_EXIT_PARTY_TARGETING,Exit Party Targeting,1
+58528,PROMPT_FOCUS_UI,Focus/Unfocus Interface,1
+58529,PROMPT_SET_FOCUS,Set Focus,1
+58530,PROMPT_CLEAR_FOCUS,Clear Focus,1
+58531,PROMPT_RETICLE_TARGETING_MODE,Reticle Targeting,1
+58532,PROMPT_ANALOG_TARGETING_MODE,Analog Targeting,1
+58533,PROMPT_SWAP_RETICLE_TARGETING,Swap: Reticle Targeting,1
+58534,PROMPT_SWAP_ANALOG_TARGETING,Swap: Analog Targeting,1
+58535,PROMPT_FILTER_HOSTILE,Filter: Hostile,1
+58536,PROMPT_FILTER_FRIENDLY,Filter: Friendly,1
+58537,PROMPT_FILTER_ALL,Filter: All,1
+58538,PROMPT_NEXT_FRAME,Next Frame,1
+58539,PROMPT_PREVIOUS_FRAME,Previous Frame,1
+58540,PROMPT_TOGGLE_TOOLTIPS,Toggle Tooltips,1
+58541,PROMPT_EXIT,Exit,1
+58542,TARGET_FILTER_ALL,Target Filter: All,1
+58543,TARGET_FILTER_FRIENDLY,Target Filter: Friendly Only,1
+58544,TARGET_FILTER_ENEMY,Target Filter: Enemy Only,1
+58545,TARGET_MODE_RETICLE,Target Mode: HUD Reticle,1
+58546,TARGET_MODE_ANALOG,Target Mode: Analog Stick,1
+58547,GAMEPAD_ACTION_BAR_TOP_DISPLAY_NAME,Gamepad Top Bar,1
+58548,GAMEPAD_ACTION_BAR_LEFT_DISPLAY_NAME,Gamepad Left Bar,1
+58549,GAMEPAD_ACTION_BAR_RIGHT_DISPLAY_NAME,Gamepad Right Bar,1
+58550,GAMEPAD_ACTION_BAR_BOTTOM_DISPLAY_NAME,Gamepad Bottom Bar,1
+58551,GAMEPAD_ACTION_BAR_POSSESS_DISPLAY_NAME,Gamepad Possess Bar,1
+58552,GAMEPAD_ACTION_BAR_STANCE_DISPLAY_NAME,Gamepad Stance Bar,1
+58553,GAMEPAD_EDIT_FRAME_ATTEMPTED_MOVE_EMPTY_SLOT,Selected slot did not contain an action to move.,1
+58554,GAMEPAD_EDIT_FRAME_ABORT_BIND_PET_NOT_ACTIVE,Action binding canceled because pet is no longer active.,1
+58555,GAMEPAD_EDIT_FRAME_ABORT_MOVE_PET_NOT_ACTIVE,Action movement canceled because pet is no longer active.,1
+58556,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_TITLE,Binding,1
+58557,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_BIND_INSTRUCTION,Press any crossbar input to bind,1
+58558,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_CLOSE_WARNING,will bind the ability and not close this window.,1
+58559,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_EDIT_CROSSBARS_PROMPT,Edit Crossbars,1
+58560,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_CLOSE_PROMPT,Close,1
+58561,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_TITLE,Edit Crossbars,1
+58562,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_PICKUP_INSTRUCTION,Press a crossbar input to select an action to move.,1
+58563,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_PLACE_INSTRUCTION,Select a new slot for,1
+58564,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_CLOSE_WARNING_PICKUP,will select the ability and not close this window.,1
+58565,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_CLOSE_WARNING_PLACE,will bind the ability and not close this window.,1
+58566,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_UNDO_PROMPT,Undo,1
+58567,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_CLEAR_ACTION_PROMPT,Clear Action,1
+58568,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_CLOSE_PROMPT,Close,1
+58569,GAMEPAD_BIND_FAILURE_INVALID_STANDARD_SLOT,Attempted to bind to an invalid standard gamepad slot.,1
+58570,GAMEPAD_BIND_FAILURE_HARCODED_INTERACT_JUMP,Interact and Jump bindings cannot be replaced with other actions.,1
+58571,GAMEPAD_BIND_FAILURE_NO_ACTION_ON_CURSOR,Failed to pick up an action to bind to the gamepad slot.,1
+58572,GAMEPAD_BIND_FAILURE_GENERIC_FAIL,Failed to bind action to gamepad slot.,1
+58573,GAMEPAD_BIND_FAILURE_NO_ACTIVE_PET,The action cannot be assigned because there is no active pet.,1
+58574,GAMEPAD_BIND_FAILURE_INVALID_POSSESS_SLOT,Attempted to bind to an invalid gamepad possess bar slot.,1
+58575,GAMEPAD_BIND_FAILURE_NON_PET_ACTION,Only pet actions can be assigned to this slot.,1
+58576,GAMEPAD_BIND_FAILURE_FAILED_REBIND_OLD_ACTION,Failed to rebind old action to selected slot,1
+58577,GAMEPAD_MOVE_ACTION_FAILURE_INTERACT_JUMP,Gamepad Interact and Jump actions cannot be moved.,1
+58578,GAMEPAD_MOVE_ACTION_FAILURE_NO_PICK_UP,The action bound to the selected gamepad slot could not be moved.,1
+58579,GAMEPAD_MOVE_ACTION_FAILURE_UNKNOWN_PET_ACTION,The action bound to the selected gamepad slot could not be moved because the active pet doesn't know the action.,1
+58580,GAMEPAD_MOVE_ACTION_FAILURE_PLACEMENT_NO_LONGER_AVAILABLE,The action can no longer be placed in a gamepad slot.,1
+58581,GAMEPAD_POSSESS_BAR_MODIFICATION_NOT_POSSIBLE,Modifying this pet's actions is not possible.,1
+58582,GAMEPAD_CLEAR_ACTION_FAILURE_INTERACT_JUMP,Interact and Jump actions cannot be cleared from the gamepad action bar.,1
 58583,QUEST_HEADER_MISSING_UNSORTED,Unsorted,1
 58584,HOUSING_CORNERSTONE_GAMETIME_PERMISSION,You must have active Game Time to make this purchase.,1
 58585,TRADE_WARNING_CHANGED_OFFER,%s has changed their trade offer. Verify you are receiving the correct items and gold.,1
@@ -25491,8 +25861,68 @@ And spread his flame to all Azeroth.",1
 58597,CENSORED_LFG_CREATE_GROUP_EDIT,Edit,1
 58598,CENSORED_LFG_EDIT_GROUP,Your listing may still contain inappropriate content.\n\n|cffffd200The updated title or description has been flagged as potentially inappropriate. Do you want to edit it?|h,1
 58599,CENSORED_LFG_GROUP_HEADER_WARNNG,Title or description flagged as inappropriate,1
+58600,GAMEPAD_LABEL,Gamepad,3
+58601,INVERT_GAMEPAD_PITCH,Invert Gamepad Pitch,1
+58602,OPTION_TOOLTIP_INVERT_GAMEPAD_PITCH,Invert the way that the gamepad right stick pitches the camera.,1
+58603,INVERT_GAMEPAD_YAW,Invert Gamepad Yaw,1
+58604,OPTION_TOOLTIP_INVERT_GAMEPAD_YAW,Invert the way that the gamepad right stick yaws the camera.,1
+58605,GAMEPAD_SHOW_LEGEND,Show Input Legend,1
+58606,OPTION_TOOLTIP_GAMEPAD_SHOW_LEGEND,Always show the gamepad action list on screen,1
+58607,GAMEPAD_SHOW_EMPTY_ACTIONBARS,Show Empty Action Bars,1
+58608,OPTION_TOOLTIP_GAMEPAD_SHOW_EMPTY_ACTIONBARS,Show all gamepad action bars even if they have no abilities bound,1
+58609,GAMEPAD_MODIFIER_LABEL,HUD Modifier,1
+58610,GAMEPAD_MODIFIER_TOGGLE,Press to Toggle,1
+58611,OPTIONS_TOOLTIP_GAMEPAD_MODIFIER_TOGGLE,Toggle the HUD Modifier by tapping instead of holding and releasing the button.,1
+58612,TARGETING_MODE,Targeting Mode,1
+58613,TARGETING_MODE_DESCRIPTION,"Reticle Aiming: While the Targeting Modifier is active, move the HUD reticle in the center of the screen over a unit to target it.\n\nAnalog Stick Aiming: While the Targeting Modifier is active, tilt the Right Stick toward a unit to target it.",1
+58614,TARGETING_MODE_RETICLE,Reticle Aiming,1
+58615,TARGETING_MODE_ANALOG,Analog Stick Aiming,1
+58616,FOCUS_MODIFICATIONS_HEADER,Frame Focus Style,1
+58617,COLOR_GOLD,Gold,1
+58618,COLOR_BLACK,Black,1
+58619,COLOR_BLUE,Blue,1
+58620,FOCUS_GLOW_COLOR,Focus Glow Color,1
+58621,OPTION_TOOLTIP_FOCUS_GLOW_COLOR,Change the color of the glow around focused frames.,1
+58622,FOCUS_OPACITY,Focus Opacity,1
+58623,OPTION_TOOLTIP_FOCUS_OPACITY,"Change the glow opacity, set to 0 to make the glow disappear.",1
+58624,FOCUS_PROMPT_LEGEND_OPACITY,Footer Background Opacity,1
+58625,OPTIONS_TOOLTIP_FOCUS_PROMPT_LEGEND_OPACITY,Change the opacity used for all input legend footer background textures.,1
+58626,RAID_TARGETING_OPTIONS,Raid Targeting Options,1
+58627,RAID_TARGETING_OPTIONS_HOVER_MODE,Hover Mode,1
+58628,OPTIONS_TOOLTIP_RAID_TARGETING_OPTIONS_HOVER_MODE,"While raid targeting, spells will target the indicated player without changing the player's current target.",1
+58629,RAID_TARGETING_OPTIONS_RIGHT_STICK,Use Right Stick,1
+58630,OPTIONS_TOOLTIP_RAID_TARGETING_OPTIONS_RIGHT_STICK,"While raid targeting, the Right Stick will be used to move the cursor instead of the DPad.",1
+58631,GAMEPAD_POSSESS_BAR_OVERRIDE,Possess Bar Override,1
+58632,OPTIONS_TOOLTIP_GAMEPAD_POSSESS_BAR_OVERRIDE,"When the possess action bar is displayed, the selected action bar will temporarily be replaced with it.",1
+58633,GAMEPAD_STANCE_BAR_OVERRIDE,Stance Bar Override,1
+58634,OPTIONS_TOOLTIP_GAMEPAD_STANCE_BAR_OVERRIDE,"When the stance action bar is displayed, the selected action bar will temporarily be replaced with it.",1
+58635,GAMEPAD_POSSESS_BAR_SPECIAL_PAGE,Special Page,1
+58636,GAMEPAD_STANCE_BAR_NONE,None,1
+58637,GAMEPAD_BAR_PAGE1_LEFT,Page 1 Left Bar,1
+58638,GAMEPAD_BAR_PAGE1_RIGHT,Page 1 Right Bar,1
+58639,GAMEPAD_BAR_PAGE1_BOTTOM,Page 1 Bottom Bar,1
+58640,GAMEPAD_BAR_PAGE2_TOP,Page 2 Top Bar,1
+58641,GAMEPAD_BAR_PAGE2_LEFT,Page 2 Left Bar,1
+58642,GAMEPAD_BAR_PAGE2_RIGHT,Page 2 Right Bar,1
+58643,GAMEPAD_BAR_PAGE2_BOTTOM,Page 2 Bottom Bar,1
+58644,GAMEPAD_BAR_PAGE3_TOP,Page 3 Top Bar,1
+58645,GAMEPAD_BAR_PAGE3_LEFT,Page 3 Left Bar,1
+58646,GAMEPAD_BAR_PAGE3_RIGHT,Page 3 Right Bar,1
+58647,GAMEPAD_BAR_PAGE3_BOTTOM,Page 3 Bottom Bar,1
+58648,GAMEPAD_ACTION_BAR_INPUT_PROMPT_TOGGLE,Show Input Prompts,1
+58649,OPTIONS_TOOLTIP_GAMEPAD_ACTION_BAR_INPUT_PROMPT_TOGGLE,Displays input prompts on the active gamepad action bar's buttons.,1
+58650,MAP_USE_SOFT_CURSOR_LABEL,Use Soft Cursor,1
+58651,MAP_USE_SOFT_CURSOR_TOOLTIP,If the map should use a soft cursor that moves around or has a centered point that the map moves around,1
+58652,LAYOUT_STYLE_GAMEPAD,Gamepad,1
 58653,HUD_EDIT_MODE_RAID_WARNING_LABEL,Raid Warnings,1
-58668,HUD_EDIT_MODE_SETTING_STATUS_TACKING_BAR_SIZE,Size,1
+58663,LIGHTING_MODE,Secondary Lighting,3
+58664,OPTION_TOOLTIP_LIGHTING_MODE,Controls the detail level of secondary lighting effects,3
+58668,HUD_EDIT_MODE_SETTING_STATUS_TACKING_BAR_SIZE,Width,1
+58672,VIDEO_OPTIONS_ADVANCEDLIGHT_DISABLED,Secondary lighting effects are disabled.,3
+58673,VIDEO_OPTIONS_ADVANCEDLIGHT_LOW,Secondary lighting effects run at lowest grid resolution. World lights are not used.,3
+58674,VIDEO_OPTIONS_ADVANCEDLIGHT_MEDIUM,Secondary lighting effects run at moderate grid resolution. World lights cast secondary lighting.,3
+58676,VIDEO_OPTIONS_ADVANCEDLIGHT_HIGH,Secondary lighting effects run at moderate grid resolution. World lights cast secondary lighting. More light samples are used.,3
+58678,VIDEO_OPTIONS_ADVANCEDLIGHT_ULTRA,Secondary lighting effects run at high grid resolution. World lights cast secondary lighting. Maximum light samples are used.,3
 58679,CENSORED_LFG_CREATE_GROUP_DECLINE_EDIT,No,1
 58688,CENSORED_LFG_EDIT_UNCHANGED,Potentially inappropriate title and description have not been changed.,1
 58689,ENDEAVOR_XP_TOOLTIP_TITLE,House XP Available,1
@@ -25667,6 +26097,8 @@ And spread his flame to all Azeroth.",1
 58940,SPELL_FAILED_CUSTOM_ERROR_2610,This wick is still souldbound to its finder. Try again in a moment.,1
 58941,WORLD_TIER_HEROIC,Heroic,1
 58942,WORLD_TIER_MYTHIC,Mythic,1
+58943,SPELL_FAILED_CUSTOM_ERROR_2611,There is no enemy in range.,1
+58944,ERR_ACTION_BUTTON_SPELL_NOT_ALLOWED,That ability can't be placed there.,1
 58957,PING_TARGET_OPTION,Ping Target,1
 58959,PING_TARGET_OPTION_ENVIRONMENT,Environment,1
 58960,OPTION_TOOLTIP_PING_TARGET_ENVIRONMENT,"Pings will only hit environmental objects or locations in the world, ignoring all units.",1
@@ -25718,6 +26150,9 @@ And spread his flame to all Azeroth.",1
 59084,HOUSING_DECOR_CUSTOMIZATION_PET_ASSIGN,Assign Pet,1
 59085,HOUSING_DECOR_CUSTOMIZATION_PET_BEHAVIOR,Behavior,1
 59089,CHAT_PING_GET,%s:\32,1
+59110,HUD_EDIT_MODE_SETTING_END_CAP_HIDDEN,Hidden,1
+59111,HUD_EDIT_MODE_END_CAP_LEFT_LABEL,End Cap (Left),1
+59112,HUD_EDIT_MODE_END_CAP_RIGHT_LABEL,End Cap (Right),1
 59113,ERR_HOUSING_BLUEPRINT_REQUIREMENT_LOCATION,You must be at your House to import a Blueprint,1
 59114,ERR_HOUSING_BLUEPRINT_REQUIREMENT_BUDGETS,You do not have enough placement budgets to import this Blueprint.,1
 59115,ERR_HOUSING_BLUEPRINT_REQUIREMENT_BUDGET_DECOR,You do not have enough Decor placement budget to import this Blueprint.,1
@@ -25742,6 +26177,10 @@ And spread his flame to all Azeroth.",1
 59138,ITEM_MOD_ARCANE_PENETRATION_SHORT,Arcane Penetration,1
 59140,SHOW_PINGS_ON_RAID_FRAMES,Show Pings on Raid Frames,1
 59141,OPTION_TOOLTIP_SHOW_PINGS_ON_RAID_FRAMES,Display ping indicators on raid frames when a player receives a ping.,1
+59146,HUD_EDIT_MODE_GROUP_FINDER_LABEL,Group Finder,1
+59147,SHOW_ITEM_TOASTS,Show Item Toasts,1
+59151,SHOW_COLLECTION_TOASTS,Show Collection Toasts,1
+59153,TOAST_SETTINGS_LABEL,Toasts,1
 59154,NAME_DELIMITER,-,3
 59156,HUD_EDIT_MODE_SETTING_PERSONAL_RESOURCE_DISPLAY_HIDE_ALT_POWER_BAR,Hide Alternate Power Bar,1
 59157,HUD_EDIT_MODE_PERSONAL_RESOURCE_DISPLAY_NO_ALT_POWER_BAR_TOOLTIP,The Personal Resource Display doesn't show an Alternate Power Bar for your Class and current Specialization.,1
@@ -25755,6 +26194,58 @@ And spread his flame to all Azeroth.",1
 59353,PING_TARGET_ENVIRONMENT,Environment,1
 59354,PING_TARGET_UNITS,Units,1
 59356,FULL_PLAYER_NAME_WITH_SEPARATOR,%s%s%s,1
+59358,TOOLTIP_ITEM_STAT_SPELL_RESISTANCE_ALL_SCHOOLS_INCREASE,+%1$d to All Resistances,1
+59359,TOOLTIP_ITEM_STAT_SPELL_RESISTANCE_ALL_SCHOOLS_DECREASE,-%1$d to All Resistances,1
+59360,ITEM_MOD_SPELL_RESISTANCE_ALL_SCHOOLS_SHORT,Spell Resistance,1
+59361,ITEM_MOD_SPELL_RESISTANCE_ALL_SCHOOLS,Increases spell resistance by %s.,1
+59369,ITEM_MOD_ATTACK_POWER_VS_HUMANOID_SHORT,Attack Power Vs Humanoids,1
+59370,ITEM_MOD_ATTACK_POWER_VS_ELEMENTAL_SHORT,Attack Power Vs Elementals,1
+59371,ITEM_MOD_ATTACK_POWER_VS_DEMON_SHORT,Attack Power Vs Demons,1
+59372,ITEM_MOD_ATTACK_POWER_VS_UNDEAD_SHORT,Attack Power Vs Undead,1
+59373,ITEM_MOD_ATTACK_POWER_VS_DRAGONKIN_SHORT,Attack Power Vs Dragonkin,1
+59374,ITEM_MOD_ATTACK_POWER_VS_GIANT_SHORT,Attack Power Vs Giants,1
+59375,ITEM_MOD_ATTACK_POWER_VS_BEAST_SHORT,Attack Power Vs Beasts,1
+59376,ITEM_MOD_ATTACK_POWER_VS_MECHANICAL_SHORT,Attack Power Vs Mechanical,1
+59377,ITEM_MOD_SPELL_DAMAGE_VS_HUMANOID_SHORT,Spell Damage Vs Humanoids,1
+59378,ITEM_MOD_SPELL_DAMAGE_VS_ELEMENTAL_SHORT,Spell Damage Vs Elementals,1
+59379,ITEM_MOD_SPELL_DAMAGE_VS_DEMON_SHORT,Spell Damage Vs Demons,1
+59380,ITEM_MOD_SPELL_DAMAGE_VS_UNDEAD_SHORT,Spell Damage Vs Undead,1
+59381,ITEM_MOD_SPELL_DAMAGE_VS_DRAGONKIN_SHORT,Spell Damage Vs Dragonkin,1
+59382,ITEM_MOD_SPELL_DAMAGE_VS_GIANT_SHORT,Spell Damage Vs Giants,1
+59383,ITEM_MOD_SPELL_DAMAGE_VS_BEAST_SHORT,Spell Damage Vs Beasts,1
+59384,ITEM_MOD_SPELL_DAMAGE_VS_MECHANICAL_SHORT,Spell Damage Vs Mechanical,1
+59385,TOOLTIP_ITEM_STAT_AP_VS_HUMANOID_INCREASE,Equip: +%1$d Attack Power when fighting Humanoids.,1
+59386,TOOLTIP_ITEM_STAT_AP_VS_HUMANOID_DECREASE,Equip: -%1$d Attack Power when fighting Humanoids.,1
+59387,TOOLTIP_ITEM_STAT_AP_VS_ELEMENTAL_INCREASE,Equip: +%1$d Attack Power when fighting Elementals.,1
+59388,TOOLTIP_ITEM_STAT_AP_VS_ELEMENTAL_DECREASE,Equip: -%1$d Attack Power when fighting Elementals.,1
+59389,TOOLTIP_ITEM_STAT_AP_VS_DEMON_INCREASE,Equip: +%1$d Attack Power when fighting Demons.,1
+59390,TOOLTIP_ITEM_STAT_AP_VS_DEMON_DECREASE,Equip: -%1$d Attack Power when fighting Demons.,1
+59391,TOOLTIP_ITEM_STAT_AP_VS_UNDEAD_INCREASE,Equip: +%1$d Attack Power when fighting the Undead.,1
+59392,TOOLTIP_ITEM_STAT_AP_VS_UNDEAD_DECREASE,Equip: -%1$d Attack Power when fighting the Undead.,1
+59393,TOOLTIP_ITEM_STAT_AP_VS_DRAGONKIN_INCREASE,Equip: +%1$d Attack Power when fighting Dragonkin.,1
+59394,TOOLTIP_ITEM_STAT_AP_VS_DRAGONKIN_DECREASE,Equip: -%1$d Attack Power when fighting Dragonkin.,1
+59395,TOOLTIP_ITEM_STAT_AP_VS_GIANT_INCREASE,Equip: +%1$d Attack Power when fighting Giants.,1
+59396,TOOLTIP_ITEM_STAT_AP_VS_GIANT_DECREASE,Equip: -%1$d Attack Power when fighting Giants.,1
+59397,TOOLTIP_ITEM_STAT_AP_VS_BEAST_INCREASE,Equip: +%1$d Attack Power when fighting Beasts.,1
+59398,TOOLTIP_ITEM_STAT_AP_VS_BEAST_DECREASE,Equip: -%1$d Attack Power when fighting Beasts.,1
+59399,TOOLTIP_ITEM_STAT_AP_VS_MECHANICAL_INCREASE,Equip: +%1$d Attack Power when fighting Mechanical beings.,1
+59400,TOOLTIP_ITEM_STAT_AP_VS_MECHANICAL_DECREASE,Equip: -%1$d Attack Power when fighting Mechanical beings.,1
+59401,TOOLTIP_ITEM_STAT_SD_VS_HUMANOID_INCREASE,Equip: Increases damage done by your spells and effects by up to %1$d when fighting Humanoids.,1
+59402,TOOLTIP_ITEM_STAT_SD_VS_HUMANOID_DECREASE,Equip: Decreases damage done by your spells and effects by up to %1$d when fighting Humanoids.,1
+59403,TOOLTIP_ITEM_STAT_SD_VS_ELEMENTAL_INCREASE,Equip: Increases damage done by your spells and effects by up to %1$d when fighting Elementals.,1
+59404,TOOLTIP_ITEM_STAT_SD_VS_ELEMENTAL_DECREASE,Equip: Decreases damage done by your spells and effects by up to %1$d when fighting Elementals.,1
+59405,TOOLTIP_ITEM_STAT_SD_VS_DEMON_INCREASE,Equip: Increases damage done by your spells and effects by up to %1$d when fighting Demons.,1
+59406,TOOLTIP_ITEM_STAT_SD_VS_DEMON_DECREASE,Equip: Decreases damage done by your spells and effects by up to %1$d when fighting Demons.,1
+59407,TOOLTIP_ITEM_STAT_SD_VS_UNDEAD_INCREASE,Equip: Increases damage done by your spells and effects by up to %1$d when fighting the Undead.,1
+59408,TOOLTIP_ITEM_STAT_SD_VS_UNDEAD_DECREASE,Equip: Decreases damage done by your spells and effects by up to %1$d when fighting the Undead.,1
+59409,TOOLTIP_ITEM_STAT_SD_VS_DRAGONKIN_INCREASE,Equip: Increases damage done by your spells and effects by up to %1$d when fighting Dragonkin.,1
+59410,TOOLTIP_ITEM_STAT_SD_VS_DRAGONKIN_DECREASE,Equip: Decreases damage done by your spells and effects by up to %1$d when fighting Dragonkin.,1
+59411,TOOLTIP_ITEM_STAT_SD_VS_GIANT_DECREASE,Equip: Decreases damage done by your spells and effects by up to %1$d when fighting Giants.,1
+59412,TOOLTIP_ITEM_STAT_SD_VS_GIANT_INCREASE,Equip: Increases damage done by your spells and effects by up to %1$d when fighting Giants.,1
+59413,TOOLTIP_ITEM_STAT_SD_VS_BEAST_INCREASE,Equip: Increases damage done by your spells and effects by up to %1$d when fighting Beasts.,1
+59414,TOOLTIP_ITEM_STAT_SD_VS_BEAST_DECREASE,Equip: Decreases damage done by your spells and effects by up to %1$d when fighting Beasts.,1
+59415,TOOLTIP_ITEM_STAT_SD_VS_MECHANICAL_INCREASE,Equip: Increases damage done by your spells and effects by up to %1$d when fighting Mechanical beings.,1
+59416,TOOLTIP_ITEM_STAT_SD_VS_MECHANICAL_DECREASE,Equip: Decreases damage done by your spells and effects by up to %1$d when fighting Mechanical beings.,1
 59417,CDMSND_SHORT_BELL_TREE,BellTree,1
 59418,CDMSND_SHORT_BIG_POT,BigPot,1
 59419,CDMSND_SHORT_BLADES,Blades,1
@@ -25787,6 +26278,10 @@ And spread his flame to all Azeroth.",1
 59448,SOCIAL_TAB_UNAVAILABLE,The %s feature is unavailable due to your account's privacy settings. Some social features are restricted.,3
 59449,VISITABLE_URL67,https://support.blizzard.com/help/article/000384713,3
 59450,GAMEMENU_EXTERNALEVENT_FAILURE,"Something went wrong. Try restarting the game from the Battle.net Desktop App. If the problem persists, please see our support article: |HurlIndex:67|h|cnVISITABLE_URL_DEFAULT_CHAT_LINK_COLOR:https://support.blizzard.com/help/article/000384713|r|h.",1
+59451,TOOLTIP_ITEM_STAT_SPELL_HEALING_INCREASE_DAMAGE_INCREASE,Equip: Increases healing done by up to %1$d and increases damage done by up to %2$d for all magical spells and effects.,1
+59452,TOOLTIP_ITEM_STAT_SPELL_HEALING_INCREASE_DAMAGE_DECREASE,Equip: Increases healing done by up to %1$d and decreases damage done by up to %2$d for all magical spells and effects.,1
+59453,TOOLTIP_ITEM_STAT_SPELL_HEALING_DECREASE_DAMAGE_INCREASE,Equip: Decreases healing done by up to %1$d and increases damage done by up to %2$d for all magical spells and effects.,1
+59454,TOOLTIP_ITEM_STAT_SPELL_HEALING_DECREASE_DAMAGE_DECREASE,Equip: Decreases healing done by up to %1$d and decreases damage done by up to %2$d for all magical spells and effects.,1
 59455,ERR_HOUSING_BLUEPRINT_REQUIREMENT_ROOM_UNCOLLECTED,You have not unlocked this Room.,1
 59456,SPELL_FAILED_CUSTOM_ERROR_2669,You must be afflicted by Hex Lord's Doom to use this item.,1
 59457,ADDING_FRIENDS_DISABLED,Adding friends is disabled by your privacy settings.,3
@@ -25806,6 +26301,7 @@ And spread his flame to all Azeroth.",1
 59477,UNIT_NAMEPLATES_SHOW_FRIENDLY_REALM_NAME,Realm Name,1
 59478,OPTION_TOOLTIP_UNIT_NAMEPLATES_SHOW_FRIENDLY_REALM_NAME,Show friendly players' realm name in their nameplates,1
 59479,CHAR_CREATE_NO_AVAILABLE_CLASSES,This race has no available classes,3
+59482,TOOLTIP_EXPAND_HINT,|cffBCBCBCHold %s for additional info.|r,1
 59483,SLASH_CAA_PLAY_SOUND,playsound,1
 59484,SLASH_CAA_HELP_PLAY_SOUND,[%d - %d] - Plays a combat audio alert sound,1
 59485,SLASH_CAA_PLAY_SOUND_NARRATED,play sound,1
@@ -25894,7 +26390,7 @@ And spread his flame to all Azeroth.",1
 59604,SOCIAL_QUEUE_QUEUED_FOR_STANDALONE,Queued for,3
 59605,SOCIAL_UI_FRIENDS_LIST_PARTY_BUTTON_OFFLINE_TOOLTIP,Player Offline,3
 59606,SOCIAL_UI_FRIENDS_LIST_PARTY_DROPDOWN_ICON_NAME_FORMAT,%s %s,3
-59607,SOCIAL_UI_BATTLE_NET_FRIEND_TAGS_LABEL,Add Tags [%d],3
+59607,SOCIAL_UI_BATTLE_NET_FRIEND_TAGS_LABEL,Add Tags,3
 59608,SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_PROFESSIONS,Professions,3
 59609,SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_PVP,PvP,3
 59610,SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_RAIDING,Raiding,3
@@ -26031,12 +26527,18 @@ And spread his flame to all Azeroth.",1
 59752,RANDOM_TRAINING_GROUNDS_BATTLEGROUNDS_LABEL,Random Battlegrounds,1
 59753,DECOR_INSTANCE_TOOLTIP_PET_BED,Current Pet: %s,1
 59754,DECOR_INSTANCE_TOOLTIP_PET_BED_UNASSIGNED,Unassigned,1
+59755,SCENARIO_ACTIVE_POWERS,Active Powers (%d),1
 59756,HOUSING_DECOR_CUSTOMIZATION_PET_UNAVAILABLE_OUTSIDE,Unavailable outside,1
 59757,RANDOM_TRAINING_GROUNDS_ARENAS_LABEL,Random Arenas,1
 59758,RANDOM_TRAINING_GROUNDS_ARENA_DESC,Practice in a 3v3 arena against game-controlled opponents.,1
 59759,BONUS_TRAINING_GROUNDS,Bonus Battlegrounds,1
 59760,SPECIFIC_TRAINING_GROUNDS,Specific Battlegrounds,1
 59761,HOUSING_BLUEPRINT_HYPERLINK_TEXT,Housing Blueprint,1
+59765,SCRIBE_UNSPENT_TALENTS,Unspent|nTalents,1
+59766,SCRIBE_FRAME_TITLE,The Scribe,1
+59767,BINDING_NAME_TOGGLESCRIBE,Toggle Scribe,1
+59768,SCRIBE_BUTTON,The Scribe's Talents,1
+59769,SCRIBE_PROGRESS_BAR_FORMAT,%d / %d,1
 59770,REPORTING_MAJOR_CATEGORY_INAPPROPRIATE_BLUEPRINT,Inappropriate Blueprint,1
 59771,REPORTING_MINOR_CATEGORY_HOUSING_BLUEPRINT,Housing Blueprint,5
 59772,HOUSING_BLUEPRINT_REPORT,Report Blueprint,1
@@ -26055,6 +26557,7 @@ And spread his flame to all Azeroth.",1
 59787,HUD_EDIT_MODE_LOSS_OF_CONTROL_LABEL,Loss of Control,1
 59788,HUD_EDIT_MODE_SETTING_LOSS_OF_CONTROL_SIZE,Size,1
 59789,JOURNEYS_HIGHLIGHT_LEVEL_LABEL,Level %d,1
+59790,TRANSMOG_SLOT_WARNING_WRONG_ARMOR_TYPE_EQUIPPED,This armor type is not currently equipped.,1
 59791,TIERED_ENTRANCE_LOCKED_DEFAULT_TOOLTIP_LAIRS,Lair is locked.,1
 59792,LAIRS_PARTY_MEMBER_INELIGIBLE_FOR_TIER_TOOLTIP,%s has not unlocked this tier,1
 59793,HOUSE_RESET_SUCCESS_MESSAGE,House has been successfully reset!,1
@@ -26072,7 +26575,11 @@ And spread his flame to all Azeroth.",1
 59806,PLAYER_DIFFICULTY_WORLD_RAID,World,1
 59807,LOCALE_DISPLAY_NAME_ZHTW,Chinese (Traditional),3
 59808,LOCALE_DISPLAY_NAME_ZHCN,Chinese (Simplified),3
+59810,TRANSMOG_ACTIVE_SLOT_TITLE_FORMAT,$slot ($option),1
 59811,HOUSING_BLUEPRINT_COLLECTION_COUNT_SIMPLE_FMT,%d/%d,1
+59812,SCRIBE_SELECT_BUTTON_TEXT,Activate,1
+59813,SCRIBE_TALE_IN_PROGRESS_WARNING,Return to the Scribe to make changes.,1
+59814,SCRIBE_TALENT_FRAME_LOCKED_TALE_IN_PROGRESS,Complete Tale to Activate,1
 59818,COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_FLASHING_ANIMATION,Flashing Animation,1
 59819,OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_FLASHING_ANIMATION,Animate the displayed graphical dispel overlay if the group member has a dispellable debuff on them.,1
 59820,SPELL_FAILED_CUSTOM_ERROR_2670,"Only usable on Midnight Season 2 weapons, trinkets, and necklaces.",1
@@ -26128,6 +26635,12 @@ And spread his flame to all Azeroth.",1
 59921,UNIT_NAMEPLATES_CLASS_COLOR_NONE,None,1
 59923,GREAT_VAULT_REWARDS_CONCESSION_THRESHOLD,"Unlock %d or more Raid, Dungeon, or World rewards in the Great Vault to unlock the %s reward.",1
 59924,ENDEAVOR_TOOLTIP_CURRENCY_TOTAL_NO_MAX,Total: %s,1
+59925,HUD_EDIT_MODE_SETTING_BOSS_FRAME_USE_HORIZONTAL_LAYOUT,Use Horizontal Layout,1
+59926,HUD_EDIT_MODE_SETTING_BOSS_FRAME_GROW_DIRECTION,Grow From,1
+59927,HUD_EDIT_MODE_SETTING_BOSS_FRAME_GROW_DIRECTION_LEFT,Left,1
+59928,HUD_EDIT_MODE_SETTING_BOSS_FRAME_GROW_DIRECTION_CENTER,Center,1
+59929,HUD_EDIT_MODE_SETTING_BOSS_FRAME_GROW_DIRECTION_RIGHT,Right,1
+59930,COLLECTED_APPEARANCE,Appearance Collection,1
 59931,WORLD_MAP_PLAYER_COORDS,"Player: %.1f, %.1f",1
 59932,WORLD_MAP_CURSOR_COORDS,"Cursor: %.1f, %.1f",1
 59933,SETTINGS_MAP_COORDS_SECTION,Map Coordinates,1
@@ -26138,6 +26651,8 @@ And spread his flame to all Azeroth.",1
 59938,SLASH_MAPPIN1,/mappin,1
 59944,DISCORD_MESSAGE_FAILED_TO_SEND,Message delivery error. View message on Discord.,1
 59945,WORLD_MAP_PLAYER_COORDS_MAP_NAME,"Player: %.1f, %.1f (%s)",1
+59947,WOWHACK_ATTACH_PARTY_FRAMES_TO_CHAT,Attach Party Frames to Chat,1
+59948,WOWHACK_DETACH_PARTY_FRAMES_TO_CHAT,Detach Party Frames from Chat,1
 59953,LAIRS_CAN_ENTER,The group leader has selected %s difficulty. You may now enter.,1
 59954,ERR_HOUSING_RESULT_BLUEPRINT_TYPE_LOCATION_INVALID,You can't save or import Blueprints of that type from this location.,1
 59955,COOLDOWN_VIEWER_TRINKET_NO_AURA_TOOLTIP_LABEL,No buff to track | Trinket Buff %d,1
@@ -26155,23 +26670,64 @@ And spread his flame to all Azeroth.",1
 59977,WORLD_MAP_CURSOR_COORDS_INTEGER,"Cursor: %d, %d",1
 59978,WORLD_MAP_PLAYER_COORDS_MAP_NAME_INTEGER,"Player (%3$s): %1$d, %2$d",1
 59979,HUD_EDIT_MODE_SETTING_MINIMAP_PLAYER_COORDS,Show Player Coordinates,3
+59984,BINDING_NAME_WOWHACKULTIMATE,Ultimate,1
 59996,HOUSING_BLUEPRINT_EXPORT_STAIRWELL_WARNING,Saving a stairwell room will save the entire stairwell.,1
+60003,SHOW_LEARNED_RECIPE_TOASTS,Show Recipe Toasts,1
+60004,OPTION_TOOLTIP_SHOW_LEARNED_RECIPE_TOASTS,Enabling this option will display toasts when profession recipes are learned.,1
 60006,ARE_YOU_SURE_GLOBAL,Are you sure?,1
+60014,BULK_PURCHASE_RESULT_FAILURE_MISSING_ACHIEVEMENT,[ph] You have not obtained the required achievement.,3
+60015,SERVER_VALIDATION_PRODUCT_MISSING_ACHIEVEMENT,[ph] Requires Achievement: '%s',3
+60016,TALE_PARTY_MEMBER_INELIGIBLE_FOR_TIER_TOOLTIP,%s has not unlocked this tier,1
+60017,TALE_GROUP_DIFFICULTY_DISABLED_TOOLTIP,The difficulty cannot be changed while a Tale is in progress.,1
+60025,GENERIC_TRAIT_FRAME_WOWHACK_OUTFITTER_TITLE,Outfitter,1
+60026,GENERIC_TRAIT_FRAME_WOWHACK_ANTIQUARIAN_TITLE,Antiquarian,1
 60031,SPELL_FAILED_CUSTOM_ERROR_2710,Nalorakk does not grant you passage. You must first earn their favor by progressing The Labyrinth of Kindo'jan Journey.,1
 60032,SPELL_FAILED_CUSTOM_ERROR_2713,Akil'zon does not grant you passage. You must first earn their favor by progressing The Labyrinth of Kindo'jan Journey.,1
 60033,SPELL_FAILED_CUSTOM_ERROR_2712,Jan'alai does not grant you passage. You must first earn their favor by progressing The Labyrinth of Kindo'jan Journey.,1
 60034,SPELL_FAILED_CUSTOM_ERROR_2711,Halazzi does not grant you passage. You must first earn their favor by progressing The Labyrinth of Kindo'jan Journey.,1
+60035,WOWHACK_CHARACTER_PANEL_TITLE,Character,1
+60036,WOWHACK_CHARACTER_SECTION_STATS,Stats,1
+60037,WOWHACK_CHARACTER_SECTION_PROGRESSION,Quillgrave Progress,1
+60038,WOWHACK_CHARACTER_SECTION_CURRENCY,Resources,1
+60039,WOWHACK_CHARACTER_PROGRESSION_BAR_FORMAT,%d / %d,1
+60040,WOWHACK_CHARACTER_PROGRESSION_ARCANIST,Arcanist,1
+60041,WOWHACK_CHARACTER_PROGRESSION_ANTIQUARIAN,Antiquarian,1
+60042,WOWHACK_CHARACTER_PROGRESSION_OUTFITTER,Outfitter,1
+60043,WOWHACK_CHARACTER_PROGRESSION_SCRIBE,Scribe,1
 60076,LAIR,Lair,1
 60081,SPELL_FAILED_CUSTOM_ERROR_2714,You have not been deemed worthy to challenge Kindo'jan. All chambers must be completed.,1
 60082,SPELL_FAILED_CUSTOM_ERROR_2715,One or more party members have not been deemed worthy to challenge Kindo'jan. All chambers must be completed.,1
 60089,AURA_CAST_BY,Cast by %s,1
+60097,SETTINGS_SIMPLE_KEYBINDS,Simple Keybinds,3
+60098,SETTINGS_SIMPLE_KEYBINDS_TOOLTIP,"Disables modifier keybinds like Ctrl+1, but allows binding Ctrl, Shift, and Alt as standalone keys. Warning: Keybinding some modifiers can conflict with core functionality.",3
+60099,SETTINGS_SIMPLE_KEYBIND_WARNING,Binding to this key will conflict with certain UI actions like interacting with share links in chat.,3
+60102,LANGUAGES_SETTINGS_LABEL,Languages,3
+60108,BINDING_NAME_TOGGLECAMERA,Toggle Camera Lock,1
 60132,ERR_HOUSING_RESULT_BLUEPRINT_BASE_ROOM,The Entry Room can't be exported or imported,1
 60133,HOUSING_BLUEPRINT_CHATLINK_INSTRUCTION,<Shift Click to Link to Chat>,1
 60136,HOUSING_BLUEPRINT_EXPORT_CLIPBOARD_TOOLTIP,Copy to Clipboard |cnNORMAL_FONT_COLOR:(to share online)|r,1
 60139,HOUSING_BLUEPRINT_COLLECTION_COPY_VERBOSE,Copy Share Code |cnNORMAL_FONT_COLOR:(to share online)|r,1
+60142,ACTION_CAMERA_ON,Action Camera Turned On,1
+60143,ACTION_CAMERA_OFF,Action Camera Turned Off,1
+60157,SETTINGS_CENTER_RETICLE,Center Reticle,1
+60158,SETTINGS_CENTER_RETICLE_COLOR,Center Reticle Color,1
+60159,SETTINGS_CENTER_RETICLE_TOOLTIP,Show Center Reticle,1
+60160,SETTINGS_CENTER_RETICLE_COLOR_TOOLTIP,Choose the color of the reticle.,1
+60161,SETTINGS_CENTER_RETICLE_OFFSET,Center Reticle Vertical Offset,1
+60162,SETTINGS_CENTER_RETICLE_OFFSET_TOOLTIP,Adjust the vertical offset of the center reticle.,1
+60164,TOOLTIP_VIEW_IN_DRESSUP_FRAME,Preview,1
 60165,HOUSING_BLUEPRINT_COLLECTION_BACKUP_COUNT_TOOLTIP,Newer backups will automatically replace the oldest backups.,1
 60166,HOUSING_BLUEPRINT_COLLECTION_CONTENT_PLACEHOLDER,Select a House and Blueprint to see info.,1
+60182,WOWHACK_STAT_LINE_CRITICAL_STRIKE_CHANCE,Critical Strike Chance,1
+60183,WOWHACK_STAT_LINE_CRITICAL_STRIKE_DAMAGE,Critical Strike Damage,1
+60184,WOWHACK_STAT_LINE_BLOCK,Guard,1
+60185,WOWHACK_STAT_LINE_ABSORB,Barrier,1
+60186,WOWHACK_STAT_LINE_DODGE_CHANCE,Dodge Chance,1
+60187,WOWHACK_STAT_LINE_EVADE_CHARGES,Evade Charges,1
 60208,HOUSING_CONTROLS_BLUEPRINT_COLLECTION,My Blueprints,1
+60218,BLOOM_MULT,Bloom Intensity ,3
+60220,OPTION_TOOLTIP_BLOOM_MULT,Controls the intensity of the bloom effect.,3
+60221,TRANSMOG_OUTFIT_ARMORY_NOTICE_TOOLTIP,This outfit will be displayed on the World of Warcraft profile page,1
 60233,CAA_PULSE_PLAYER_HEALTH_LABEL,Pulse Your Health,1
 60234,CAA_PULSE_PLAYER_HEALTH_TOOLTIP,Plays a repeating sound that speeds up as your health decreases,1
 60235,CAA_PULSE_PLAYER_HEALTH_VOLUME_TOOLTIP,Adjusts the volume for the health pulse,1
@@ -26185,10 +26741,36 @@ And spread his flame to all Azeroth.",1
 60244,CAA_SECONDARY_RESOURCE_SOUND_TOOLTIP,Plays a gradient of tones as you gain and spend this resource. This setting is saved per talent specialization.,1
 60245,CAA_SECONDARY_RESOURCE_SOUND_MAX_ONLY_LABEL,Maximum Only,1
 60246,CAA_SECONDARY_RESOURCE_SOUND_MAX_ONLY_TOOLTIP,Only play a tone when the resource is maxed,1
+60251,DELVES_DIFFICULTY_PICKER_CONFIRM_START_NEW,Are you sure you want to start a new run? You will not be able to return to your previous run,1
+60256,DELVES_DIFFICULTY_PICKER_CONTINUE,Continue,1
+60257,DELVES_DIFFICULTY_PICKER_START_NEW,Start New,1
 60264,SPELL_FAILED_CUSTOM_ERROR_2716,Requires Overcharged Manacell,1
+60286,CATALOG_SHOP_BYOB_PRICE_FORMAT,Select %d for %s,7
+60287,ERR_RAID_GROUP_LEADER_REQUIRED,Your party leader must be in the instance for you to be allowed in this location.,1
+60288,ERR_PARTY_LEADER_LEFT_REMOVE_FROM_TALE,"Your party leader has left the Tale, and you have been returned to Quillgrave. All progress has been saved.",1
 60289,RECENT_ALLIES_CATEGORIES_FILTER_LABEL,Categories,1
+60292,TIERED_ENTRANCE_TALE,Choose Your Tale,1
 60295,SPELL_FAILED_CUSTOM_ERROR_2725,One may only enter De Empire's Rest and challenge Kindo'jan on Tiers 8 or above.,1
 60296,CATALOG_SHOP_WOW_FLAVOR_FOREVER,WoW: Forever,3
+60302,HUD_EDIT_MODE_SETTING_PERSONAL_RESOURCE_DISPLAY_ALLOW_MOUSEOVER_THROUGH,Allow Mouseover Through,1
+60303,CATALOG_SHOP_BYOB_SECTION_HEADER,Select %d,7
+60307,WOWHACK_TUTORIAL_SPELLBOOKHEADER,Tutorials,1
+60309,ERR_MAX_SAVED_PLAYERS_PER_INSTANCE_RUN,There are too many players already saved to this Tale. You have been returned to Quillgrave.,1
+60347,VOICE_CHAT_SERVICE,Preferred Voice Chat Service,1
+60348,VOICE_CHAT_SERVICE_DISCORD,Discord,1
+60349,VOICE_CHAT_SERVICE_LEGACY,Legacy,1
+60350,OPTION_TOOLTIP_VOICE_CHAT_SERVICE,,1
+60351,OPTION_TOOLTIP_VOICE_CHAT_SERVICE_DISCORD,"In-Game Voice (Discord)\n\nUses World of Warcraft's built-in voice chat powered by Discord when you are the group leader.\n\nYou can link your Discord account to inherit Discord keybind and volume settings (optional, under Social settings).\n\nOther players do not require a Discord account to join.\n\nDoes not support Text-to-Speech or Speech-to-Text.",1
+60352,OPTION_TOOLTIP_VOICE_CHAT_SERVICE_LEGACY,In-Game Voice (Legacy)\n\nUses World of Warcraft's older voice chat service when you are the group leader.\n\nUse this option if you require Text-to-Speech or Speech-to-Text.,1
+60353,VOICE_CHAT_MODE_FORMAT,Voice Chat: |cnHIGHLIGHT_FONT_COLOR:%s|r,1
+60354,VOICE_CHAT_MODE_NONE,None,1
+60355,VOICE_CHAT_MODE_LEGACY,In-Game Voice (Legacy),1
+60356,VOICE_CHAT_MODE_DISCORD,In-Game Voice (Discord),1
+60357,VOICE_CHAT_MODE_CUSTOM,Other,1
+60358,VOICE_CHAT_JOIN_GROUP_TEXT,This group is using voice chat for easier communication.,1
+60359,VOICE_CHAT_JOIN_GROUP_DISCORD_TEXT,"Text-to-Speech and Speech-to-Text are not supported in this channel because it uses the Discord service. If you need these features, ask the party leader to switch voice chat to the Legacy service.",1
+60360,VOICE_CHAT_JOIN_GROUP_BUTTON,Join Voice Chat,1
+60361,DISCORD_VOICE_TTS_STT_UNSUPPORTED,"Text-to-Speech and Speech-to-Text are not supported in this channel because it uses the Discord service. If you need these features, ask the party leader to switch voice chat to the Legacy service.",1
 60364,SOCIAL_FEATURES_UNAVAILABLE,Social Features Unavailable,3
 60365,SOCIAL_FEATURES_UNAVAILABLE_DESCRIPTION,"World of Warcraft includes social features that allow players to communicate and interact with one another.|n|nThis account belongs to a minor. Chat, voice chat, and other player communication features are restricted due to your country's regulation. A parent or guardian can adjust certain settings via Parental Controls.",3
 60368,AGE_RESTRICTED_CHAT_MINOR,You cannot send or receive chat messages because this feature is restricted due to your country's regulation. A parent or guardian can adjust certain settings via Parental Controls.,1
@@ -26204,4 +26786,54 @@ And spread his flame to all Azeroth.",1
 60381,AGE_RESTRICTED_VOICE_CHAT_UNVERIFIED_TOOLTIP,Voice chat and other social features are restricted due to your country's regulation. You can verify your age on Battle.net Account Settings.,1
 60382,AGE_RESTRICTED_VOICE_CHAT_MINOR_TOOLTIP,Voice chat and other social features are restricted due to your country's regulation. A parent or guardian can adjust certain settings via Parental Controls.,1
 60383,SPELL_FAILED_CUSTOM_ERROR_667,You are currently in a Timewalking Campaign. Speak to Chromie to exit.,1
+60391,WOWHACK_STAT_LINE_GUARD,Guard,1
 60392,VISITABLE_URL68,https://account.battle.net/overview,3
+60396,USES_TEMPORARY_CHARACTERS_WARNING_TEXT,"This product type cannot be used in this game mode, but purchasing it will grant it to your account.",3
+60397,OPTION_TOOLTIP_NPC_NAMES_DROPDOWN,Select which NPC names are visible.,1
+60398,OPTION_TOOLTIP_ADJUST_MOTION_SICKNESS_SHAKE,"Adjust how much the screen shakes in various situations, such as casting spells.",1
+60410,GAME_MODE_INFO_DISPLAY_WOWHACK_TOP_DESCRIPTION,,3
+60411,GAME_MODE_INFO_DISPLAY_WOWHACK_QUESTS_HEADER,Tales of the Storyteller,3
+60412,GAME_MODE_INFO_DISPLAY_WOWHACK_QUESTS_DESCRIPTION,"Fight vampires, witches, and eldritch horrors in the macabre worlds of the Storyteller.",3
+60413,GAME_MODE_INFO_DISPLAY_WOWHACK_ITEMS_HEADER,New Classes & Mechanics,3
+60414,GAME_MODE_INFO_DISPLAY_WOWHACK_ITEMS_DESCRIPTION,"Take on the role of the Witch, Slayer, or Inquisitor in this action-inspired roguelite game mode. Play solo or with two friends.",3
+60415,GAME_MODE_INFO_DISPLAY_WOWHACK_REWARDS_HEADER,Unique Rewards,3
+60416,GAME_MODE_INFO_DISPLAY_WOWHACK_REWARDS_DESCRIPTION,"Earn mounts, pets, transmog, and housing decor for your account by defeating enemies and completing quests and achievements.",3
+60417,GAME_MODE_INFO_DISPLAY_WOWHACK_PLAY_NOW_BUTTON,Create Talebound Character,3
+60419,GAME_MODE_INFO_DISPLAY_WOWHACK_REWARDS_BUTTON,N/A Unused,3
+60420,PLAYER_NAME_OFFLINE,%s (Offline),1
+60431,ADDON_WRONG_LOCALE,Wrong Locale,3
+60432,ADDON_DEP_WRONG_LOCALE,Dependency has wrong locale,3
+60438,VOICE_CHAT_USE_DISCORD_SETTINGS,Use Your Discord Settings,1
+60440,OPTION_TOOLTIP_VOICE_CHAT_USE_DISCORD_SETTINGS,Uses settings from your Discord account to control volume and the push-to-talk keybinding. Disable this to control these settings in World of Warcraft.,1
+60445,VISITABLE_URL69,https://support.blizzard.com/help/article/379634,3
+60446,TRADE_RMT_WARNING,"<html><body><p align=""CENTER"">Warning: Be wary of accepting gold from unknown or suspicious sources. If the provider is engaged in Real Money Transactions, you could put your account at risk of closure. Please see the following support article for more information:<br/><a href=""urlIndex:69"">https://support.blizzard.com/help/article/379634</a></p></body></html>",1
+60447,VOICE_CHAT_SERVICE_SWITCHING,Switching to voice chat service: %s,1
+60448,VOICE_CHAT_TTS_STT_ENABLED,Text-to-Speech and Speech-to-Text enabled,1
+60449,VOICE_CHAT_TTS_STT_DISABLED,Text-to-Speech and Speech-to-Text disabled,1
+60451,WOWHACK_TIERED_ENTRANCE_PROGRESS_TOOLTIP_HEADER,Tales Completed:,1
+60452,SPELL_FAILED_CUSTOM_ERROR_1111,Select Your Starting Tale.,1
+60458,BATTLETAG_DESCRIPTION,Send an invite by entering their BattleTag to chat with them in game and across all Blizzard titles. The recipient must accept the request to become friends.,3
+60459,BATTLETAG_LABEL,BattleTag,3
+60460,ENTER_CHARACTER_NAME_OR_BATTLETAG,Enter character name or BattleTag,3
+60461,ERR_REAL_ID_FRIEND_REQUESTS_DISABLED,Requests are only valid with BattleTag or character name.,3
+60462,TAKE_MONEY_FROM_STRANGER_WARNING,This character might be someone you don't know. |n|n Really take from %s the following amount?,1
+60463,CATALOG_SHOP_BYOB_NOT_ELIGIBLE,You're not eligible for this bundle due to the number of items you already own,7
+60466,CATALOG_SHOP_BYOB_MAX_SELECTED,Maximum number of items selected,7
+60483,WOWHACK_GM3_TALEBOUND_VIRTUAL_CURRENCY_NAME,Bound Silver,3
+60493,DIALOG_CONFIRMATION_PROMPT_MKB,"Type \""%s\"" into the field to confirm.",1
+60494,DIALOG_CONFIRMATION_PROMPT_GAMEPAD,Press the button sequence to confirm.,1
+60495,CONFIRM_DESTROY_COMMUNITY_UNPROMPTED,"Are you sure you want to delete the group \""%s\""? This can't be undone.",1
+60496,CONFIRM_DESTROY_CHARACTER_COMMUNITY_UNPROMPTED,"Are you sure you want to delete the community \""%s\""? This can't be undone.",1
+60497,COMMUNITIES_INVITE_MANAGER_REVOKE_INVITE,Revoke,1
+60501,WOWHACK_REWARDS_DISABLED_TOOLTIP,Create a Character to see available Rewards for Talebound.,2
+60502,WOWHACK_SCRIBE_TUTORIAL,You can view your class details here at any time.,1
+60503,WOWHACK_MICROMENU_TUTORIAL,Additional information about Talebound and your Character is available in these menu options.,1
+60523,WOWHACK_TALE_SAVE_TUTORIAL,You may exit and rejoin Tales at any time. Your progress is saved and can be continued at the Book of Shadows.,1
+60534,CATALOG_SHOP_BYOB_ALREADY_OWNED,You already own this item,3
+60559,SPELL_FAILED_CUSTOM_ERROR_2730,This battle pet is unable to ride on the Hexed Tiny Tome.,1
+60587,CATALOG_SHOP_BYOB_MUST_SELECT_REQUIRED_NUMBER,You must select the required number of items,3
+60647,ERR_PARTY_INVITE_INCOMPATIBLE_RULE_SET,You cannot invite players from a different ruleset.,3
+60648,SOCIAL_UI_FRIENDS_LIST_CHARACTER_RULE_SET_OR_SERVER_AND_LOCATION_FORMAT,%s || %s,3
+60663,CRAFTING_ORDER_CLASS_TRIAL,You cannot do that while on a Class Trial.,1
+60677,WOWHACK_ULTIMATE_PROGRESS,Ultimate Progress: %d%%,3
+60684,LOC_OPTION_ON,On,1

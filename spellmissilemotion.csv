@@ -19458,7 +19458,7 @@ transFront = transFront +
 	(sin((rand3 * 1000) + (time * 300)) + cos((rand2 * 1000) + (time * 100))) * magnitude
 
 ",0,1
-4194,"Drunken Fountain (1 Missile, Low)","local angle = 0
+4194,"Drunken Fountain (1 Missile, Low) (0.4)","local angle = 0
 local maxMagnitude = startDistance * .4
 
 transAngle = angle
@@ -26000,7 +26000,7 @@ modelRoll = time * spinRate
 4717,11.0 Delves - Companion Equipment - Brann Bronzebeard - Idol - Taunt Dummy - Model Pitch 90 Roll 90 Yaw -270 - ZGS,"modelPitch = 90
 modelRoll = 90
 modelYaw = -270",0,1
-4718,"Drunken Fountain (1 Missile, Medium Low)","local angle = 0
+4718,"Drunken Fountain (1 Missile, Medium Low) (0.6)","local angle = 0
 local maxMagnitude = startDistance * 0.6
 
 transAngle = angle
@@ -28657,6 +28657,63 @@ transFront = (sin(angle) * radius) - distanceToFirePos
 transRight = -(cos(angle) * radius)
 
 faceImpactPos = 1",0,20
+4946,12.1.7 GM3 - CHA - Holyfire Priest - Ability 3 - Heavy Attack - Missile (OJF),"-- this is used by a missile that fires down, so the motion will be weird if you try to copy this mover behavior
+
+local function parabola(m,a,b)
+	local a,b = a or 1, b or 1
+	return (a * progress) * (b * (1 - progress)) * 3 * m
+end
+
+speedScalar = (85 * time * time * time) + speedScalar ;
+
+-- accelerate the parabola based on our speed
+local timeCalc = time * speedScalar ;
+
+local radius = 5.5 ;
+transMag = parabola(radius) ;
+",0,1
+4947,12.1.7 GM3 - CHA - Holyfire Priest - Ability 1 - Light Attack - 3a. Missile Target [1] (OJF),"local startAngle = 45
+local degreesPerSec = 10
+local maxMagnitude = 1.5
+
+transAngle = startAngle + ((missileIndex / missileCount) * 360) + (time * degreesPerSec)
+transMag = 1 - progress
+transMag = (transMag * transMag * 2) - 1
+transMag = (1 - (transMag * transMag))
+
+speedScalar = 1 + progress * 0.5 ;
+
+if progress < 0.5 then
+	scale = 0.75 + 0.5 * progress
+end",0,1
+4948,12.1.7 GM3 - CHA - Holyfire Priest - Ability 1 - Light Attack - 3a. Missile Target [2] (OJF),"local startAngle = 270
+local degreesPerSec = 10
+local maxMagnitude = 1.5
+
+transAngle = startAngle + ((missileIndex / missileCount) * 360) + (time * degreesPerSec)
+transMag = 1 - progress
+transMag = (transMag * transMag * 2) - 1
+transMag = (1 - (transMag * transMag))
+
+speedScalar = 1 + progress * 0.75 ;
+
+if progress < 0.5 then
+	scale = 0.75 + 0.5 * progress
+end",0,1
+4949,12.1.7 GM3 - CHA - Holyfire Priest - Ability 1 - Light Attack - 3a. Missile Target [3] (OJF),"local startAngle = 0
+local degreesPerSec = 15
+local maxMagnitude = 0.25
+
+transAngle = startAngle + ((missileIndex / missileCount) * 360) + (time * degreesPerSec)
+transMag = 1 - progress
+transMag = (transMag * transMag * 2) - 1
+transMag = (1 - (transMag * transMag))
+
+speedScalar = 1 + progress * 1.0 ;
+
+if progress < 0.5 then
+	scale = 0.75 + 0.5 * progress
+end",0,1
 4950,"Parabola (Corkscrew Up, Roller Coaster Down - Wider and Higher)","local function remap(value, min1, max1, min2, max2)
 	if ((value == nil) or (min1 == nil) or (max1 == nil) or (min2 == nil) or (max2 == nil)) then return nil; end
 	return min2 + (value - min1) * (max2 - min2) / (max1 - min1)
@@ -28864,6 +28921,29 @@ transMag = (progress * 2) - 1
 transMag = (1 - (transMag * transMag)) * maxMagnitude
 
 speedScalar = 0.7 + 2 * progress",0,1
+4966,12.1.7 GM3 - Purify,"
+local factor = 0.5
+local maxWidth = 0.5
+local direction = 1.2
+
+if rand1 > 0.5 then
+
+	direction = -1
+
+end
+
+transRight = direction * ((progress) * (1 - progress) * 4 * math.min(startDistance / maxWidth, maxWidth) * rand2)
+transFront = math.pow(progress, factor) * distanceToFirePos
+transFront = transFront - distanceToFirePos
+
+local maxMagnitude = startDistance * 0.01
+
+transMag = (progress * 2) - 1
+transMag = (1 - (transMag * transMag)) * maxMagnitude
+
+local height = startDistance / 7
+
+transUp = 1.2 * progress * (1 - progress) * height",0,1
 4967,Meteor Strike (60 Yards) Left Side Diagonal Down,"local magnitude = 60
 
 transRight = magnitude/2 * (1.0 - progress)
@@ -29681,6 +29761,40 @@ modelYaw = -(1-progress)*20-10
 
 transFront = transFront+sin(rand1*180+90)*2*(1 - p)
 ",0,0
+5034,Fast Out - Parabola - Height 10,"local factor = 3
+local height = 10
+
+transFront = math.pow(progress,factor) * distanceToFirePos
+transFront = transFront - distanceToFirePos
+transUp = 4 * progress * (1-progress) * height",0,1
+5035,12.1.7 GM3 - CRA - Redcap - Portal to Faerie - Missile,"--Fast Out Up Parabola
+local factor = 3
+local height = 5
+
+transFront = math.pow(progress,factor) * distanceToFirePos
+transFront = transFront - distanceToFirePos
+transUp = 4 * progress * (1-progress) * height
+
+--Meander
+local maxMagnitude = 1.0
+local minSpeedScalar = 1.0
+local maxSpeedScalar = 1.0
+local randscalar = 100
+local timescalar = 50
+ 
+local angle = 0
+local maxArcMagnitude = startDistance * .35
+local magnitude = (progress * 1.9) - 1
+
+magnitude = 1 
+
+transRight = (sin((rand1 * randscalar * progress) + (time * randscalar)) + sin((rand2 * randscalar * progress) + (time * timescalar))) * magnitude
+speedScalar = minSpeedScalar + ((maxSpeedScalar - minSpeedScalar) * rand3)
+
+transAngle = angle
+transMag = (progress * 2) - 1
+transMag = (1 - (transMag * transMag)) * maxArcMagnitude
+",0,1
 5037,"Spin (Yaw, Roll=270, fast spin) (Throw Glaive) (Equipped Weapon)","--[[
 speed = 50
 launchDelay = .15
@@ -29705,12 +29819,55 @@ local variance = 4
 height = height + (rand1 * variance)
 
 transUp = inverseParabola(1,1,height)",0,1
+5039,12.1.7 GM3 - CHA - Witch - Raven - Missile,"--Fast Out Left or Right
+local factor = 5
+local maxWidth = 3
+local direction = 1
+
+if rand1 > 0.5 then
+
+	direction = -direction
+
+end
+
+transRight = direction * ((progress) * (1 - progress) * 4 * math.min(startDistance/maxWidth,maxWidth))
+--transFront = math.pow(progress, factor) * distanceToFirePos
+--transFront = transFront - distanceToFirePos
+
+--Rise Quickly
+local riseRate = 5
+
+transUp = (1 - (2.72 ^ -(riseRate * progress))) --Asymptotes
+
+--Scale
+local growRate = 0.1
+local finalScale = 4
+
+--scale = (finalScale - (2.72 ^ -(growRate * progress))) --Asymptotes --SCALE DELTA DOESN'T WORK ON CREATURE",0,1
+5040,12.1.7 GM3 - CHA - Witch - Toad - Missile,"local angle = 0
+local maxMagnitude = startDistance * 0.8
+local spinRate = 720
+
+transAngle = angle
+transMag = (progress * 2) - 1
+transMag = (1 - (transMag * transMag)) * maxMagnitude
+
+modelPitch = time * spinRate",0,1
 5041,"Parabola (High, Pitch Spin, Slow Over Time, Shrink)","local angle = 0
 local maxMagnitude = startDistance * .3
 local spinRate = 720
 
 out_speedScale = 1 - 1.1 * progress * progress
 colorA = 1 + (-1 * progress * progress)
+
+transAngle = angle
+transMag = (progress * 2) - 1
+transMag = (1 - (transMag * transMag)) * maxMagnitude
+
+modelPitch = time * spinRate",0,1
+5042,12.1.7 GM3 - CHA - Witch - Toad - Missile - Base,"local angle = 0
+local maxMagnitude = startDistance * 0.8
+local spinRate = 720
 
 transAngle = angle
 transMag = (progress * 2) - 1
@@ -30067,6 +30224,20 @@ end
 transFront = (sin(curAngle) * radius) - distanceToFirePos
 transRight = (cos(curAngle) * radius)
 ",0,25
+5070,GM3 - Frog - Parabola,"
+local angle = 5 * rand1
+local maxMagnitude = startDistance * 0.35
+
+transUp = sin(progress * 180) * maxMagnitude
+
+if transUp > 5 then
+
+	transUp = 5
+	
+end
+
+faceImpactPos = 1
+",0,1
 5071,Evoker - Devastation - Annihilate - Missile B,"modelPitch = 0
 modelRoll = 90
 modelYaw = 90
@@ -30356,6 +30527,21 @@ transFront=transFront-distanceToFirePos
 
 
 ",0,1
+5099,Hook - Left or Right - Max Width 15,"local factor = 3
+local widthFactor = 3 --smaller = wider
+local direction = 1
+local height = startDistance / 3 --smaller = higher
+
+if rand1 > 0.5 then
+
+	direction = -1
+
+end
+
+transRight = direction * ((progress) * (1 - progress) * 4 * math.min(startDistance / widthFactor, widthFactor) * (0.5 + (rand2/2)))
+transFront = math.pow(progress, factor) * distanceToFirePos
+transFront = transFront - distanceToFirePos
+transUp = 4 * progress * (1 - progress) * height",0,1
 5102,"Arcane Missiles (New, 1 Missiles)","local factor = 1.25
 local maxWidth = 1
 
@@ -30521,6 +30707,23 @@ if rand2>0.5 then transRight = -1*transRight end
 --speedAbs = rand1*10-5
 --local randomSpeedAmount = 2
 --out_speedScale = (1 - randomSpeedAmount) + (2)",0,1
+5138,"Drunken Fountain (1 Missile, Low) (0.5)","local angle = 0
+local maxMagnitude = startDistance * .5
+
+transAngle = angle
+transMag = (progress * 2) - 1
+transMag = (1 - (transMag * transMag)) * maxMagnitude
+
+transFront = -distanceToFirePos * (1 - progress)
+
+local magnitude = transMag * .15
+
+transRight = (sin((rand1 * 1000) + (time * 400)) + cos((rand3 * 1000) + (time * 60))) * magnitude
+transUp = (sin((rand2 * 1000) + (time * 300)) + cos((rand1 * 1000) + (time * 100))) * magnitude
+transFront = transFront +
+	(sin((rand3 * 1000) + (time * 300)) + cos((rand2 * 1000) + (time * 100))) * magnitude
+
+",0,1
 5141,12.1 Raid - Ulatek - Brute - Falloff V2 Missile - TJA,"local function parabola(a,b,m) return (4*m*((1-progress)*a)*((progress)*b)) end
 
 local height = 28
@@ -30555,6 +30758,49 @@ local variance = 5
 height = height + (rand1 * variance)
 
 transUp = parabola(1,1,height)",0,1
+5148,12.1.7 GM3 - CRA - Blood Bishop - Bat Puke - Bat Missile - SAHM,"local maxMagnitude = 1.5
+local minSpeedScalar = .8
+local maxSpeedScalar = 1.2
+
+local magnitude = (progress * 1) - 1
+magnitude = 1 - (magnitude * magnitude * magnitude * magnitude)
+
+transRight = (sin((rand1 * 1000) + (time * 1000)) + cos((rand2 * 1000) + (time * 200))) * magnitude
+transUp = (sin((rand2 * 1000) + (time * 700)) + cos((rand1 * 1000) + (time * 300))) * magnitude*0.5
+speedScalar = minSpeedScalar + ((maxSpeedScalar - minSpeedScalar) * rand3)
+
+local angle = 0
+local maxMagnitude = startDistance * .30
+local spinRate = 0
+
+modelPitch = time * spinRate
+transAngle = angle
+transMag = (progress * 2) - 1
+transMag = (1 - (transMag * transMag)) * maxMagnitude
+transRight = (1+3*rand3) * sin(time * 2 * 360) * ( 1 - progress ) * 2
+
+--[[
+local maxMagnitude = 1.5
+local minSpeedScalar = .8
+local maxSpeedScalar = 1.2
+
+local magnitude = (progress * 1.9) - 1
+magnitude = 1 - (magnitude * magnitude * magnitude * magnitude)
+
+transRight = (sin((rand1 * 1000) + (time * 1000)) + cos((rand2 * 1000) + (time * 200))) * magnitude
+transUp = (sin((rand2 * 1000) + (time * 700)) + cos((rand1 * 1000) + (time * 300))) * magnitude*0.5
+speedScalar = minSpeedScalar + ((maxSpeedScalar - minSpeedScalar) * rand3)
+
+local angle = 0
+local maxMagnitude = startDistance * .30
+local spinRate = 360
+
+modelPitch = time * spinRate
+transAngle = angle
+transMag = (progress * 2) - 1
+transMag = (1 - (transMag * transMag)) * maxMagnitude
+transRight = (1+3*rand3) * sin(time * 2 * 360) * ( 1 - progress ) * 2
+--]]",0,0
 5149,12.1 Dungeon - Altar of Fangs - Trash - Caster Snakeoid - Bolt 2. Cast - Evolved - AD,"local function parabola(a,b,m) return (4*m*((1-progress)*a)*((progress)*b)) end
 
 local height = 5
@@ -30564,6 +30810,45 @@ height = height + (rand1 * variance)
 transUp = parabola(1,1,height)
 minimumDurationAsLaunchDelay = 1
 minimumDuration = 2500",0,1
+5153,12.1.7 GM3 - Val'sharah - BOSS 02 - Witch of the Woods - Staging - Frog Missile,"local angle = 0
+local maxMagnitude = startDistance * .20 + (rand1 * 6)
+local spinRate = 270
+
+transAngle = angle
+transMag = (progress * 2) - 1
+transMag = (1 - (transMag * transMag)) * maxMagnitude
+modelRoll = time * spinRate
+
+
+transFront = -distanceToFirePos * (1 - progress)
+
+local magnitude = transMag * .35
+
+transRight = (sin((rand1 * 1000) + (time * 400)) + cos((rand3 * 1000) + (time * 60))) * magnitude * 1.5
+transUp = (sin((rand2 * 1250) + (time * 300)) + cos((rand1 * 1000) + (time * 100))) * magnitude
+transFront = transFront +
+	(sin((rand3 * 1000) + (time * 300)) + cos((rand2 * 1000) + (time * 100))) * magnitude
+	",0,1
+5154,12.1.7 GM3 - Stormsong - BOSS 01 - Naga Brute - Cosmetic - Entrance Spell 02 - Missiles,"local function exp(a) return (50^(a-2)) end
+
+local outerWheelSpinRate = 360 	-- 1 spin / sec
+local outerWheelMag = 8			-- 1 yard
+local missileAngle = outerWheelSpinRate * time
+
+local dispersal = exp(time)
+local waveHeight = 2
+local wavesPerSec = 100
+
+if (missileIndex > 0) then
+	local anglePerMissile = 360 / (missileCount)
+	missileAngle = missileAngle + anglePerMissile * missileIndex
+end
+
+
+
+transFront = (outerWheelMag + dispersal) * cos ( missileAngle )
+transRight = (outerWheelMag + dispersal) * sin ( missileAngle )
+transUp = waveHeight * sin((time + missileIndex) * wavesPerSec) + dispersal",0,10
 5155,12.1.5 Labyrinth - Location Agnostic - Scenario - Containment Breach - Opening Missiles,"
 
 -- Corkscrew up then roller coaster down to impact target	
@@ -30625,3 +30910,765 @@ local factor = 35
 transRight = progressMult*noise1*14*factor 
 transUp = progressMult*noise2*8*factor 
 transFront = progressMult*noise3*14*factor ",0,3
+5183,Spin Around Caster (Arrive at Destination),"local outerWheelSpinRate = 180 	-- 1 spin / 2 sec
+local outerWheelMag = 5			-- 1 yard
+local missileAngle = outerWheelSpinRate * time
+
+transFront = outerWheelMag * cos ( missileAngle ) * (1-progress)
+transRight = outerWheelMag * sin ( missileAngle ) * (1-progress)
+",0,1
+5184,12.1.7 GM3 - CHA - Witch - Ultimate - Coven - Raven - Missile,"-- BIRD DIVE MOTION
+
+-- APPROACH ANGLE: 3 missiles guaranteed 120 degrees apart
+local baseAngle        = rand1 * 360.0
+local approachDistance = 10
+local approachAngle    = baseAngle + (missileIndex * 120.0)
+local approachFade     = 1.0 - progress
+transRight = approachDistance * math.cos(math.rad(approachAngle)) * approachFade
+transUp    = approachDistance * math.sin(math.rad(approachAngle)) * approachFade
+
+-- SPIN: rolls around the forward axis as the bird dives
+local totalSpin = 540.0
+modelRoll = progress * totalSpin
+
+faceImpactPos = 1",0,1
+5185,12.1.7 GM3 - CHA - Witch - Ultimate - Coven - Frog - Missile,"local magnitude = 20
+
+transUp = magnitude * ( 1 - progress )
+transFront = distanceToImpactPos
+",0,1
+5187,Fast Out - Hook Right with Parabola - Height 10,"-- HOOK MISSILE MOTION
+
+local hookMagnitude = 10    -- how far out the hook swings
+local height       = 10    -- peak height
+local direction    = 1       -- 1 = hook right, -1 = hook left
+
+-- HOOK: asymmetric curve peaks early (~28% progress) then curves aggressively back to target
+local alpha     = 0.4
+local peakP     = alpha / (alpha + 1.0)
+local peakValue = (peakP ^ alpha) * (1.0 - peakP)
+transRight = direction * hookMagnitude * ((progress ^ alpha) * (1.0 - progress)) / peakValue
+
+-- HEIGHT: arc up to 10 and back down
+transUp = 4.0 * progress * (1.0 - progress) * height
+
+-- face impact for natural orientation throughout the curve
+faceImpactPos = 1",0,1
+5188,Fast Out - Hook Left with Parabola - Height 10,"-- HOOK MISSILE MOTION
+
+local hookMagnitude = 10    -- how far out the hook swings
+local height       = 10    -- peak height
+local direction    = -1       -- 1 = hook right, -1 = hook left
+
+-- HOOK: asymmetric curve peaks early (~28% progress) then curves aggressively back to target
+local alpha     = 0.4
+local peakP     = alpha / (alpha + 1.0)
+local peakValue = (peakP ^ alpha) * (1.0 - peakP)
+transRight = direction * hookMagnitude * ((progress ^ alpha) * (1.0 - progress)) / peakValue
+
+-- HEIGHT: arc up to 10 and back down
+transUp = 4.0 * progress * (1.0 - progress) * height
+
+-- face impact for natural orientation throughout the curve
+faceImpactPos = 1",0,1
+5191,12.1.7 GM3 - CRA - Drust King - Pursuer 5. Fixate,"-- LOFT, PLATEAU, AND DROP MISSILE
+
+local height      = 5.0   -- plateau height
+local riseEnd     = 0.2   -- progress where the rise completes
+local dropStart   = 0.7  -- progress where the fall begins
+local frontAtDrop = 0.9   -- fraction of the ground covered when the fall begins
+
+-- HEIGHT
+if progress < riseEnd then
+    -- fast rise that eases into the plateau (no velocity kink when it levels off)
+    local t = progress / riseEnd
+    transUp = height * (1.0 - (1.0 - t) * (1.0 - t))
+
+elseif progress < dropStart then
+    -- hold at max height
+    transUp = height
+
+else
+    -- starts slow, accelerates into impact
+    local t = (progress - dropStart) / (1.0 - dropStart)
+    transUp = height * (1.0 - t * t)
+end
+
+-- FRONT: shares the same phase windows as the height
+-- covers frontAtDrop of the ground by dropStart, then the last stretch during the fall
+local frontFraction
+if progress < dropStart then
+    frontFraction = frontAtDrop * (progress / dropStart)
+else
+    local t = (progress - dropStart) / (1.0 - dropStart)
+    frontFraction = frontAtDrop + (1.0 - frontAtDrop) * t
+end
+
+-- totalDistance tracks the impact point if it moves during flight
+transFront = frontFraction * totalDistance - distanceToFirePos
+
+-- face the direction of travel so the nose pitches up on the rise and down on the fall
+faceImpactPos = 0",0,0
+5192,12.1.7 GM3 - Mortar Arc - 1.5s,"-- MORTAR ARC
+
+local duration = 1.5  -- must match missile duration set on the spell
+
+-- referenceSpeed is the speed (in yards/sec) we want the missile to
+-- feel like it's traveling at, and what long-range casts will already
+-- be close to on their own since they have little/no shortfall to fill.
+local referenceSpeed = 20
+
+local targetPathLength = referenceSpeed * duration
+
+local minHeight = 8   -- floor, keeps even long shots slightly arced
+local maxHeight = 15  -- cap, prevents extreme height on very close casts
+
+-- how much extra travel distance is needed to hit the target path length
+local shortfall = math.max(0, targetPathLength - startDistance)
+
+-- each unit of height adds roughly 2 units of path length (up + back down),
+-- so divide the shortfall by 2 to get the needed height
+local height = math.min(maxHeight, math.max(minHeight, shortfall / 2))
+
+-- standard parabolic arc using that height
+transUp = 4 * height * progress * (1 - progress)
+
+faceImpactPos = 1",0,0
+5193,12.1.7 GM3 - Mortar Arc - 1.0s,"-- MORTAR ARC
+
+local duration = 1.0  -- must match missile duration set on the spell
+
+-- referenceSpeed is the speed (in yards/sec) we want the missile to
+-- feel like it's traveling at, and what long-range casts will already
+-- be close to on their own since they have little/no shortfall to fill.
+local referenceSpeed = 20
+
+local targetPathLength = referenceSpeed * duration
+
+local minHeight = 8   -- floor, keeps even long shots slightly arced
+local maxHeight = 15  -- cap, prevents extreme height on very close casts
+
+-- how much extra travel distance is needed to hit the target path length
+local shortfall = math.max(0, targetPathLength - startDistance)
+
+-- each unit of height adds roughly 2 units of path length (up + back down),
+-- so divide the shortfall by 2 to get the needed height
+local height = math.min(maxHeight, math.max(minHeight, shortfall / 2))
+
+-- standard parabolic arc using that height
+transUp = 4 * height * progress * (1 - progress)
+
+-- face direction of travel (not the flat impact point) so the model's
+-- orientation follows the actual arc, including its downward tilt at
+-- the end of the fall -- no manual modelPitch needed for this alone.
+faceImpactPos = 0",0,0
+5196,12.1.7 GM3 - Meander,"-- LOW MEANDERING MISSILE
+
+local height = 3.0        -- max height above the travel line
+local wanderAmplitude = 3.0 -- how far side to side it drifts
+local wanderFrequency = 3.0 -- number of side-to-side oscillations over the flight
+
+-- HEIGHT: simple low arc
+transUp = 4 * height * progress * (1 - progress)
+
+-- MEANDER: sine wave side to side, seeded per-missile so casts don't look identical,
+-- fading out near impact so it still lands on target instead of drifting off it
+local phaseOffset = rand1 * 6.28318
+local wanderFade = 1.0 - progress
+transRight = wanderAmplitude * math.sin(progress * wanderFrequency * 6.28318 + phaseOffset) * wanderFade
+
+faceImpactPos = 0",0,0
+5197,12.1.7 GM3 - CRA - Gnoll Shaman - Rupture - Script Missile,"-- DECAY MISSILE � gentle sway toward target, like a spore drifting on the wind
+-- Fixed 2s flight time (set minimumDuration = 2.0 on the spell).
+-- Sway and bob fade to zero by progress = 1 so it lands exactly on the
+-- specified destination despite the wandering path.
+
+-- Lateral sway: slow, wide side-to-side drift, fading out near impact.
+local swayAmplitude = 1.5
+local swayFrequency = 1.3  -- number of side-to-side cycles over the flight
+local swayPhase = rand1 * 6.28318
+
+local swayFade = 1.0 - progress
+transRight = swayAmplitude * math.sin(progress * swayFrequency * 6.28318 + swayPhase) * swayFade
+
+-- Vertical bob: a gentler, slightly different-frequency sine so it doesn't
+-- move in lockstep with the sway -- reads as weightless drifting rather
+-- than a mechanical oscillation. Also fades to zero by impact.
+local bobAmplitude = 1.0
+local bobFrequency = 1.5
+local bobPhase = rand2 * 6.28318
+
+transUp = bobAmplitude * math.sin(progress * bobFrequency * 6.28318 + bobPhase) * swayFade
+
+-- Gentle tumble as it drifts, like a spore turning in the air.
+modelRoll = progress * 180 * (rand1 > 0.5 and 1 or -1)
+
+faceImpactPos = 0",0,0
+5198,12.1.7 GM3 - CRA - Storyteller - Warlord - Spawn - Script Missile,"-- DECAY MISSILE � gentle sway toward target, like a spore drifting on the wind
+-- Fixed 2s flight time (set minimumDuration = 2.0 on the spell).
+-- Sway and bob fade to zero by progress = 1 so it lands exactly on the
+-- specified destination despite the wandering path.
+
+-- Lateral sway: slow, wide side-to-side drift, fading out near impact.
+local swayAmplitude = 1.5
+local swayFrequency = 1.3  -- number of side-to-side cycles over the flight
+local swayPhase = rand1 * 6.28318
+
+local swayFade = 1.0 - progress
+transRight = swayAmplitude * math.sin(progress * swayFrequency * 6.28318 + swayPhase) * swayFade
+
+-- Vertical bob: a gentler, slightly different-frequency sine so it doesn't
+-- move in lockstep with the sway -- reads as weightless drifting rather
+-- than a mechanical oscillation. Also fades to zero by impact.
+local bobAmplitude = 1.0
+local bobFrequency = 1.5
+local bobPhase = rand2 * 6.28318
+
+transUp = bobAmplitude * math.sin(progress * bobFrequency * 6.28318 + bobPhase) * swayFade
+
+-- Gentle tumble as it drifts, like a spore turning in the air.
+modelRoll = progress * 180 * (rand1 > 0.5 and 1 or -1)
+
+faceImpactPos = 0",0,0
+5200,12.1.7 GM3 - Parabola - Meander,"-- MEANDERING MISSILE WITH PARABOLIC ARC
+
+-- ARC HEIGHT: parabolic height scaled by distance traveled, clamped to a min/max range.
+-- The rise/fall is now asymmetric -- peakProgress controls how early the missile hits
+-- its max height. 0.5 = symmetric (old behavior), lower values = quicker rise, slower fall.
+local minHeight = 15.0          -- floor, keeps even short throws slightly arced
+local maxHeight = 25.0          -- cap, prevents extreme height on very long throws
+local heightPerDistance = 0.3   -- how much height to add per yard of travel distance
+local peakProgress = 0.5        -- progress (0-1) at which the arc reaches max height
+
+local height = math.min(maxHeight, math.max(minHeight, startDistance * heightPerDistance))
+
+-- f(p) = p^a * (1-p)^b peaks at p* = a/(a+b). Solve for b given a fixed a=1 and desired peakProgress,
+-- then normalize so the curve actually reaches 'height' at that peak rather than some other value.
+local a = 1
+local b = (a * (1 - peakProgress)) / peakProgress
+local peakValue = (peakProgress ^ a) * ((1 - peakProgress) ^ b)
+
+transUp = height * (progress ^ a) * ((1 - progress) ^ b) / peakValue
+
+-- MEANDER: sine wave side to side, seeded per-missile so casts don't look identical,
+-- fading out near impact so it still lands on target instead of drifting off it
+local wanderAmplitude = 3.0 -- how far side to side it drifts
+local wanderFrequency = 3.0 -- number of side-to-side oscillations over the flight
+
+local phaseOffset = rand1 * 6.28318
+local wanderFade = 1.0 - progress
+transRight = wanderAmplitude * math.sin(progress * wanderFrequency * 6.28318 + phaseOffset) * wanderFade
+
+faceImpactPos = 0",0,0
+5205,12.1.7 GM3 - Parabola - Meander - Fixed Height 15,"-- MEANDERING MISSILE WITH PARABOLIC ARC
+
+-- ARC HEIGHT: parabolic height scaled by distance traveled, clamped to a min/max range.
+-- The rise/fall is now asymmetric -- peakProgress controls how early the missile hits
+-- its max height. 0.5 = symmetric (old behavior), lower values = quicker rise, slower fall.
+local minHeight = 15.0          -- floor, keeps even short throws slightly arced
+local maxHeight = 15.0          -- cap, prevents extreme height on very long throws
+local heightPerDistance = 0.3   -- how much height to add per yard of travel distance
+local peakProgress = 0.5        -- progress (0-1) at which the arc reaches max height
+
+local height = math.min(maxHeight, math.max(minHeight, startDistance * heightPerDistance))
+
+-- f(p) = p^a * (1-p)^b peaks at p* = a/(a+b). Solve for b given a fixed a=1 and desired peakProgress,
+-- then normalize so the curve actually reaches 'height' at that peak rather than some other value.
+local a = 1
+local b = (a * (1 - peakProgress)) / peakProgress
+local peakValue = (peakProgress ^ a) * ((1 - peakProgress) ^ b)
+
+transUp = height * (progress ^ a) * ((1 - progress) ^ b) / peakValue
+
+-- MEANDER: sine wave side to side, seeded per-missile so casts don't look identical,
+-- fading out near impact so it still lands on target instead of drifting off it
+local wanderAmplitude = 3.0 -- how far side to side it drifts
+local wanderFrequency = 3.0 -- number of side-to-side oscillations over the flight
+
+local phaseOffset = rand1 * 6.28318
+local wanderFade = 1.0 - progress
+transRight = wanderAmplitude * math.sin(progress * wanderFrequency * 6.28318 + phaseOffset) * wanderFade
+
+faceImpactPos = 0",0,0
+5208,12.1.7 GM3 - CRA - Herald - Jumper (Ring Missile),"modelPitch = 0
+modelRoll = 0
+modelYaw = 180
+scale = (0.2 + (0.8 * progress))
+transFront = progress + 1",0,0
+5209,12.1.7 GM3 - CRA - Shared - Jumper,"local humpStart = 0.4
+local humpEnd = 0.8
+
+local adjustedProgress = 0.0
+if progress >= humpStart and progress <= humpEnd then
+    adjustedProgress = (progress - humpStart) / (humpEnd - humpStart)
+elseif progress > humpEnd then
+    adjustedProgress = 1.0 -- stays flat after the hump finishes
+end
+
+local maxHumpHeight = 3.0
+local humpFactor = -4.0 * (adjustedProgress - 0.5) ^ 2 + 1.0
+local currentHump = math.max(0.0, humpFactor) * maxHumpHeight
+local targetUp = 0.0
+
+transUp = (targetUp * progress) + currentHump",0,0
+5210,Falls Straight Down (Actually does!) (Middle),"local magnitude = 15
+
+transUp = magnitude * ( 1 - progress )
+transFront=distanceToImpactPos
+",0,1
+5211,Falls Straight Down (Actually does!) (High) Scale 1 to 4x,"local magnitude = 20
+
+scale = 1 + 4 * progress
+transUp = magnitude * ( 1 - progress )
+transFront=distanceToImpactPos",0,1
+5212,12.1.7 GM3 - Stormsong - OLD GOD - Shrine Missiles,"local outerWheelSpinRate = 180 	-- 1 spin / sec
+local outerWheelMag = 2.5			-- 1 yard
+local missileAngle = outerWheelSpinRate * time
+
+if (missileIndex > 0) then
+	local anglePerMissile = 360 / (missileCount)
+	missileAngle = missileAngle + anglePerMissile * missileIndex
+end
+
+transFront = outerWheelMag * cos ( missileAngle )
+transRight = outerWheelMag * sin ( missileAngle )
+
+
+
+
+local pi = ((math.pi + 0.5) * 50) --pushing pi up a bit otherwise the smoothing does weird stuff
+local currProg = progress
+local upAdd = 10 * sin((currProg * pi) + (pi))
+local distBetweenMissiles = 0.10
+
+transUp = upAdd * progress
+speedScalar = 1.2 - (missileIndex * distBetweenMissiles)
+
+scale = ((1-progress) + 1) * 0.5",0,3
+5214,Parabola (U Shape - 3 missles),"local angle = 180
+local maxMagnitude = startDistance * .6
+local maxHeight=math.max(1.5,rand1*10)
+local MaxHorizontalMag=math.max(startDistance*.15,1)
+
+if rand2<.5 then
+	MaxHorizontalMag=MaxHorizontalMag*-1
+end
+
+transUp=sin(progress*180)*maxHeight
+transRight=sin(progress*180)*MaxHorizontalMag
+transAngle = angle
+transMag = (progress * 2) - 1
+transMag = 1 - ((transMag * transMag) * maxMagnitude)",0,3
+5215,Parabola (U Shape - Shrink 1 --> 0),"local angle = 190
+local maxMagnitude = startDistance * .6
+
+transAngle = angle
+transMag = (progress * 3) - 1
+transMag = 1 - ((transMag * transMag) * maxMagnitude)
+
+scale = math.max(1 - progress,0.001)",0,1
+5221,"Spiral In Over Target - 3 Missiles - Shrink 1 to .25 (Doesn't Work, Still WIP)","local function remap(value, min1, max1, min2, max2)
+	if ((value == nil) or (min1 == nil) or (max1 == nil) or (min2 == nil) or (max2 == nil)) then return nil; end
+	return min2 + (value - min1) * (max2 - min2) / (max1 - min1);
+end
+
+startDistance = distanceToImpactPos 
+
+--local distBetweenMissiles = .3
+--speedScalar = 1 - (missileIndex * distBetweenMissiles)
+local startOffset = 0
+
+if missileIndex == 1 then
+	startOffset = 3
+elseif missileIndex == 2 then
+	startOffset = -3
+end
+
+transFront=startDistance+(-cos(1080*progress)*(1-progress)) 
+transRight=sin(2160*progress)*((startDistance/2))*(1-progress)
+
+scale = ((1 - progress) * (0.5)) + (0.25)",0,3
+5222,12.1.7 GM3 - CHA - Loot - Ducats - Missile,"-- LOFTY SPRAY MISSILE
+-- Fans out across a 150 degree arc above the caster, climbs high, then floats down onto the target.
+-- Every offset is 0 at progress = 0 and progress = 1, so all missiles launch from the same origin and land on the target.
+
+-- SPRAY: each missile picks a random direction inside the arc, centered on straight up.
+-- transAngle 0 is straight up, so -75 to +75 covers the 150 degree fan.
+local sprayArcDegrees = 180
+local sprayReachMin = 2    -- yards the missile reaches out along its spray direction at the peak
+local sprayReachMax = 3
+local loftHeight = 1       -- extra height every missile gets, so even the wide-angle ones stay lofty
+local peakProgress = 0.3    -- progress at which the arc is highest. Lower = quicker climb, longer float down
+
+local sprayAngle = (rand1 - 0.5) * sprayArcDegrees
+local sprayReach = sprayReachMin + rand2 * (sprayReachMax - sprayReachMin)
+
+-- ENVELOPE: quick rise to a peak, then a long, slow descent. 0 at launch and 0 at impact.
+-- p^a * (1-p)^b peaks at a/(a+b), so solve for b from the desired peak and normalize the peak to 1.
+local a = 1
+local b = (a * (1 - peakProgress)) / peakProgress
+local peakValue = (peakProgress ^ a) * ((1 - peakProgress) ^ b)
+local envelope = (progress ^ a) * ((1 - progress) ^ b) / peakValue
+
+transAngle = sprayAngle
+transMag = sprayReach * envelope
+transUp = loftHeight * envelope
+
+-- FLOAT: a gentle side-to-side sway.
+-- Subtracting sin(swayPhase) makes the sway exactly 0 at launch, so the phase only changes the shape of
+-- the sway and not where the missile starts. The (1 - progress) fade brings it back to 0 at impact.
+local swayAmplitude = 1.5
+local swayFrequency = 1.5
+local swayPhase = rand3 * 6.28318
+local sway = math.sin(progress * swayFrequency * 6.28318 + swayPhase) - math.sin(swayPhase)
+transRight = swayAmplitude * sway * (1.0 - progress)
+
+faceImpactPos = 0",0,0
+5223,12.1.7 Void Orb - Falls Straight Down (Actually does!) (Height 30) Scale .5 to 4x then back to 1 in the last 5%,"local m1x=0.0    --the first progress point where the missile is smallest
+local m1y=0.5    --the scale of the missile at the point above
+
+local m2x=0.9    --the first progress point where the missile begins growing again
+local m2y=4    --the scale of the missile at the point above
+
+
+local slope
+local intercept
+if (progress <m1x) then
+                slope=(1-m1y)/(0-m1x)
+                intercept=1
+elseif (progress<m2x) then
+                slope=(m1y-m2y)/(m1x-m2x)
+                intercept=m1y-slope*m1x
+else
+                slope=(m2y-1)/(m2x-1)
+                intercept=1-slope
+end
+scale=slope*progress+intercept
+
+local magnitude = 30
+
+--scale = 1 + 4 * progress
+transUp = magnitude * ( 1 - progress )
+transFront=distanceToImpactPos",0,1
+5225,12.1.7 GM3 - CHA - Inquisitor - Mover - Burst - Missile,"--Spiral volley
+
+local startAngle = 0
+local spiralTurns = 1.5
+local maxMagnitude = 1.5
+local outPortion = 0.25
+local floorDepth = 2
+local downAngle = 180
+
+local riseHeight = 3
+local riseSharpness = 10
+
+local nearDistance = 3
+local farDistance = 15
+local nearKickBack = 6
+local farKickBack = 4
+
+--KICKBACK
+local flightDistance = distanceToFirePos + distanceToImpactPos
+local farness = math.min(1, math.max(0, (flightDistance - nearDistance) / (farDistance - nearDistance)))
+local maxKickBack = nearKickBack + (farKickBack - nearKickBack) * farness
+
+--ANGLE
+transAngle = startAngle + ((missileIndex / missileCount) * 360) + (progress * spiralTurns * 360)
+
+--SWING
+local closeRate = (1 / outPortion) - 1
+transMag = (progress * (1 - progress) ^ closeRate) / (outPortion * (1 - outPortion) ^ closeRate)
+
+transFront = transMag * -maxKickBack
+transMag = transMag * maxMagnitude
+
+--RISE
+local remaining = 1 - progress
+local peakRemaining = (1 / (riseSharpness + 1)) ^ (1 / riseSharpness)
+local peakRise = peakRemaining - peakRemaining ^ (riseSharpness + 1)
+local rise = riseHeight * (remaining - remaining ^ (riseSharpness + 1)) / peakRise
+
+--FLOOR
+local below = transMag * math.cos(math.rad(transAngle - downAngle))
+transUp = math.max(rise, below - floorDepth)",0,3
+5226,12.1.7 GM3 - System - Scribe - Inquisitor - Purify - Righteous Fire - Missile - Right,"--Hook shot: rises up and to the right, then hooks hard down and left onto the target.
+
+local factor = 4
+local direction = 1
+local height = startDistance * 1.25
+local maxWidth = 16
+local width = math.min(startDistance / 2, maxWidth)
+
+local upRise = 2
+local rightRise = 3
+local hook = 0.8
+
+--VARIETY: each missile's height and width vary on their own, so the volley spreads out.
+local heightSize = 0.85 + rand1 * 0.3
+local widthSize = 0.85 + rand2 * 0.3
+
+--UP: builds into the climb, peaks late, then drops hard into the target.
+local upNorm = (upRise / (upRise + hook)) ^ upRise * (hook / (upRise + hook)) ^ hook
+transUp = height * heightSize * progress ^ upRise * (1 - progress) ^ hook / upNorm
+
+--RIGHT: swings out behind the climb, peaks later still, then cuts back left into the target.
+local rightNorm = (rightRise / (rightRise + hook)) ^ rightRise * (hook / (rightRise + hook)) ^ hook
+transRight = direction * width * widthSize * progress ^ rightRise * (1 - progress) ^ hook / rightNorm
+
+--FRONT: hangs back while it climbs, then accelerates into the target, which turns the drop into a hook.
+transFront = (progress ^ (factor + 1) - progress) * totalDistance",0,1
+5232,12.1.7 GM3 - CHA - Loot - Ducats - Missile - Moving Target,"-- LOFTY SPRAY MISSILE
+
+local sprayArcDegrees = 180
+local sprayReachMin = 2
+local sprayReachMax = 3
+local loftHeight = 1
+local peakProgress = 0.3
+local sideFadePower = 2
+
+local sprayAngle = math.rad((rand1 - 0.5) * sprayArcDegrees)
+local sprayReach = sprayReachMin + rand2 * (sprayReachMax - sprayReachMin)
+
+-- ENVELOPE
+local a = 1
+local b = (a * (1 - peakProgress)) / peakProgress
+local peakValue = (peakProgress ^ a) * ((1 - peakProgress) ^ b)
+local envelope = (progress ^ a) * ((1 - progress) ^ b) / peakValue
+
+-- SIDE FADE
+local remaining = 1 - progress
+local sideFade = remaining ^ sideFadePower
+
+-- SPRAY
+transUp = (sprayReach * math.cos(sprayAngle) + loftHeight) * envelope
+local spraySide = sprayReach * math.sin(sprayAngle) * envelope * sideFade
+
+-- FLOAT
+local swayAmplitude = 1.5
+local swayFrequency = 1.5
+local swayPhase = rand3 * 6.28318
+local sway = math.sin(progress * swayFrequency * 6.28318 + swayPhase) - math.sin(swayPhase)
+
+transRight = spraySide + swayAmplitude * sway * remaining * sideFade
+
+faceImpactPos = 0",0,0
+5234,12.1.7 GM3 - System - Scribe - Witch - Feline Communion - Night's Portent - 3. Dummy Visual,"-- Lazy 3/4 corkscrew drop-in. Reverse-travel missile: starts at the world dest, ends at the chest.
+-- Every offset is scaled by (1 - p), so it is exactly zero at the end and the missile lands on the chest.
+
+local p = progress
+local e = 1.0 - p                       -- 1 at start, 0 at impact
+
+-- Per-missile variation (rand1..3 are fixed when each missile fires)
+local height   = 12.0 + rand1 * 6.0     -- start 8 to 18 yds above the travel line
+local radius   = 2.0 + rand2 * 2.0      -- corkscrew radius, 1.5 to 4 yds
+local turns    = 0.60 + rand2 * 0.30    -- 0.60 to 0.90 of a turn (about 3/4)
+local startAng = rand3 * 360.0          -- where on the circle the spiral starts
+local dir      = 1.0
+if rand3 > 0.5 then dir = -1.0 end      -- half spiral clockwise, half counter-clockwise
+local sideDrift = (rand1 - 0.5) * 6.0   -- start 3 yds left or right of the line
+
+-- Easing: the missile drops quickly at first, then drifts in gently
+local eHeight = e * e                   -- height falls off ease-out
+local eRadius = e * (0.5 + 0.5 * e)     -- radius tightens slightly faster near the end
+
+-- Polar frame (corkscrew around the travel axis). 0 degrees is straight up.
+transAngle = startAng + dir * turns * 360.0 * p
+transMag   = radius * eRadius
+
+-- Flat frame: extra height so it comes ""from the sky"", plus a lateral drift
+transUp    = height * eHeight
+transRight = sideDrift * eHeight
+
+-- Optional: sway the model slightly so it feels floaty
+--modelRoll  = dir * 25.0 * sin(p * 180.0)",0,1
+5235,12.1.7 GM3 - CHA - Inquisitor - Exorcise ,"local flightDuration = 1.25   --seconds, match the spell's fixed travel time
+local lockOnTime = 1.1       --seconds in, where it noses over and dives straight at the target
+local peakHeight = 5        --yards at the top of the arc
+
+local spiralRadius = 1       --yards out from the path at the spiral's widest
+local spiralTurns = 2        --full loops during the climb
+local spiralDirection = 1    --1 or -1 to flip the spin
+
+local flightProgress = math.min(math.max(time / flightDuration, 0), 1)
+local lockOnProgress = lockOnTime / flightDuration
+local climbProgress = math.min(flightProgress / lockOnProgress, 1)
+
+--Climb: leaves level, crests, and reaches lock-on already pointed at the target.
+local diveRatio = lockOnProgress / (1 - lockOnProgress)
+local crestProgress = 2 * (3 + diveRatio) / (3 * (2 + diveRatio))
+local lockOnHeight = peakHeight / (crestProgress * crestProgress * (3 + diveRatio) / 3)
+local climbShape = (3 + diveRatio) * climbProgress * climbProgress - (2 + diveRatio) * climbProgress * climbProgress * climbProgress
+
+--Dive: straight line down to the target over the remaining time.
+local diveScale = math.min((1 - flightProgress) / (1 - lockOnProgress), 1)
+
+transUp = lockOnHeight * climbShape * diveScale
+
+--Spiral only during the climb, faded out by lock-on.
+local spiralSwell = math.pow(math.sin(math.pi * climbProgress), 2)
+
+transAngle = spiralDirection * spiralTurns * 360 * climbProgress
+transMag = spiralRadius * spiralSwell
+
+--Faces along the path on the climb, at the target on the dive.
+faceImpactPos = math.floor(climbProgress)",0,0
+5237,12.1.7 GM3 - CRA - Drust Native Female - NIght's Reckoning - Missile (Right),"-- HOOK MISSILE MOTION
+
+local hookMagnitude = 6    -- how far out the hook swings
+local height       = 6    -- peak height
+local direction    = 1       -- 1 = hook right, -1 = hook left
+
+-- HOOK: asymmetric curve peaks early (~28% progress) then curves aggressively back to target
+local alpha     = 0.4
+local peakP     = alpha / (alpha + 1.0)
+local peakValue = (peakP ^ alpha) * (1.0 - peakP)
+transRight = direction * hookMagnitude * ((progress ^ alpha) * (1.0 - progress)) / peakValue
+
+-- HEIGHT: arc up to 10 and back down
+transUp = 4.0 * progress * (1.0 - progress) * height
+
+-- face impact for natural orientation throughout the curve
+faceImpactPos = 1",0,1
+5238,12.1.7 GM3 - CRA - Drust Native Female - NIght's Reckoning - Missile (Left),"-- HOOK MISSILE MOTION
+
+local hookMagnitude = 6    -- how far out the hook swings
+local height       = 6    -- peak height
+local direction    = -1       -- 1 = hook right, -1 = hook left
+
+-- HOOK: asymmetric curve peaks early (~28% progress) then curves aggressively back to target
+local alpha     = 0.4
+local peakP     = alpha / (alpha + 1.0)
+local peakValue = (peakP ^ alpha) * (1.0 - peakP)
+transRight = direction * hookMagnitude * ((progress ^ alpha) * (1.0 - progress)) / peakValue
+
+-- HEIGHT: arc up to 10 and back down
+transUp = 4.0 * progress * (1.0 - progress) * height
+
+-- face impact for natural orientation throughout the curve
+faceImpactPos = 1",0,1
+5248,12.1.7 GM3 - CRA - Warlord - Ring of Blood - Script Missile,"-- SWIRL MISSILE � curls 60 degrees around the target on its way in.
+-- The missile orbits the impact point while closing on it: its angle around the target
+-- sweeps from 0 at launch to swirlAngle at impact, while its distance to the target shrinks to zero.
+-- The offset is zero at both ends, so it leaves the caster cleanly and lands exactly on the destination.
+
+local swirlAngle = math.rad(60)		-- total sweep around the target
+local swirlDirection = 1			-- 1 = curls one way, -1 = the other
+
+-- Smoothstep: the sweep eases in at launch and eases out at impact
+local swirlProgress = progress * progress * (3 - 2 * progress)
+local currentSwirlAngle = swirlAngle * swirlProgress
+
+-- Distance to the target along the straight path at this point in the flight
+local remainingDistance = startDistance * (1 - progress)
+
+-- Sideways offset of a point at that distance, rotated currentSwirlAngle around the target
+transRight = swirlDirection * remainingDistance * math.sin(currentSwirlAngle)
+transUp = 0
+
+faceImpactPos = 0",0,0
+5251,12.1.7 GM3 - CRA - Storyteller - Human Form Outro - Spawn - Script Missile,"-- SWIRL MISSILE
+-- Every missile sweeps the same way around its flight line, so the whole group reads as one spiral closing on the target.
+-- The swirl widens quickly after launch, then tightens steadily all the way into the target while it keeps turning,
+-- so it spirals in instead of swirling and then dropping. It leaves its start point cleanly and lands exactly on the destination.
+-- The swirl never dips below the flight line, so it can't go through the ground.
+
+local swirlRadius = 8      -- yards from the flight line at the widest point (about a third of the way in)
+local swirlTurns = 0.5     -- spirals over the flight
+local swirlDirection = 1   -- 1 or -1: which way the whole group turns
+
+-- Spiral size: widens quickly after launch, then tightens at a steady rate into the target.
+-- 0.535 is the curve's peak, so swirlRadius is the widest the spiral gets.
+local remaining = 1 - progress
+local widen = 1 - remaining * remaining * remaining * remaining
+local currentRadius = swirlRadius * remaining * widen / 0.535
+
+-- Steady turning from the bottom of the loop, so it's still spiraling as it closes in.
+local swirlAngle = -1.5708 + progress * swirlTurns * 6.28318
+
+-- Side to side, all to the same side for the same direction.
+transRight = currentRadius * math.cos(swirlAngle) * swirlDirection
+
+-- Up and down: the loop is lifted so its lowest point sits on the flight line. Never below it.
+transUp = currentRadius * 0.5 * (1 + math.sin(swirlAngle))
+
+-- Gentle tumble, turning with the spiral.
+modelRoll = progress * 180 * swirlDirection
+
+faceImpactPos = 0",0,0
+5254,12.1.7 GM3 - CHA - Inquisitor - Mover - Radiance Talent Visual,"local peakHeight = 7.5
+local peakRadius = 2.75
+local spiralTurns = 1.75
+local hangStart = 0.55
+local hangStrength = 0.55
+local landAt = 0.94
+local diveStart = 0.68
+local crestSpacing = 0.065
+local crestHeightStep = 1.25
+local inwardPower = 2.2
+
+local function smoothstep(x)
+    return x * x * (3 - 2 * x)
+end
+
+local p = math.min(math.max(progress, 0), landAt)
+if p > hangStart then
+    -- Keep a short crest ease, but finish the offsets before the missile expires.
+    local tail = landAt - hangStart
+    local t = (p - hangStart) / tail
+    p = p + t * t * ((1 - landAt) - hangStrength * tail * (1 - t))
+end
+
+local radius, spinProgress
+if p < diveStart then
+    radius = peakRadius * smoothstep(p / diveStart)
+    spinProgress = p
+else
+    local dive = (p - diveStart) / (1 - diveStart)
+    -- Stay wide into the dive and ease out the spin as the paths bend in.
+    radius = peakRadius * (1 - dive^inwardPower)
+    spinProgress = diveStart + (1 - diveStart) * dive * (1 - 0.5 * dive)
+end
+
+local lane = missileIndex - (missileCount - 1) * 0.5
+local crestAt = diveStart + lane * crestSpacing
+local crestHeight = peakHeight + lane * crestHeightStep
+local height
+if p < crestAt then
+    local remaining = (crestAt - p) / crestAt
+    height = crestHeight * (1 - remaining * remaining)
+else
+    local fall = (p - crestAt) / (1 - crestAt)
+    height = crestHeight * (1 - fall * fall * (1.45 - 0.45 * fall))
+end
+
+-- Orbit in the horizontal plane; world-up lift is independent of shot pitch.
+local angle = 2 * math.pi * (spiralTurns * spinProgress / ((1 + diveStart) * 0.5) + missileIndex / missileCount)
+transFront = radius * math.cos(angle)
+transRight = radius * math.sin(angle)
+transUp = height
+",0,3
+5256,12.1.7 GM3 - Mortar Arc - 2.0s,"-- MORTAR ARC
+
+local duration = 2.0  -- must match missile duration set on the spell
+
+-- referenceSpeed is the speed (in yards/sec) we want the missile to
+-- feel like it's traveling at, and what long-range casts will already
+-- be close to on their own since they have little/no shortfall to fill.
+local referenceSpeed = 20
+
+local targetPathLength = referenceSpeed * duration
+
+local minHeight = 15  -- floor, keeps even long shots slightly arced
+local maxHeight = 25  -- cap, prevents extreme height on very close casts
+
+-- how much extra travel distance is needed to hit the target path length
+local shortfall = math.max(0, targetPathLength - startDistance)
+
+-- each unit of height adds roughly 2 units of path length (up + back down),
+-- so divide the shortfall by 2 to get the needed height
+local height = math.min(maxHeight, math.max(minHeight, shortfall / 2))
+
+-- standard parabolic arc using that height
+transUp = 4 * height * progress * (1 - progress)
+
+faceImpactPos = 1",0,0

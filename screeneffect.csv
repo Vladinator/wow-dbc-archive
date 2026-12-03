@@ -328,7 +328,7 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 1139,Generic - Fade to Black - 0/0 sec,-16777216,0,0,0,4,0,0,0,0,0,0,-1,1,0
 1140,6.2 Hellfire Raid - Mannoroth Encounter - P4 Skybox,0,0,0,0,0,0,2248,5,5,0,0,1350,3,0
 1141,Hellfire Raid - Fel Lord - Shadow Realm,0,600,100,0,2,0,0,0,0,474,452,-1,-1,0
-1142,Generic - Instant Blackout - 2 sec Fade in,-16777216,-1000,2000,0,4,0,0,0,0,0,0,-1,-1,0
+1142,Generic - Instant Blackout - 2 sec Fade in,-16777216,0,2000,0,4,0,0,0,0,0,0,-1,-1,0
 1143,6.2 Hellfire Raid - Kilrogg Deadeye - Boss - Fel Corruption Aura,-12910848,7,25,0,3,0,966,0,0,0,0,-1,-1,0
 1144,6.2 Hellfire Raid - Summoner - Creeping Void,-524979490,4,20,0,3,0,1930,0,0,0,0,-1,1,0
 1145,6.2 Hellfire Raid - Summoner - Spreading Felfire,-679092394,4,0,0,3,0,164,0,0,0,0,-1,3,0
@@ -1252,6 +1252,11 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 2311,12.0 [TMP] BRM Vision Overlay Test - Skybox Trigger - IGC,3515596,0,0,0,6,0,1996,0,0,1495,0,-1,7,0
 2312,12.0 [TMP] BRM Vision Overlay Test - Blurry - IGC,16349696,2000,75,0,2,0,1996,0,0,0,0,-1,3,0
 2313,12.0 [TMP] BRM Vision Overlay Test - Custom - IGC,0,0,0,0,8,243,5567,0,0,0,0,60,1,0
+2315,12.1.7 GM3 - Power - Phase Marker - State / Aura,16747264,0,500,0,3,0,0,0,0,0,0,-1,1,0
+2317,12.1.7 GM3 - Skybox - Time of Day - 1 - Noon,0,0,0,0,0,0,2089,0,0,0,0,720,8,0
+2318,12.1.7 GM3 - Skybox - Time of Day - 2 - Midnight,0,0,0,0,0,0,2089,0,0,0,0,0,8,0
+2319,12.1.7 GM3 - Skybox - Time of Day - 4 - 1800,0,0,0,0,0,0,2089,0,0,0,0,1080,8,0
+2320,12.1.7 GM3 - Skybox - Time of Day - 3 - 0600,0,0,0,0,0,0,2089,0,0,0,0,360,8,0
 2323,12.0 Intro - Combat Void Fog (Intant Fade) (MDE),0,0,0,0,0,0,6725,0,3000,0,0,-1,6,0
 2325,Generic - Fade to Black - 0.5/0.25 sec,-16777216,250,500,0,4,0,0,0,0,0,0,-1,1,0
 2326,11.2 Raid - Manaforge - Boss - Salhadaar - Starkiller Burst - AD,4723323,0,1000,0,6,0,0,0,0,0,0,-1,1,0
@@ -1259,10 +1264,13 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 2328,12.0 Z4 - Level Up Campaign - Ch 3 - Q02.5 - Scrying Screen Effect (HCR),4629254,1000,1000,0,6,0,3943,1000,1000,1915,3089,-1,1,1
 2329,12.0 Z4 - Level Up Campaign - Ch 3 - Q08 - Phase Transition - 2in/2out (HCR),0,2000,3000,0,4,0,4117,5000,200,0,0,0,1,0
 2330,11.2 K'aresh - Phase Diving - Outdoor Aura - Effect (MDE)(AKG),0,0,0,0,8,247,6695,1000,1000,0,0,-1,7,0
+2333,12.1.7 GM3 - Test Vignette Flash,0,0,0,0,8,293,0,0,0,0,0,0,5,0
 2335,11.2.7 Housing - Sound - Amirdrassil,0,0,0,0,0,0,0,0,0,2638,0,-1,4,0
+2336,12.1.7 GM3 - Stormsong - Story - Cursed Tankard - DRINK! Compulsion,10159872,15,100,0,2,0,0,0,0,2072,0,0,5,0
 2337,11.2.7 Housing - Sound - Grizzly Hills,0,0,0,0,0,0,0,0,0,437,0,-1,4,0
 2338,11.2.7 Housing - Sound - Elwynn Forest,0,0,0,0,0,0,0,0,0,2958,0,-1,4,0
 2339,11.2 - PhaseDiving - FullscreenEffect,0,0,0,0,8,247,6695,0,0,0,0,-1,3,0
+2340,12.1.7 GM3 - Stormsong - Story - Self Initiation - Watcher Marker 00,8259568,25,25,0,2,0,0,0,0,1452,0,0,5,0
 2341,11.2 - Screen Effect - Dimensius - Cosmic Void,0,0,0,0,8,248,0,0,0,0,0,-1,1,0
 2342,11.2.5 Remix - Legion - World Tier Change - Fel Transition,0,0,0,1,8,249,0,0,0,0,0,-1,-1,0
 2343,11.2.5 Remix - Legion - World Tier Change - Green Fade Out/In,555786,0,500,1,4,0,0,0,0,0,0,-1,-1,0
@@ -1289,6 +1297,7 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 2368,"Generic - Blackout ( 0 fade in, 0.2 fade out)",-16777216,0,200,0,4,0,0,0,0,0,0,-1,1,0
 2369,12.0 Prey - Kill Command (KNF),-65522,6,0,0,3,0,0,0,0,0,0,-1,13,0
 2370,JWH - Test - ScreenEffect - Haranir,0,0,0,0,8,250,0,0,0,0,0,-1,1,0
+2371,12.1.7 GM3 - Content - Stormsong - Light Param - Overcast,0,0,0,0,0,0,7337,0,0,0,0,-1,2,0
 2372,12.0 Max Campaign - Ch 1 - Cave - Void Fog 50% (Instant) (SMART),0,0,0,0,0,0,6727,0,0,0,0,-1,2,0
 2373,11.2.5 Remix - Legion - Heroic World Tier - Limb Darkening,0,0,0,0,8,252,0,0,0,0,0,-1,1,0
 2374,11.2 Raid - Manaforge - Hunters - Orb 05 Denial Debuff - TJA,0,0,0,0,8,189,0,0,0,3102,0,-1,1,0
@@ -1296,13 +1305,18 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 2377,Generic - Fade to White - 2/0 sec,-1,0,1000,0,4,0,0,0,0,0,0,-1,1,0
 2378,11.2 Raid - Manaforge - Hunters - Achievement 02 Aura - TJA,0,0,0,0,8,178,0,0,0,3128,0,-1,5,0
 2379,11.2 Raid - Manaforge - Hunters - Void - Collapsing Star 08 Middle Debuff - TJA,0,0,0,0,8,189,0,0,0,3129,0,-1,5,0
+2380,12.1.7 GM3 - Approaching Border Fog - Stage 1,10789795,300,0,0,2,0,557,250,500,0,0,-1,3,0
+2381,12.1.7 GM3 - Approaching Border Fog - Stage 2,10789795,150,50,0,2,0,557,250,500,0,0,-1,3,0
+2382,12.1.7 GM3 - Approaching Border Fog - Stage 3,10789795,50,100,0,2,0,557,250,500,0,0,-1,3,0
 2384,12.0 Raid - Darkwell - Boss - Naaru - Ultimate - AD,4693144,1150,1500,0,6,0,8,1150,1500,0,0,-1,1,0
 2385,SpectralSight - Void,0,0,0,0,8,253,3280,0,0,3291,0,-1,5,0
 2386,SpectralSight - Void 02,0,0,0,0,8,228,3280,0,0,1522,0,-1,5,0
 2387,12.0 Midsummer - Kalimdor Test (JBO),0,0,0,0,0,0,3780,1000,1500,0,0,-1,2,0
 2388,12.0 - Feature - Abundance - Kick Out - Custom (JSS),0,0,0,0,8,254,0,0,0,0,0,-1,-1,0
 2389,12.0 - Feature - Abundance - Kick Out - Fade to Black (10s) (JSS),-1727717120,15000,0,0,4,0,6107,7500,0,0,0,-1,-1,0
+2390,12.1.7 GM3 - CRA - Herald of Nzoth - Descent Into Darkness 3. Apply Aura - State / Aura - Darkness,2555969,10,100,1,2,0,0,0,0,0,0,-1,1,0
 2391,"12.0 Dungeon - Nexus Point - Trash - Domanaar, Tank - LT - Directional Shield (2. Trigger Effect) ",1308654,750,750,0,6,0,2919,750,750,0,0,-1,3,0
+2392,12.1.7 GM3 - Boundary Enforcer - Outside - Countdown ,3223857,20,100,0,2,0,3231,5000,1000,0,0,-1,2,0
 2395,12.0 Raid - Voidspire - Boss - Host General - March of the Endless 3. Weather,0,0,0,0,0,0,4776,2000,3000,0,0,-1,2,1
 2396,12.0 Silvermoon City - Void Breach (ZTO),0,0,0,0,8,117,6775,1000,8000,3324,0,0,7,0
 2399,10.2 - Generic - Azerite - Fullscreen,0,0,0,0,8,255,3280,0,0,2615,0,-1,1,0
@@ -1367,9 +1381,13 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 2468,7.1.5 Brawler's Guild - Mushroom - Screen Effect Yellow No Music - DQV,1308668,0,0,0,6,0,8,0,0,0,0,540,13,0
 2470,12.0.1 Sharing Camera - 02a - Screen Overlay - Square - VV,0,0,0,0,8,264,0,0,0,0,0,-1,1,0
 2471,12.1 Ulatek - World Quest - Complex 03 - Player off Course - Pt 01 - Fade to Black (HCR),-1728053248,12000,1000,0,4,0,6107,7500,0,0,0,-1,1,0
+2472,12.1.7 GM3 - Death Controller,1716,0,0,0,3,0,3336,1500,250,462,0,-1,14,0
 2473,12.0 Dungeon - Domanaar Arena - Boss 2 - Monster - Summon 2a. Effect - Area Denial - Poison,0,0,0,0,8,122,0,0,0,3378,0,-1,5,0
 2474,12.0 Raid - Darkwell - Boss - Naaru - Music - Phase 3 - AD,7499890,0,0,0,6,0,8,500,500,0,0,-1,3,0
+2475,12.1.7 GM3 - Intro - Tutorial - Outro 6. Screen Effect - Fade From Black,-16777216,0,2500,0,4,0,0,0,0,0,0,-1,-1,0
 2476,12.1 - Housing - Neighborhood State - Time of Day - Midnight (RPS),0,0,0,0,0,0,3742,1000,1000,1712,0,0,8,0
+2477,12.1.7 Lorewalking - Titans - Q2 - Citizens of Dalaran - Skybox/Light/Weather Change - 1 (LAS),0,0,0,0,0,0,8,1000,1000,0,0,-1,2,1
+2478,12.1.7 Lorewalking - Titans - Q2 - Citizens of Dalaran - Skybox/Light/Weather Change - 2 (LAS),0,0,0,0,0,0,9,0,0,0,0,-1,2,0
 2479,12.0.5 Void Assaults - Strikes - Suffocating Void,0,0,0,0,8,117,6775,1000,8000,3409,3524,0,7,0
 2480,97.0 Raid - Fungarian - Boss - Giant - Vines - TJS (Copy for SFX),0,0,0,0,8,122,0,0,0,3411,0,-1,5,0
 2481,12.0.5 Event - Prop Hunt - Tagged - Ghost Mode,7209268,2000,2000,0,6,0,0,0,0,462,36,-1,-1,0
@@ -1396,6 +1414,7 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 2507,12.1 - Housing - Cursed Curios - War (RPS),12129536,0,0,4,3,0,4490,1000,1000,2564,0,0,-1,0
 2508,12.1 - Housing - Cursed Curios - Old Gods (RPS),0,0,0,4,3,0,4419,1000,1000,3544,3653,0,-1,0
 2509,12.1 - Housing - Cursed Curios - Dragon Stormy (RPS),8421504,0,0,4,3,0,799,1000,1000,3545,3651,0,-1,0
+2511,12.1.7 GM3 - Content - Stormsong - Light Param - Void,0,0,0,0,0,0,7340,10000,10000,0,0,-1,2,0
 2512,Kings' Rest - Boss 2 Trash - King Timalji - Bladestorm 3. Screen Effect,0,0,0,0,8,159,0,0,0,2936,0,-1,5,0
 2516,12.1 Raid - Ulatek - Boss - Tortollansv2 - Mage - Fire Volley - 06 Area Damage - World - Area Denial - Fire,0,0,0,0,8,10,0,0,0,3490,0,-1,5,0
 2517,12.1 Raid - Ulatek - Boss - Tortollansv2 - Mage - Frost Volley - 06 Area Damage - World - Area Denial - Generic Frost,0,0,0,0,8,175,0,0,0,3491,0,-1,5,0
@@ -1408,6 +1427,7 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 2527,12.1 Dungeon - Altar of Fangs - Boss 3 - Zul'jan - Blades - AD,0,0,0,0,8,159,0,0,0,0,0,-1,1,0
 2528,12.1.0 [ANS] Fullscreen - SpectralSight - Void - IGC,0,0,0,0,8,267,3280,0,0,3291,0,-1,1,0
 2529,12.1 ScreenEffect - Raid - Ula'Tek - Boss 7 - Zul'jan - Axegrinder,0,0,0,0,8,143,0,0,0,3518,0,-1,5,0
+2532,12.1.7 GM3 - CRA - Drust King - Light Eater ,0,0,0,0,3,0,3711,2000,2000,3748,0,-1,6,0
 2534,"12.1.5 Kithix - Campaign - Ch1 Q05 - Halazzi offering Fog - Screen Effect, Mild (AOC)",-11316397,6,1,0,3,0,4006,4000,1000,3203,0,-1,7,0
 2535,12.1 ScreenEffect - Raid - Ula'Tek - Boss 7 - Zul'jan - Defiled Ground,0,0,0,0,8,118,0,0,0,3521,0,-1,5,0
 2544,12.1.5 Labyrinth - Event - Location Agnostic - Encroaching Darkness - Player Darkness (75% darkness),4723323,3000,1000,0,6,0,0,0,0,0,0,-1,1,0
@@ -1418,6 +1438,7 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 2568,12.1.5 Labyrinth - Chamber 3b - Scenario F - Containment Breach - Smoke Cloud2,-16777216,4,0,0,3,0,0,0,0,633,0,-1,9,0
 2569,12.1 Ula'tek - World Quest - Complex 12 - Capstone - Riding Ghost Vehicle Aura - Screen Effect,-16179405,4,40,0,3,0,0,0,0,3531,0,-1,5,0
 2570,Generic - Fade to Black - 7/0 sec,-16777216,0,7000,0,4,0,0,0,0,0,0,-1,-1,0
+2571,12.1.7 GM3 - Stormsong - BOSS 02 - Herald - Player Effects,0,0,0,0,0,0,5391,3000,3000,3742,0,-1,6,1
 2572,Max A fx test - FullscreenEffect,0,0,0,0,8,247,6695,0,0,0,0,-1,3,0
 2573,12.1 Ulatek - Bestiary - Elemental - Sea Giant - T3 - Tide Wave - 02 Effect - Screen Effect,0,0,0,0,8,123,0,0,0,3536,0,-1,5,0
 2576,12.1 Dungeon - Domanaar Arena - Boss 1 - Trash - Melee Miniboss - PBAOE + Area Denial - 02 Area Denial Damage - Screen Effect,0,0,0,0,8,156,0,0,0,3539,0,-1,5,0
@@ -1431,6 +1452,33 @@ ID,Name,Param[0],Param[1],Param[2],Param[3],Effect,FullScreenEffectID,LightParam
 2588,12.1 Raid - Ulatek - Boss - Tortollansv2 - Fighter - Soak - 08 Area Damage - Screen Effect - Area Denial - Generic Earth,0,0,0,0,8,156,0,0,0,3553,0,-1,5,0
 2589,12.1.5 [KRF] Fake DOF - IGC,0,0,0,0,8,292,4405,1000,1000,2183,2397,1410,1,0
 2590,12.1 Raid - Ulat'ek - Boss - Ula'tek - Darken the Room 1. Weather [DNT],0,0,0,0,0,0,7305,6000,2000,0,0,-1,2,0
+2593,12.1.7 GM3 - Stormsong - Shrine - Crucible - Void Force,0,100,50,0,2,0,6595,2000,1000,0,0,-1,1,0
 2594,12.1 Dungeon - Domanaar Arena - Arena Boss - Mantid Tank - AoE 3. Effect - Screen Effect,0,0,0,0,8,212,0,0,0,3564,0,-1,5,0
+2597,12.1.7 GM3 - Cosmetic - Screen Effect - Ardenweald - Dream (OJF),1308659,2000,2000,0,6,0,0,0,0,0,0,-1,1,0
+2598,12.1.7 GM3 - Cosmetic - Screen Effect - Ardenweald - Nightmare (OJF),1412466,40000,40000,0,6,0,7911,2000,2000,0,0,-1,2,0
+2602,12.1.7 GM3 - Cosmetic - Screen Effect / Weather Aura - Revendreth - Phase 1,5460819,5,1,0,3,0,3231,1000,1000,0,0,-1,3,0
+2604,"12.1.7 GM3 - CHA - Witch - Ultimate - Coven D1. Storm - Periodic Trigger, Screen Effect",0,0,0,0,8,182,6897,1000,1000,500,558,-1,10,0
 2608,12.1.5 Labyrinth - Final - Boss - Loa's Screen Effect,0,0,0,0,8,163,0,0,0,3622,0,-1,1,0
+2609,12.1.7 GM3 - Death Controller - Final Life,1412466,40000,40000,0,6,0,3336,1500,250,462,0,-1,14,0
+2610,12.1.7 GM3 - Death Controller - Real Death,1716,0,0,0,3,0,3336,1500,250,462,0,-1,14,0
 2619,12.1.5 Aqir Invasions - Sound Only,0,0,0,0,8,117,6775,1000,8000,0,3697,0,4,0
+2632,12.1.7 GM3 - Destroyed Quillgrave - Time of Day - Evening,0,0,0,0,0,0,1095,0,0,0,0,1170,8,0
+2633,Generic - Fade to Black - 0.5/0.25 sec,-16777216,250,500,0,4,0,0,0,0,0,0,-1,1,0
+2645,12.1.7 GM3 - CRA - Witch - Woods - Briar Patch 6. Periodic Damage + Snare - Screen Effect,0,0,0,0,8,232,0,0,0,3729,0,-1,5,0
+2646,"12.1.7 GM3 - CRA - Witch - Woods - Fungal Spores 6. Periodic Damage, Snare, Proc - Screen Effect",0,0,0,0,8,206,3280,0,0,3730,0,-1,5,0
+2653,"12.1.7 GM3 - CRA - Naga Brute - Arena 2. Periodic Damage, Screen Effect, Visuals - Outside Arena - Screen Effect",0,0,0,0,8,182,0,0,0,3737,0,-1,5,0
+2654,12.1.7 GM3 - CRA - Naga Brute - Cyclone - Inside Aura - Screen Effect,0,0,0,0,8,182,0,0,0,3738,0,-1,5,0
+2655,12.1.7 GM3 - CRA - Naga Brute - Outward Wind 3. Periodic Damage - Screen Effect,0,0,0,0,8,160,0,0,0,3739,0,-1,5,0
+2656,12.1.7 GM3 - CRA - Naga Brute - Storm Rings 3. Screen Effect - Screen Effect,0,0,0,0,8,182,0,0,0,3740,0,-1,5,0
+2657,12.1.7 GM3 - CRA - Siren - Tornado 2. Periodic Damage - Screen Effect,0,0,0,0,8,160,0,0,0,3741,0,-1,5,0
+2658,"12.1.7 GM3 - CRA - Herald - Arena 2. Periodic Damage, Screen Effect, Visuals - Outside Arena - Screen Effect",0,0,0,0,8,117,0,0,0,3743,0,-1,5,0
+2659,12.1.7 GM3 - CRA - Herald - Side Beam 7. Screen Effect - Screen Effect,0,0,0,0,8,117,0,0,0,3744,0,-1,5,0
+2660,12.1.7 GM3 - CRA - Herald - Void Bullet Hell 7. Periodic School Damage - Screen Effect,0,0,0,0,8,117,0,0,0,3745,0,-1,5,0
+2661,"12.1.7 GM3 - Stormsong - BOSS 02 - Herald - T3 - Add, Tumour - 02 Debuff Aura - Screen Effect",0,0,0,0,8,117,0,0,0,3746,0,-1,5,0
+2663,12.1.7 GM3 - CRA - Flying Sprite Boss - Fairy Courtier - Cosmetic Screen Effect - Screen Effect,0,0,0,0,8,146,0,0,0,3752,0,-1,5,0
+2666,12.1.7 GM3 - CRA - Revendreth Jailer - Vial Toss 4. Periodic Damage - Screen Effect,0,0,0,0,8,151,0,0,0,3757,0,-1,5,0
+2667,12.1.7 GM3 - CRA - Naga Caster - Clasp 2. Change Vehicle Record + Periodic Damage - Screen Effect,0,0,0,0,8,123,0,0,0,3760,0,-1,5,0
+2668,12.1.7 GM3 - CRA - Deep Sea Murloc - Mesmerize 5. Periodic Damage + Snare - Screen Effect,0,0,0,0,8,232,0,0,0,3762,0,-1,5,0
+2669,12.1.7 GM3 - CRA - Storyteller - Necromancer - Raise Undead 5. Periodic Damage - Screen Effect,0,0,0,0,8,132,0,0,0,3766,0,-1,5,0
+2676,12.1.7 GM3 - CRA - Flying Sprite Boss - Treefolk C3. Cosmetic Screen Effect - Screen Effect,0,0,0,0,8,146,0,0,0,3776,0,-1,5,0
+2678,12.1.7 GM3 - Player Catcher - 1. Screen Effect - Screen Effect,-16777216,250,500,0,4,0,0,0,0,3777,0,-1,5,0

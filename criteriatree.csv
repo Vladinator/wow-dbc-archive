@@ -704,10 +704,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 817,Defeat Amnennar the Coldbringer.,0,1,8,0,0,0
 820,Amnennar the Coldbringer,817,1,0,24977,0,2
 822,Defeat Archaedas.,0,1,8,0,0,0
-823,Archaedas,822,1,0,18531,1,2
-824,The Platinum Discs ,822,1,0,4256,2,2
-825,Find the Gems and Power Source,822,1,0,4257,3,2
-826,Restoring the Necklace,822,1,0,4258,4,2
+823,Archaedas,822,1,0,18531,0,2
+824,The Platinum Discs ,822,1,0,4256,1,2
+825,Find the Gems and Power Source,822,1,0,4257,2,2
+826,Restoring the Necklace,822,1,0,4258,3,2
 828,Defeat Chief Ukorz Sandscalp.,0,0,4,0,0,0
 829,Chief Ukorz Sandscalp,828,1,0,3265,1,2
 831,Defeat Princess Theradras.,0,1,8,0,0,0
@@ -767,10 +767,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 898,Hadronox,896,1,0,6849,2,0
 899,Anub'arak,896,1,0,5610,3,0
 901,Defeat the boss encounters in Halls of Stone.,0,0,4,0,0,0
-902,Maiden of Grief,901,1,0,5452,1,0
-903,Krystallus,901,1,0,5453,3,0
-904,Sjonnir the Ironshaper,901,1,0,5454,4,0
-905,The Tribunal of Ages,901,1,0,6935,2,0
+902,Maiden of Grief,901,1,0,5452,0,0
+903,Krystallus,901,1,0,5453,2,0
+904,Sjonnir the Ironshaper,901,1,0,5454,3,0
+905,The Tribunal of Ages,901,1,0,6935,1,0
 910,,0,0,4,0,0,0
 911,Beth'tilac,910,1,0,18048,1,2
 912,Beth'tilac,910,1,0,18049,2,2
@@ -5169,7 +5169,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 6315,,6308,100,0,20782,6,2
 6316,,6308,100,0,20783,7,2
 6318,Raise your unarmed skill to 400.,0,0,4,0,0,0
-6319,Unarmed skill raised to 400,6318,400,0,167,1,1
+6319,Unarmed skill raised to 400,6318,400,0,167,0,1
 6321,Obtain the Reins of the Raven Lord from Anzu in Sethekk Halls.,0,1,8,0,0,0
 6322,Raven Lord,6321,0,0,6164,1,2
 6324,Complete each of Old Man Barlo's 5 fishing daily quests listed below.,0,0,4,0,0,0
@@ -6331,10 +6331,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 8084,Eye of the Storm Killing Blows,0,0,5,0,0,0
 8085,Eye of the Storm Killing Blows,8084,0,0,5539,0,0
 8087,"First player on the realm to gain exalted reputation with the Argent Crusade, Wyrmrest Accord, Kirin Tor and Knights of the Ebon Blade.",0,0,4,0,0,0
-8088,Knights of the Ebon Blade,8087,0,0,2421,4,0
-8089,The Wyrmrest Accord,8087,0,0,2419,2,0
-8090,The Kirin Tor,8087,0,0,2420,3,0
-8091,The Argent Crusade,8087,0,0,2024,1,0
+8088,Knights of the Ebon Blade,8087,0,0,2421,3,0
+8089,The Wyrmrest Accord,8087,0,0,2419,1,0
+8090,The Kirin Tor,8087,0,0,2420,2,0
+8091,The Argent Crusade,8087,0,0,2024,0,0
 8093,Proud owner of the 2008 Vintage Blue Brewfest Stein.,0,1,8,0,0,0
 8094,Filled Blue Brewfest Stein,8093,1,0,4079,2,2
 8095,Filled Blue Brewfest Stein,8093,1,0,4081,4,2
@@ -15883,7 +15883,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 22526,Tushui Pandaren,22516,42000,0,19736,8,0
 22527,Raise 55 reputations to Exalted.,0,0,4,0,0,0
 22528,,22527,55,0,982,0,1
-22529,Realm First! Pandaren Ambassador,0,1,8,0,0,0
+22529,Realm First! Pandaren Ambassador,0,1,4,0,0,0
 22530,Pandaren Ambassador (H),22529,1,0,19737,0,2
 22531,Pandaren Ambassador (A),22529,1,0,19738,1,2
 22532,"Obtain 75 skill points in a ""Pandaria"" category of a profession.",0,1,8,0,0,0
@@ -75877,7 +75877,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 136322,,136321,1,0,53972,0,0
 136323,Use the /cold emote on Ragnaros,0,0,4,0,0,8193
 136324,,136323,1,0,53973,0,0
-136325,Dance with someone around the tree in Winter Garb,0,0,4,0,0,8193
+136325,Dance with someone around the tree in Winter Garb or Red-and-Greench Sweats,0,0,4,0,0,8193
 136326,,136325,1,0,53974,0,0
 136327,Ice elementals killed,0,100,5,0,0,8193
 136328,,136327,0,0,53975,0,0
@@ -80454,7 +80454,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 142570,Kith'ix defeated,142564,1,0,57821,0,0
 142571,Minions of the Old Gods slain,142944,1,0,57819,3,1
 142572,Approach Zakajz,142566,1,0,57823,0,0
-142573,Illusion of Neltharion defeated,142567,1,0,57824,0,0
+142573,Illusion of Neltharion defeated,142567,1,0,57824,1,0
 142574,Zakajz defeated,142568,1,0,57825,0,0
 142575,,136224,0,0,57826,17,0
 142577,Speak to Kalecgos,0,0,4,0,0,0
@@ -80820,9 +80820,9 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 143002,,141057,0,0,58124,1,0
 143003,Fish up a Gurubashi Cache in Zul'Gurub,0,1,8,0,0,0
 143004,,143003,1,0,58126,0,0
-143006,Illusion of Malygos defeated,142567,1,0,58127,1,0
-143007,Illusion of Ysera defeated,142567,1,0,58128,2,0
-143008,Illusion of Nozdormu defeated,142567,1,0,58129,3,0
+143006,Illusion of Malygos defeated,142567,1,0,58127,0,0
+143007,Illusion of Ysera defeated,142567,1,0,58128,3,0
+143008,Illusion of Nozdormu defeated,142567,1,0,58129,2,0
 143010,,143003,1,0,58125,1,0
 143013,,137636,0,0,57874,9,0
 143014,,137636,0,0,57875,10,0
@@ -81676,7 +81676,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 144183,Kill 1 enemy,144182,1,0,4944,0,0
 144187,10.1 Underground - LQ07 - Q05 - Voraxian Quest - (POC),0,0,4,0,0,4096
 144188,,144187,1,0,58793,0,0
-144189,Rally the Iron Vrykul,140708,4,0,58790,1,0
+144189,Rally the Iron Vrykul,140708,8,0,58790,1,0
 144190,10.1 Underground - Campaign - Ch 1 - Q05 - The Throughway - S1 - Battle RP Set Up (JSS),0,0,4,0,0,0
 144191,Battle RP Set Up --> Rock Throw,144190,1,0,58796,0,0
 144192,10.1 Underground - LQ07 - Q05 - Veritistrasz Quest - (POC),0,0,4,0,0,4096
@@ -103559,6 +103559,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 209185,,209184,10,0,50191,0,0
 209186,,209184,100,0,50192,1,0
 209187,,209184,1000,0,48468,2,0
+209188,12.1.7 GM3 - Val'sharah - Scenario - Bosses,0,0,4,0,0,2
+209189,Mobog defeated,209188,1,0,112487,0,0
 209192,Account has Copious Coffers Achievement,0,0,4,0,0,0
 209193,Account has Copious Coffers Achievement,209192,0,0,104368,0,0
 209194,Account has The Key to Madness Achievement,0,0,4,0,0,0
@@ -108257,6 +108259,12 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 214461,Major Payne,214458,1,0,107716,2,0
 214462,Nearly Headless Jacob,214458,1,0,107717,3,0
 214463,Gutretch,214458,1,0,107718,4,0
+214464,Proceed,0,0,4,0,0,2
+214465,[PH],214464,1,0,104366,0,2
+214466,Proceed,0,0,4,0,0,2
+214467,[PH],214466,1,0,104366,0,2
+214468,Proceed,0,0,4,0,0,2
+214469,[PH],214468,1,0,104366,0,2
 214470,Achievement - Midnight - Defeat 3.0 trainers with Dragonkin,0,5,8,0,0,0
 214471,Beegle Blastfuse,214470,1,0,107719,0,0
 214472,Okrut Dragonwaste,214470,1,0,107720,1,0
@@ -111838,10 +111846,32 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 219070,,219060,0,0,109922,9,0
 219071,,219060,0,0,109923,10,0
 219072,,219060,0,0,109924,11,0
+219076,12.1.7 GM3 - Intro - Tutorial - Step 01,0,1,8,0,0,4096
+219079,,219076,1,0,109890,0,0
+219080,,219076,1,0,117444,2,0
+219081,,219076,1,0,117443,1,0
+219082,12.1.7 GM3 - Intro - Tutorial - Step 02,0,1,8,0,0,4096
+219083,,219082,1,0,109883,0,0
 219084,"Achievement - Ahead of the Curve: Chimaerus, the Undreamt God",0,0,4,0,0,0
 219085,"Achievement - Cutting Edge: Chimaerus, the Undreamt God",0,0,4,0,0,0
 219086,"Achievement - Hall of Fame: Chimaerus, the Undreamt God",0,0,4,0,0,0
+219087,12.1.7 GM3 - Intro - Tutorial - Step 03,0,1,8,0,0,4096
+219088,,219087,1,0,109884,0,0
+219089,12.1.7 GM3 - Intro - Tutorial - Step 04,0,1,8,0,0,4096
+219090,,219089,1,0,109885,0,0
+219091,12.1.7 GM3 - Intro - Tutorial - Step 05,0,1,8,0,0,4096
+219092,,219091,1,0,109886,0,0
+219093,12.1.7 GM3 - Intro - Tutorial - Step 06,0,1,8,0,0,4096
+219096,,219093,1,0,117449,0,0
 219098,,219084,1,0,109943,0,2
+219099,12.1.7 GM3 - Intro - Tutorial - Step 07,0,1,8,0,0,4096
+219100,,219099,1,0,109888,0,0
+219101,,219099,1,0,109896,1,0
+219102,,219099,1,0,109897,2,0
+219103,,219099,1,0,109898,3,0
+219104,,219099,1,0,109899,4,0
+219105,12.1.7 GM3 - Intro - Tutorial - Step 10,0,0,4,0,0,4096
+219106,,219105,1,0,109901,0,0
 219107,,219085,1,0,109944,0,2
 219108,,219086,1,0,113009,0,2
 219109,Slayer's Rise victories,0,0,4,0,0,0
@@ -114758,6 +114788,16 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 222778,,222777,6,0,111466,0,0
 222779,Complete Nexus-Point Xenas Dungeon,0,1,8,0,0,4096
 222780,,222779,1,0,112279,0,0
+222781,12.1.7 GM3 - Intro - Tutorial - Optional - Healing Potions Collected,0,0,4,0,0,4096
+222782,12.1.7 GM3 - Intro - Tutorial - Optional - Mana Potion Collected,0,0,4,0,0,4096
+222783,12.1.7 GM3 - Intro - Tutorial - Optional - Slayer's Draught Collected,0,0,4,0,0,4096
+222784,12.1.7 GM3 - Intro - Tutorial - Optional - Ley Infusion Collected,0,0,4,0,0,4096
+222785,12.1.7 GM3 - Intro - Tutorial - Optional - Stimulant Collected,0,0,4,0,0,4096
+222786,,222785,1,0,112280,0,0
+222787,,222783,1,0,112281,0,0
+222788,,222782,2,0,112282,0,0
+222789,,222784,1,0,112283,0,0
+222790,,222781,1,0,112284,0,0
 222803,Barriers damaged,222449,10000,9,0,1,0
 222804,Find answers in Tokka's Landing,0,0,4,0,0,4096
 222805,Talked to Jin'dan Deadtusk,222804,0,0,112289,0,0
@@ -114871,6 +114911,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 222921,Midnight Skinning Achievements,0,0,4,0,0,0
 222922,Skinning at Midnight,222921,1,0,112357,0,0
 222923,Skinning-on-Demand,222921,1,0,112358,1,0
+222924,12.1.7 GM3 - Intro - Tutorial - Optional - All Potions Found,0,9,4,0,0,4096
+222925,Potions collected,222924,9,0,112359,0,32
+222926,12.1.7 GM3 - Intro - Tutorial - Optional - All Potions Found,0,1,5,0,0,4096
+222927,Potions collected,222926,1,0,112360,0,32
 222928,,58081,1,0,112361,45,2
 222932,12.1 Ulatek - Campaign - Ch 5 - Q01 - follower dungeon objective critiria tree - auto complete (SH),0,1,8,0,0,4096
 222933,,222932,1,0,112366,0,0
@@ -115083,6 +115127,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 223152,,223151,0,0,112485,0,0
 223153,Echoes of Midnight - Completed,0,0,4,0,0,0
 223154,,223153,0,0,112485,0,0
+223155,Granny Greenthumb defeated,209188,1,0,117247,1,0
+223156,Ylska Vilefang defeated,209188,1,0,117251,2,0
 223157,Defeat Zul'jan,0,0,4,0,0,0
 223158,,223157,1,0,112442,0,2
 223159,Defeat Zul'jan in Altar of Fangs,0,0,4,0,0,0
@@ -115563,6 +115609,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 223755,Complete Nebulous Voidcore Spent Tracking Quest,0,1,8,0,0,4096
 223756,,223755,0,0,112767,0,0
 223757,,215938,10,0,112768,8,0
+223758,12.1.7 GM3 - Quillgrave - Tutorial - Meet the Arcanist - 1 or More Alkahest,0,0,4,0,0,4096
+223759,,223758,1,0,119581,0,0
 223768,Eversong Woods,222112,0,0,112779,0,0
 223769,Zul'Aman,222112,0,0,112780,1,0
 223770,Harandar,222112,0,0,112781,2,0
@@ -115663,6 +115711,20 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 223893,,223892,1,0,112900,0,0
 223894,Kill the aqir swarms,223876,5,0,112903,0,0
 223895,,223876,38,0,112904,3,0
+223916,"Complete quest ""Blade in Twillight""",0,0,4,0,0,4096
+223917,,223916,1,0,112925,0,0
+223918,"Complete quest ""Blade in Twillight""",0,0,4,0,0,4096
+223919,,223918,1,0,112928,0,0
+223920,"Complete quest ""Blade in Twillight""",0,0,4,0,0,4096
+223921,,223920,1,0,112930,0,0
+223922,"Complete quest ""Blade in Twillight""",0,0,4,0,0,4096
+223923,,223922,1,0,112932,0,0
+223924,"Complete quest ""Blade in Twillight""",0,0,4,0,0,4096
+223925,,223924,1,0,112934,0,0
+223926,"Complete quest ""Blade in Twillight""",0,0,4,0,0,4096
+223927,,223926,1,0,112936,0,0
+223928,"Complete quest ""Blade in Twillight""",0,0,4,0,0,4096
+223929,,223928,1,0,112938,0,0
 223930,"Complete World Quests, Dungeons, and Delves in Midnight zones",0,10,5,0,0,4097
 223931,,223930,0,0,112942,1,0
 223932,,223930,0,0,112943,2,0
@@ -115677,6 +115739,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 223941,,223930,0,0,112952,10,0
 223942,Lithiel Cinderfury defeated,223930,0,0,112953,11,0
 223943,,223930,0,0,112954,12,0
+223944,12.1.7 Lorewalking - Jaina - Purge of Dalaran - KRB,0,0,4,0,0,4096
+223945,,223944,1,0,112955,0,0
+223948,,223944,1,0,112958,1,0
+223949,,223944,1,0,112959,2,0
 223951,12.0 Z2 - Local 17 - Dragonhawk Temple - Q01 - Shoo away lizards,0,0,4,0,0,4096
 223952,,223951,0,0,112961,0,0
 223953,12.0.5 Z4 - Midseason - The Voidforge - Q04 - Do Endgame Content,0,3,5,0,0,4096
@@ -115704,7 +115770,14 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 223976,,223968,0,0,112981,7,0
 223977,,223968,0,0,112982,8,0
 223978,,223968,0,0,112983,9,0
+223979,Uldaman Bosses,0,0,4,0,0,0
+223980,Archaedas defeated,223979,1,0,34442,1,0
+223981,Follow Koranos's Instructions,0,0,4,0,0,4096
+223982,,223981,1,0,112993,0,0
 223983,Corrupted Wildlife slain,222967,3,0,112986,1,32
+223984,Altar of Archaedas activated,223979,1,0,112987,0,0
+223985,New Criteria Tree,0,0,4,0,0,4096
+223986,,223985,0,0,112988,0,0
 223987,All the Things She Said,0,0,4,0,0,0
 223988,Return 12 Memories of Alleria.,223987,1,0,112989,0,0
 223989,12.1 Delves - UlaTekLab - Section 2 - Scenario B - ADT,0,0,4,0,0,0
@@ -115717,15 +115790,42 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 223996,Corrupted Reliquaries broken,223995,9,0,113807,0,0
 223997,12.1 Delves - UlaTekLab - Section 4 - Scenario A - ADT,0,0,4,0,0,0
 223998,Section 4 - Scenario A,223997,1,0,112887,0,0
+223999,"Complete quest ""The Magic Within""",0,0,4,0,0,4096
+224000,,223999,1,0,112990,0,0
+224001,Complete First Leg of Quests,0,0,4,0,0,4096
+224002,,224001,1,0,112991,0,0
+224003,Complete A Spark of Discovery,0,0,4,0,0,4096
+224004,,224003,1,0,112992,0,0
+224005,"Complete ""The Brother's Trail""",0,0,4,0,0,4096
+224006,,224005,1,0,112995,0,0
 224007,[DNT] Complete a quest while you have a house of level 5+,0,0,4,0,0,0
 224008,,224007,1,0,112996,0,0
 224009,[DNT] Complete a quest while you have a house of level 3+,0,0,4,0,0,0
 224010,,224009,1,0,112997,0,0
+224011,12.1.7 Lorewalking - Jaina - Dazar'alor Scenario - Stage 1 Critera (KRB),0,0,4,0,0,0
+224012,Defeat the First wave,224011,1,0,112998,0,16
+224013,12.1.7 Lorewalking - Jaina - Dazar'alor Scenario - Stage 2 Critera (KRB),0,0,4,0,0,0
+224014,Defeat the Second wave,224013,1,0,112999,0,16
+224015,12.1.7 Lorewalking - Jaina - Dazar'alor Scenario - Stage 3 Critera (KRB),0,0,4,0,0,0
+224016,Defeat the Third wave,224015,1,0,113000,0,16
 224017,Claim the Shrines,0,0,4,0,0,0
+224019,12.1.7 Lorewalking - Jaina - Hyjal - Step 3 (KRB),0,0,4,0,0,0
+224020,Defeat Archimonde,224019,1,0,113645,0,0
+224021,12.1.7 Lorewalking - jaina - Hyjal - Step 2 (KRB),0,0,4,0,0,0
+224022,Slay Demons,224021,20,0,113004,0,16
+224023,12.1.7 Lorewalking - Titans - Halls of Stone (LAS),0,0,4,0,0,0
+224024,Protect Brann as he unlocks the Tribunal of Ages,224023,1,0,27924,2,0
 224025,12.0.5 Empty Criteria,0,0,4,0,0,0
 224026,,224025,5,0,112296,0,0
+224027,"12.1.7 Lorewalking - Tyr - Q02 -  Complete ""The Silver Hand"" (AAO)",0,0,4,0,0,4096
+224028,,224027,1,0,113005,0,0
 224030,JZB Test,0,1,5,0,0,8193
 224031,,224030,0,0,113006,0,0
+224032,Speak with Brann near the Chopper,224023,0,0,113007,0,0
+224033,Catch up to Brann inside the Tribunal of Ages,224023,0,0,113008,1,0
+224034,Learn the information stored within the Tribunal of Ages,224023,1,0,113010,3,0
+224036,New Criteria Tree,0,0,4,0,0,4096
+224037,,224036,0,0,113012,0,0
 224038,JZB Test 2,0,1,4,0,0,8193
 224039,,224038,0,0,113006,0,0
 224040,12.1.5 - Aqir Invasion - Bonus Event - Boss Kill - (STM) - Aqir monstrosity slain (STM),0,0,4,0,0,0
@@ -115734,7 +115834,11 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224043,,224042,0,0,68242,0,0
 224044,,224042,0,0,68245,1,0
 224045,Unnamed Branch,215377,0,4,0,1,0
+224046,"12.1.7 Lorewalking - Tyr - Q03 -  Complete ""Keeper's Rest"" (AAO)",0,0,4,0,0,4096
+224047,,224046,1,0,113016,0,0
 224048,,222970,3,0,112986,1,32
+224049,"12.1.7 Lorewalking - Tyr - Q03 -  Complete ""Tyr's Fall"" (AAO)",0,0,4,0,0,4096
+224050,,224049,1,0,113017,0,0
 224051,Reach a High Watermark of 282 in Every Slot During Midnight Season 2 (Outgrow Adventurer Mistcrests),0,0,4,0,0,0
 224052,,224051,282,0,113018,0,0
 224053,,224051,282,0,113020,1,0
@@ -115770,6 +115874,14 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224083,,224082,0,0,113030,0,0
 224084,Remix mixed up,0,1,8,0,0,8193
 224085,,224084,0,0,113031,0,0
+224086,"12.1.7 Lorewalking - Tyr - Q04 -  Complete ""We Have the Technology"" (AAO)",0,0,4,0,0,4096
+224087,,224086,1,0,113032,0,0
+224088,12.1.7 Lorewalking - Jaina - Theramore Scenario - Step 1 (KRB),0,0,4,0,0,16
+224089,Check North Gate,224088,1,0,113033,0,0
+224090,Check West Gate,224088,1,0,113034,1,0
+224091,"Get report from Tervosh, Kinndy and Pained",224088,1,0,113035,3,0
+224092,"Speak with Rhonin, Vereesa and Shandris",224088,1,0,113036,4,0
+224093,Check in with the 7th Legion captain,224088,1,0,113037,5,0
 224096,Hold out against incoming Aqir,0,100,4,0,0,32
 224097,Stop Aqir forces,224096,1730,9,0,0,0
 224098,Aid Defenders!,224097,3,0,112903,0,1
@@ -115783,11 +115895,17 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224127,Stop serpents,0,0,4,0,0,0
 224128,Summoning rituals disrupted,224127,4,0,113039,0,0
 224129,Summoned serpents slain,224923,1,0,113040,0,0
+224130,"12.1.7 Lorewalking - Tyr - Q04 -  Complete ""Dislocated Disc Located"" (AAO)",0,0,4,0,0,4096
+224131,,224130,1,0,113044,0,0
 224132,Summoned threat eliminated,0,1,8,0,0,8192
 224133,Summoned threat eliminated,224132,1,0,113043,0,0
 224134,Summoned threat eliminated,224132,1,0,113045,1,0
 224135,Summoned threat eliminated,224132,1,0,113047,2,0
 224136,Summoned threat eliminated,224132,1,0,113042,3,0
+224137,New Criteria Tree,0,0,4,0,0,4096
+224138,,224137,1,0,113046,0,0
+224139,New Criteria Tree,0,0,4,0,0,4096
+224140,,224139,0,0,113048,0,0
 224141,Shrines of Purifing Earth and Sky enabled,0,0,4,0,0,0
 224142,Wait for the shrines to activate,224141,1,0,113050,0,0
 224143,Utilize the Shrines to collect Impuritiy Orbs,0,0,4,0,0,0
@@ -115795,6 +115913,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224145,,224144,1,0,113052,0,1
 224146,Orbs collected with Shrine of Sky,224143,15000,9,0,1,0
 224147,,224146,1,0,113051,0,2048
+224148,"12.1.7 Lorewalking - Tyr - Q04 -  Complete ""Time to Process"" (AAO)",0,0,4,0,0,4096
+224149,,224148,1,0,113053,0,0
 224150,Destroy aqir and their nesting grounds,0,100,4,0,0,32
 224151,Stop Aqir forces,224150,1665,9,0,0,0
 224152,,224151,5,0,112903,0,0
@@ -115802,6 +115922,12 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224154,,224151,18,0,112892,2,0
 224155,,224151,38,0,112904,3,0
 224172,,224151,6,0,112920,4,0
+224177,"12.1.7 Lorewalking - Tyr - Q05 -  Complete ""Logotyrapy"" (AAO)",0,0,4,0,0,4096
+224178,,224177,1,0,113054,0,0
+224179,Speak with Kalecgos,224088,1,0,113055,2,0
+224180,12.1.7 Lorewalking - Jaina - Theramore - Step 2 - West gate defense (KRB),0,0,4,0,0,0
+224181,Head to the West Gate,224180,1,0,113056,0,0
+224182,Take Portal to West Gate Bridge,224180,1,0,113057,1,0
 224186,12.0 Dungeon - Lightbloom (Challenge),0,0,4,0,0,0
 224187,Lightblossom Trinity Defeated,224186,1,0,103988,0,0
 224188,Ikuzz the Light Hunter Defeated,224186,1,0,103989,1,0
@@ -115828,6 +115954,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224215,,224213,55,0,50192,1,0
 224216,,224213,9999,0,48468,2,0
 224217,,224213,7,0,113064,7,0
+224218,12.1.7 Lorewalking - Jaina - Theramore -  Step 3 (KRB),0,0,4,0,0,0
+224219,Defeat Horde Raiders,224218,20,0,113065,0,0
 224220,12.0 Dungeon - Prove Your Worth (Challenge),0,0,4,0,0,0
 224221,The Hoardmonger defeated,224220,1,0,106367,0,0
 224222,Sentinel of Winter defeated,224220,1,0,106368,1,0
@@ -115847,6 +115975,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224236,,224234,7,0,50192,1,0
 224237,,224234,9999,0,48468,2,0
 224238,,224234,25,0,113067,6,0
+224239,12.1.7 Lorewalking - Jaina - Threamore - Step 4 (KRB),0,0,4,0,0,0
+224240,Approach North Gate,224239,1,0,113068,0,0
 224241,,224206,6,0,113061,0,0
 224242,12.1 Dungeon - Altar of Fangs (Challenge),0,0,4,0,0,0
 224243,Rav'i defeated,224242,1,0,112440,0,0
@@ -116046,6 +116176,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224437,Altar of Fangs,224436,1,0,113234,0,2
 224438,Achievement - Ruby Life Pools Hero (10+) Midnight Season 2,0,0,4,0,0,0
 224439,Ruby Life Pools,224438,1,0,113235,0,2
+224440,12.1.7 Lorewalking - Jaina - Threamore - Step 5 (KRB),0,0,4,0,0,0
+224441,Defeat Horde Raiders,224440,30,0,113236,0,0
 224442,Achievement - Temple of Sethraliss Hero (10+),0,0,4,0,0,0
 224443,Temple of Sethraliss,224442,1,0,113237,0,2
 224444,Achievement - Kings' Rest Hero (10+),0,0,4,0,0,0
@@ -116060,9 +116192,21 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224453,Rating Requirement,224452,2500,0,113240,0,2
 224454,Achievement - Keystone Legend: Midnight Dungeons Season 2,0,0,4,0,0,0
 224455,Rating Requirement,224454,3000,0,113240,0,2
+224456,12.1.7 Lorewalking - Jaina - Step 6 (KRB),0,0,4,0,0,0
+224457,Speak with Shandris and Vereesa,224456,1,0,113241,0,0
+224458,Check in on Kinndy,224456,1,0,113242,1,0
+224459,Speak with Tervosh,224456,1,0,113243,2,0
 224460,Deliver the Staves of each Shrine,0,0,4,0,0,0
+224461,New Criteria Tree,0,0,4,0,0,4096
+224462,,224461,1,0,113246,0,0
+224463,New Criteria Tree,0,0,4,0,0,4096
+224464,,224463,0,0,113247,0,0
 224465,Gather flames to cleanse sarcophagi,224899,4,0,113248,0,0
 224466,12.1.5 - Aqir Campaign - Silvermoon Scenario - (STM) - Defeat Incoming Aqir! (STM),0,0,4,0,0,0
+224468,12.1.7 Lorewalking - Jaina - Theramore - Step 7 (KRB),0,0,4,0,0,0
+224469,Try to Teleport the Injured to Safety,224468,1,0,113250,0,0
+224470,New Criteria Tree,0,0,4,0,0,4096
+224471,,224470,1,0,113251,0,0
 224472,Energy Thrusters,211650,1,8,0,0,0
 224473,,224472,0,0,113252,1,0
 224474,Void,211650,1,8,0,1,0
@@ -116076,6 +116220,13 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224482,Staff of Shackles claimed and placed at Cache,224460,1,0,113258,0,0
 224483,Staff of Venom claimed and placed at Cache,224460,1,0,113257,1,0
 224484,Staff of Serpents claimed and placed at Cache,224460,1,0,113262,2,0
+224485,12.1.7 Lorewalking - Jaina - Theramore - Step 8 (KRB),0,0,4,0,0,0
+224486,New Criteria Tree,0,0,4,0,0,4096
+224487,,224486,1,0,113260,0,0
+224488,Speak with Tervosh,224485,1,0,113259,0,0
+224489,Speak with Battle Mage,224485,1,0,113261,1,0
+224490,12.1.7 Lorewalking - Jaina - Theramore - Step 8 - Battle Mage (KRB),0,0,4,0,0,0
+224491,,224490,1,0,113259,0,0
 224492,Civilians rescued,224466,7,0,113263,0,32
 224493,Front gates reached,0,0,4,0,0,0
 224495,Arrive at the front gates of Silvermoon,224493,1,0,113513,0,0
@@ -116114,8 +116265,12 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224528,"Complete the Daily Quest ""Frenzied Fossicking""",224527,1,0,113272,0,1
 224537,,224200,6,0,113279,1,0
 224538,,224203,4,0,113280,1,0
+224539,12.1.7 Lorewalking - Jaina - Threamore - Step 9 (KRB),0,0,4,0,0,0
+224540,Meet Rhonin at the top of the tower,224539,1,0,113281,0,0
 224541,Forever Family,0,2,4,0,0,0
 224542,Forever family found,224541,1,0,113283,0,1
+224549,Speak with Alexstrasza about Tyr's Silver Scale,0,0,4,0,0,4096
+224550,,224549,1,0,113287,0,0
 224551,Family Battler of Outland,0,0,4,0,0,0
 224552,Aquatic Battler of Eastern Kingdoms,224551,1,0,108079,0,0
 224553,Beast Battler of Eastern Kingdoms,224551,1,0,108080,1,0
@@ -116211,6 +116366,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224646,Bloodknight Antari,224643,1,0,113336,2,0
 224647,Morulu The Elder,224643,1,0,113337,3,0
 224648,Ras'an,224643,1,0,113338,4,0
+224649,12.1.7 Lorewalking - Jaina - Theramore - Step 10 - KRB,0,0,4,0,0,0
+224650,Speak with Rhonin,224649,1,0,113349,0,0
 224651,Achievement - 12.1 - Defeat Cataclysm trainers+bosses with Aquatic lvl 25,0,0,4,0,0,0
 224652,Brok,224651,1,0,113356,0,0
 224653,Bordin Steadyfist,224651,1,0,113351,1,0
@@ -116261,6 +116418,13 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224698,Bordin Steadyfist,224696,1,0,113387,1,0
 224699,Goz Banefury,224696,1,0,113388,2,0
 224700,Obalis,224696,1,0,113389,3,0
+224701,12.1.7 Lorewalking - Jaina - Threamore - Step 11 (KRB),0,0,4,0,0,0
+224702,Speak with Kalecgos,224701,1,0,113400,0,0
+224703,Return to Theramore,224701,1,0,113401,1,0
+224704,12.1.7 Lorewalking - Jaina - Threamore - Step 11 - spawn portal (KRB),0,0,4,0,0,0
+224705,,224704,1,0,113400,0,0
+224706,12.1.7 Lorewalking - Jaina - Theramore - Step 12 (KRB),0,0,4,0,0,0
+224707,Look for Kinndy,224706,1,0,113402,0,0
 224708,New Criteria Tree,0,1,4,0,0,0
 224709,,224708,0,0,113403,0,0
 224710,Player Logs in between 12.0.1 patch launch and Midnight Release.,0,0,4,0,0,0
@@ -116280,6 +116444,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224726,Drakta slain,224725,1,0,60399,0,32
 224727,12.0.7 Raid - Fungarian - LFR,0,0,4,0,0,0
 224728,Rotmire defeated,224727,1,0,113406,0,0
+224733,Look for Rhonin,224706,1,0,113409,1,0
 224740,12.0.5 Void Assaults - Eversong - Cluster 01 - Scenario 05 - Step 01 Completion (JTL),0,0,4,0,0,0
 224741,Domanaar Ritualist defeated,224740,5,0,113282,0,32
 224742,12.0.5 Void Assaults - Eversong - Cluster 01 - Scenario 05 - Step 02 Completion (JTL),0,0,4,0,0,0
@@ -116297,6 +116462,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224754,,224753,0,0,113417,0,0
 224755,Catch Coiled Isle Pets,0,0,4,0,0,0
 224756,Poisoned Parasite,224755,0,0,113418,0,0
+224757,12.1.7 Lorewalking - Jaina - Threamore - Step 5 - kill half  (KRB),0,0,4,0,0,0
+224758,,224757,13,0,113236,0,0
 224759,Win Slayer's Rise,0,0,4,0,0,8192
 224760,,224759,1,0,109946,0,2
 224761,Complete 100 victories in Slayer's Rise,0,100,5,0,0,8193
@@ -116356,8 +116523,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224827,Drustvar Choc-O-Drop Designer,224817,1,0,118144,2,32
 224830,Collect and deposit 10 ghosts in any neighborhood.,0,0,4,0,0,0
 224831,,224830,10,0,113458,0,1
-224832,Use a power-up 3 times in the tree defense activity.,0,3,8,0,0,8193
-224833,,224832,1,0,113459,0,0
+224832,Use a power-up 3 times in the tree defense activity.,0,3,5,0,0,8193
+224833,,224832,0,0,113459,0,0
 224834,Wait for the pyres to be ignited,0,0,4,0,0,0
 224835,Wait for the pyres to be ignited,224834,1,0,113460,0,0
 224836,12.1 Delve - UlatekBoss - Tox'Atal - Defeat Boss,0,0,4,0,0,0
@@ -116559,6 +116726,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 225064,,225062,1,0,113572,1,0
 225065,,225062,1,0,113573,2,0
 225066,,225022,2,0,113574,2,1
+225075,12.1.7 Lorewalking - jaina - Hyjal - Step 1 (KRB),0,0,4,0,0,0
+225076,Speak with Thrall,225075,1,0,113592,0,16
 225077,Complete World Quests in K'aresh,0,3,5,0,0,4096
 225078,,225077,3,0,113581,0,0
 225079,Complete 3 World Quests in the Coiled Isle,0,3,5,0,0,4096
@@ -116639,6 +116808,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 225239,,225238,0,0,113640,0,0
 225240,,225238,0,0,113641,1,0
 225241,,225238,0,0,113642,2,0
+225248,12.1.7 Lorewalking - Jaina - Hyjal - Step 3 - Archimonde down (KRB),0,0,4,0,0,0
+225249,,225248,1,0,113003,0,0
+225250,Complete Parting Instructions,0,0,4,0,0,4096
+225251,,225250,1,0,113646,0,0
 225261,12.1 Delves - Ulatek01 - V02 - Intro,0,0,4,0,0,0
 225262,Speak with Minchi,225261,1,0,111078,0,32
 225263,12.1 Delves - Ulatek01 - V02 - Investigate Bones and Extract Hearts,0,0,4,0,0,0
@@ -116692,6 +116865,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 225330,Many Faces Stone,225329,1,0,113681,0,0
 225331,Stone of Shackles,225329,1,0,113682,1,0
 225332,Poison Stone,225329,1,0,113683,2,0
+225338,Complete Infiltrating the Nighthold,0,0,4,0,0,4096
+225339,,225338,1,0,113688,0,0
 225342,[DNT] Research Sites: Collection - Snapdragon Pet,0,1,8,0,0,0
 225343,[DNT] Research Sites: Collection - Snapdragon Pet,225342,0,0,113691,0,2
 225344,Snapdragon Pup,225342,0,0,113692,1,2
@@ -116827,6 +117002,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 225538,Complete 3 World Quests in the Coiled Isle,0,3,5,0,0,4096
 225539,,225538,3,0,113788,0,0
 225540,Dominating Siphoids knocked out of the air,219258,1,0,109959,0,32
+225541,12.1.7 Lorewalking - Jaina - Threamore - Step 12 - Kinndy (KRB),0,0,4,0,0,0
+225542,,225541,1,0,113402,0,0
 225543,12.1.5 Labyrinth - Chamber 1a - Scenario X - Restless Dead - Step 1,0,0,4,0,0,0
 225544,Ritual Circle investigated,225543,1,0,113789,0,0
 225547,12.1.5 Labyrinth - Chamber 1a - Scenario X - Restless Dead - Step 2,0,0,4,0,0,0
@@ -116846,6 +117023,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 225561,Vilebranch Necromancer defeated,225560,1,0,119154,0,0
 225562,Workshop Begun,0,0,4,0,0,3
 225563,Workshop Ready!,225562,1,0,113800,0,3
+225564,12.1.7 Lorewalking - Titans - Antorus (LAS),0,0,4,0,0,0
+225565,Defeat Aggramar,225564,0,0,113801,0,0
+225566,Speak with Magni to reach the Seat of the Pantheon,225564,0,0,113802,1,0
+225567,Defeat Argus the Unmaker,225564,1,0,113803,2,0
 225568,New Criteria Tree,0,100,9,0,0,4096
 225569,Slay many enemies in the Temple of Ula tek,225568,1,0,113806,0,1
 225570,Alchemy Research - 5 Healing Potions (Sum),0,5,5,0,0,0
@@ -116928,12 +117109,23 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 225659,,225657,1,0,113849,1,0
 225660,,225657,1,0,113850,2,0
 225661,,225657,1,0,113851,3,0
+225662,Complete A Sliver of Silver,0,0,4,0,0,4096
+225663,,225662,1,0,113852,0,0
 225672,,225654,3,0,113855,1,0
 225673,Abyss Anglers: Don't Know What You Expected,0,0,4,0,0,0
 225674,,225673,1,0,113856,0,0
 225675,Abyss Anglers: Reservation for One,0,100,4,0,0,16
 225676,,225675,1,0,113857,0,0
 225677,,219812,1,0,113858,1,0
+225678,12.1.7 GM3 - Stormsong - Scenario - All,0,0,4,0,0,2
+225679,Zzyg'th defeated,225678,1,0,117261,1,0
+225681,Chathoa defeated,225678,1,0,117265,3,0
+225682,12.1.7 GM3 - Ardenweald - Scenario - Fairy Queen,0,0,4,0,0,2
+225686,12.1.7 GM3 - Waycrest Manor - Scenario - Bosses,0,0,4,0,0,2
+225687,Defeat Placeholder,225686,1,0,113875,0,0
+225690,12.1.7 GM3 - Revendreth - Scenario - Vampire Boss,0,0,4,0,0,2
+225694,12.1.7 GM3 - Quillgrave - Scenario - Death,0,0,4,0,0,2
+225697,Storyteller defeated,225694,1,0,117269,0,0
 225701,Burrow Fledglings slain,222605,100,0,113862,2,0
 225703,Candlepot Wax-filled,0,0,4,0,0,0
 225704,Candlepot Wax-filled,225703,0,0,113863,0,0
@@ -119710,6 +119902,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 230004,,224213,30,0,115515,24,0
 230005,,224213,1,0,115516,25,0
 230006,,224213,7,0,115517,26,0
+230007,"Tilywth, the Fairy Queen defeated",225682,1,0,117254,0,0
 230008,12.1 Delves - Ethereals02 - V04 - Bonus: Use Waygate (Hufton),0,0,4,0,0,0
 230009,(optional) Waygate used,230008,0,0,115521,0,0
 230010,12.0.7 Showdowns - Naigtal - WQ - Free the Creatures - Collect Keys,0,0,4,0,0,12288
@@ -120282,6 +120475,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 231186,Congealed Malice,231185,1,0,116325,0,0
 231187,Khu'tulak,231185,1,0,116326,1,0
 231188,Susarikk,231185,1,0,116327,2,0
+231189,Last Tyr Quest Completed,0,0,4,0,0,0
+231190,,231189,1,0,116328,0,0
 231195,Hands dusted with tarsap,232478,1,0,116331,0,0
 231200,Secret Souvenirs Found in Founder's Point,0,0,4,0,0,0
 231201,Secret Souvenir 1,231200,0,0,116392,0,0
@@ -121149,6 +121344,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 232450,,58604,1,0,116985,73,0
 232451,,58604,1,0,116986,74,0
 232452,Kill Elites,225794,1,0,116987,6,0
+232469,12.1.7 Lorewalking - Complete Thrall,0,0,4,0,0,0
+232470,,232469,1,0,116991,0,0
 232471,Kith'ix,0,0,4,0,0,0
 232472,Kith'ix,232471,1,0,116992,0,2
 232473,Kith'ix (Heroic),0,0,4,0,0,0
@@ -121231,6 +121428,14 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 232702,Grukk slain,232701,1,0,119150,0,0
 232752,,224224,35,0,115538,21,0
 232753,,66460,30,0,117124,32,0
+232885,12.1.7 GM3 - Quillgrave - Scenario - Puppetmaster,0,0,4,0,0,2
+232886,Outfitter defeated,232885,1,0,117136,0,0
+232887,Scribe defeated,232885,1,0,117137,1,0
+232888,Arcanist defeated,232885,1,0,117138,2,0
+232889,12.1.7 GM3 - Quillgrave - Scenario - War,0,0,4,0,0,2
+232890,Storyteller defeated,232889,0,0,117139,0,0
+232891,12.1.7 GM3 - Quillgrave - Scenario - Antiquarian,0,0,4,0,0,2
+232892,Defeat the Antiquarian,232891,0,0,117140,0,0
 232894,Flames of Jan'alai lit 1a,0,1,4,0,0,0
 232895,Flames of Jan'alai lit,232894,4,0,115783,0,0
 232896,Rage Specters defeated,0,0,4,0,0,0
@@ -121243,6 +121448,13 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 232910,Heart of the Labyrinth approached,232909,1,0,117149,0,0
 232911,12.1.5 Labyrinth - Chamber 4 - Kill Den'Zara (BAK),0,0,4,0,0,0
 232912,Den'zara slain,232911,1,0,117150,0,0
+232913,Alexandre Dozsenc defeated,225690,1,0,117148,0,0
+232914,12.1.7 Lorewalking - Complete Titans,0,0,4,0,0,0
+232915,,232914,1,0,117151,0,0
+232916,12.1.7 Lorewalking - Complete Jaina,0,0,4,0,0,0
+232917,,232916,1,0,117152,0,0
+232919,12.1.7 - Campaign - Achievement (KEF),0,0,4,0,0,0
+232920,,232919,1,0,117154,0,0
 232921,Logged in during WoW's 22nd Anniversary.,0,0,4,0,0,0
 232922,Logged in during WoW's 22nd Anniversary.,232921,1,0,117155,0,2
 232923,Voices investigated 2a,0,0,4,0,0,0
@@ -121348,6 +121560,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233038,,233000,1,0,117200,37,2
 233039,12.1.5 Labyrinth - Chamber 1a - Scenario G - Looter Bar Fill Boss - TSH,0,1,4,0,0,0
 233040,Drill Sergeant slain,233039,1,0,114817,0,0
+233043,12.1.7 GM3 - Achievement - Val'sharah - Mobog,0,0,4,0,0,2
+233044,Defeat Mobog,233043,1,0,112487,0,0
 233045,12.1.5 Labyrinth - Chamber 2b - Scenario D - Looter Bar Fill Boss - TSH,0,1,4,0,0,0
 233046,Drill Sergeant slain,233045,1,0,114817,0,0
 233047,12.1.5 Labyrinth - Chamber 2a - Scenario D - Looter Bar Fill Boss - TSH,0,0,4,0,0,0
@@ -121436,8 +121650,211 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233158,Pit Boss slain,233157,1,0,117225,0,0
 233159,Run through and collect as much as you can before time runs out,0,0,4,0,0,0
 233160,Run through and collect as much as you can before time runs out,233159,1,0,114903,0,0
+233170,12.1.7 GM3 - Achievement - Val'sharah - Mobog Veteran,0,0,4,0,0,2
+233171,Defeat Mobog on Veteran Difficulty,233170,1,0,117238,0,0
+233173,12.1.7 GM3 - Achievement - Val'sharah - Mobog Heroic,0,0,4,0,0,2
+233174,Defeat Mobog on Heroic Difficulty,233173,1,0,117239,0,0
+233175,12.1.7 GM3 - Achievement - Val'sharah - Mobog Mythic,0,0,4,0,0,2
+233176,Defeat Mobog on Mythic Difficulty,233175,1,0,117240,0,0
+233177,12.1.7 GM3 - Achievement - Val'sharah - Granny Greenthumb,0,0,4,0,0,2
+233178,Defeat Granny Greenthumb,233177,1,0,117247,0,0
+233179,12.1.7 GM3 - Achievement - Val'sharah - Granny Greenthumb Veteran,0,0,4,0,0,2
+233180,Defeat Granny Greenthumb on Veteran Difficulty,233179,1,0,117248,0,0
+233181,12.1.7 GM3 - Achievement - Val'sharah - Granny Greenthumb Heroic,0,0,4,0,0,2
+233182,Defeat Granny Greenthumb on Heroic Difficulty,233181,1,0,117249,0,0
+233183,12.1.7 GM3 - Achievement - Val'sharah - Granny Greenthumb Mythic,0,0,4,0,0,2
+233184,Defeat Granny Greenthumb on Mythic Difficulty,233183,1,0,117250,0,0
+233185,12.1.7 GM3 - Achievement - Val'sharah - Ylska Vilefang,0,0,4,0,0,2
+233186,Defeat Ylska Vilefang,233185,1,0,117251,0,0
+233187,12.1.7 GM3 - Achievement - Val'sharah - Ylska Vilefang Veteran,0,0,4,0,0,2
+233188,Defeat Ylska Vilefang on Veteran Difficulty,233187,1,0,117252,0,0
+233189,12.1.7 GM3 - Achievement - Val'sharah - Ylska Vilefang Heroic,0,0,4,0,0,2
+233190,Defeat Ylska Vilefang on Heroic Difficulty,233189,1,0,117273,0,0
+233191,12.1.7 GM3 - Achievement - Val'sharah - Ylska Vilefang Mythic,0,0,4,0,0,2
+233192,Defeat Ylska Vilefang on Mythic Difficulty,233191,1,0,117253,0,0
+233225,12.1.7 GM3 - Achievement - Revendreth - Konrad von Sonnesheim,0,0,4,0,0,2
+233226,Defeat Konrad von Sonnesheim,233225,1,0,117147,0,0
+233227,12.1.7 GM3 - Achievement - Revendreth - Konrad von Sonnesheim Veteran,0,0,4,0,0,2
+233228,Defeat Konrad von Sonnesheim on Veteran Difficulty,233227,1,0,117241,0,0
+233229,12.1.7 GM3 - Achievement - Revendreth - Konrad von Sonnesheim Heroic,0,0,4,0,0,2
+233230,Defeat Konrad von Sonnesheim on Heroic Difficulty,233229,1,0,117242,0,0
+233231,12.1.7 GM3 - Achievement - Revendreth - Konrad von Sonnesheim Mythic,0,0,4,0,0,2
+233232,Defeat Konrad von Sonnesheim on Mythic Difficulty,233231,1,0,117243,0,0
+233233,12.1.7 GM3 - Achievement - Revendreth - Alexandre Dozsenc,0,0,4,0,0,2
+233234,Defeat Alexandre Dozsenc,233233,1,0,117148,0,0
+233235,12.1.7 GM3 - Achievement - Revendreth - Alexandre Dozsenc Veteran,0,0,4,0,0,2
+233236,Defeat Alexandre Dozsenc on Veteran Difficulty,233235,1,0,117244,0,0
+233237,12.1.7 GM3 - Achievement - Revendreth - Alexandre Dozsenc Heroic,0,0,4,0,0,2
+233238,Defeat Alexandre Dozsenc on Heroic Difficulty,233237,1,0,117245,0,0
+233239,12.1.7 GM3 - Achievement - Revendreth - Alexandre Dozsenc Mythic,0,0,4,0,0,2
+233240,Defeat Alexandre Dozsenc on Mythic Difficulty,233239,1,0,117246,0,0
+233241,12.1.7 GM3 - Achievement - Ardenweald - Tilywth,0,0,4,0,0,2
+233242,Defeat Tilywth,233241,1,0,117254,0,0
+233243,12.1.7 GM3 - Achievement - Ardenweald - Tilywth Veteran,0,0,4,0,0,2
+233244,Defeat Tilywth on Veteran Difficulty,233243,1,0,117255,0,0
+233245,12.1.7 GM3 - Achievement - Ardenweald - Tilywth Heroic,0,0,4,0,0,2
+233246,Defeat Tilywth on Heroic Difficulty,233245,1,0,117256,0,0
+233247,12.1.7 GM3 - Achievement - Ardenweald - Tilywth Mythic,0,0,4,0,0,2
+233248,Defeat Tilywth on Mythic Difficulty,233247,1,0,117257,0,0
+233249,12.1.7 GM3 - Achievement - Ardenweald - Maernok,0,0,4,0,0,2
+233250,Defeat Maernok,233249,1,0,117258,0,0
+233251,12.1.7 GM3 - Achievement - Ardenweald - Maernok Veteran,0,0,4,0,0,2
+233252,Defeat Maernok on Veteran Difficulty,233251,1,0,117259,0,0
+233253,12.1.7 GM3 - Achievement - Ardenweald - Maernok Heroic,0,0,4,0,0,2
+233254,Defeat Maernok on Heroic Difficulty,233253,1,0,117274,0,0
+233255,12.1.7 GM3 - Achievement - Ardenweald - Maernok Mythic,0,0,4,0,0,2
+233256,Defeat Maernok on Mythic Difficulty,233255,1,0,117260,0,0
+233257,12.1.7 GM3 - Achievement - Stormsong - Zzyg'th,0,0,4,0,0,2
+233258,Defeat Zzyg'th,233257,1,0,117261,0,0
+233259,12.1.7 GM3 - Achievement - Stormsong - Zzyg'th Veteran,0,0,4,0,0,2
+233260,Defeat Zzyg'th on Veteran Difficulty,233259,1,0,117262,0,0
+233261,12.1.7 GM3 - Achievement - Stormsong - Zzyg'th Heroic,0,0,4,0,0,2
+233262,Defeat Zzyg'th on Heroic Difficulty,233261,1,0,117263,0,0
+233263,12.1.7 GM3 - Achievement - Stormsong - Zzyg'th Mythic,0,0,4,0,0,2
+233264,Defeat Zzyg'th on Mythic Difficulty,233263,1,0,117264,0,0
+233265,12.1.7 GM3 - Achievement - Stormsong - Chathoa,0,0,4,0,0,2
+233266,Defeat Chathoa,233265,1,0,117265,0,0
+233267,12.1.7 GM3 - Achievement - Stormsong - Chathoa Veteran,0,0,4,0,0,2
+233268,Defeat Chathoa on Veteran Difficulty,233267,1,0,117266,0,0
+233269,12.1.7 GM3 - Achievement - Stormsong - Chathoa Heroic,0,0,4,0,0,2
+233270,Defeat Chathoa on Heroic Difficulty,233269,1,0,117267,0,0
+233271,12.1.7 GM3 - Achievement - Stormsong - Chathoa Mythic,0,0,4,0,0,2
+233272,Defeat Chathoa on Mythic Difficulty,233271,1,0,117268,0,0
+233273,12.1.7 GM3 - Achievement - Quillgrave - The Final Confrontation,0,0,4,0,0,2
+233274,Face the Final Confrontation,233273,1,0,117269,0,0
+233275,12.1.7 GM3 - Achievement - Quillgrave - The Final Confrontation Veteran,0,0,4,0,0,2
+233276,Face the Final Confrontation on Veteran Difficulty,233275,1,0,117270,0,0
+233277,12.1.7 GM3 - Achievement - Quillgrave - The Final Confrontation Heroic,0,0,4,0,0,2
+233278,Face the Final Confrontation on Heroic Difficulty,233277,1,0,117271,0,0
+233279,12.1.7 GM3 - Achievement - Quillgrave - The Final Confrontation Mythic,0,0,4,0,0,2
+233280,Face the Final Confrontation on Mythic Difficulty,233279,1,0,117272,0,0
+233281,12.1.7 GM3 - Achievement - Greenthistle Wood Any Difficulty,0,0,4,0,0,0
+233282,Defeat Mobog,233281,1,0,117288,0,32
+233283,Defeat Mobog,233281,1,0,117292,1,32
+233284,Defeat Mobog,233281,1,0,117296,2,32
+233285,12.1.7 GM3 - Achievement - Greenthistle Wood Veteran Difficulty,0,0,4,0,0,0
+233286,,233285,1,0,117289,0,32
+233287,,233285,1,0,117293,1,32
+233288,,233285,1,0,117297,2,32
+233289,12.1.7 GM3 - Achievement - Greenthistle Wood Heroic Difficulty,0,0,4,0,0,0
+233290,,233289,1,0,117290,0,32
+233291,,233289,1,0,117294,1,32
+233292,,233289,1,0,117298,2,32
+233293,12.1.7 GM3 - Achievement - Greenthistle Wood Mythic Difficulty,0,0,4,0,0,0
+233294,,233293,1,0,117291,0,32
+233295,,233293,1,0,117295,1,32
+233296,,233293,1,0,117299,2,32
+233297,12.1.7 GM3 - Achievement - Darkhaven Any Difficulty,0,0,4,0,0,0
+233298,,233297,1,0,117300,0,32
+233299,,233297,1,0,117304,1,32
+233300,12.1.7 GM3 - Achievement - Darkhaven Veteran Difficulty,0,0,4,0,0,0
+233301,,233300,1,0,117301,0,32
+233302,,233300,1,0,117305,1,32
+233303,12.1.7 GM3 - Achievement - Darkhaven Heroic Difficulty,0,0,4,0,0,0
+233304,,233303,1,0,117302,0,32
+233305,,233303,1,0,117306,1,32
+233306,12.1.7 GM3 - Achievement - Darkhaven Mythic Difficulty,0,0,4,0,0,0
+233307,,233306,1,0,117303,0,32
+233308,,233306,1,0,117307,1,32
+233311,12.1.7 GM3 - Achievement - Court of Night Any Difficulty,0,0,4,0,0,0
+233312,,233311,1,0,117308,0,32
+233313,,233311,1,0,117312,1,32
+233314,12.1.7 GM3 - Achievement - Court of Night Veteran Difficulty,0,0,4,0,0,0
+233315,,233314,1,0,117309,0,32
+233316,,233314,1,0,117313,1,32
 233317,"12.1.5 - Kithix Campaign - On the Quest, The Aqir Swarm - (STM)",0,0,4,0,0,4096
 233318,,233317,1,0,117329,0,0
+233319,12.1.7 GM3 - Achievement - Court of Night Heroic Difficulty,0,0,4,0,0,0
+233320,,233319,1,0,117310,0,32
+233321,,233319,1,0,117314,1,32
+233322,12.1.7 GM3 - Achievement - Court of Night Mythic Difficulty,0,0,4,0,0,0
+233323,,233322,1,0,117311,0,32
+233324,,233322,1,0,117315,1,32
+233325,12.1.7 GM3 - Achievement - Greywake's Expedition Any difficulty,0,0,4,0,0,0
+233326,,233325,1,0,117316,0,32
+233327,,233325,1,0,117320,1,32
+233328,12.1.7 GM3 - Achievement - Greywake's Expedition Veteran difficulty,0,0,4,0,0,0
+233329,,233328,1,0,117317,0,32
+233330,,233328,1,0,117321,1,32
+233331,12.1.7 GM3 - Achievement - Greywake's Expedition Heroic difficulty,0,0,4,0,0,0
+233332,,233331,1,0,117318,0,32
+233333,,233331,1,0,117322,1,32
+233334,12.1.7 GM3 - Achievement - Greywake's Expedition Mythic difficulty,0,0,4,0,0,0
+233335,,233334,1,0,117319,0,32
+233336,,233334,1,0,117323,1,32
+233337,12.1.7 GM3 - Achievement - Full tale + Final Confrontation,0,0,4,0,0,0
+233338,,233337,1,0,117324,0,32
+233339,12.1.7 GM3 - Achievement - Full tale + Final Confrontation Veteran Difficulty,0,0,4,0,0,0
+233340,,233339,1,0,117325,0,32
+233341,12.1.7 GM3 - Achievement - Full tale + Final Confrontation Heroic Difficulty,0,0,4,0,0,0
+233342,,233341,1,0,117326,0,32
+233343,12.1.7 GM3 - Achievement - Full tale + Final Confrontation Mythic Difficulty,0,0,4,0,0,0
+233344,,233343,1,0,117327,0,32
+233345,,233337,1,0,117330,1,32
+233346,,233337,1,0,117334,2,32
+233347,,233337,1,0,117338,3,32
+233348,,233337,1,0,117342,4,32
+233349,,233339,1,0,117331,1,32
+233350,,233339,1,0,117335,2,32
+233351,,233339,1,0,117339,3,32
+233352,,233339,1,0,117343,4,32
+233353,,233341,1,0,117332,1,32
+233354,,233341,1,0,117336,2,32
+233355,,233341,1,0,117340,3,32
+233356,,233341,1,0,117344,4,32
+233357,,233343,1,0,117333,1,32
+233358,,233343,1,0,117337,2,32
+233359,,233343,1,0,117341,3,32
+233360,,233343,1,0,117345,4,32
+233371,12.1.7 GM3 - Quest - Quillgrave - Greenthistle Wood Bosses - Any Difficulty,0,0,4,0,0,4096
+233372,,233371,1,0,117351,0,0
+233373,,233371,1,0,117352,1,0
+233374,,233371,1,0,117353,2,0
+233375,12.1.7 GM3 - Quest - Quillgrave - Darkhaven Bosses - Any Difficulty,0,0,4,0,0,4096
+233376,,233375,1,0,117365,0,0
+233377,,233375,1,0,117366,1,0
+233379,12.1.7 GM3 - Quest - Quillgrave - Court of Night Bosses - Any Difficulty,0,0,4,0,0,4096
+233380,,233379,1,0,117371,0,0
+233381,,233379,1,0,117372,1,0
+233383,12.1.7 GM3 - Quest - Quillgrave - Greenthistle Wood Bosses - Any Difficulty,0,0,4,0,0,4096
+233384,,233383,1,0,117377,0,0
+233386,,233383,1,0,117378,1,0
+233387,12.1.7 GM3 - Quest - Quillgrave - Complete a Tale as a Slayer,0,1,8,0,0,4096
+233388,,234999,1,0,117383,0,0
+233389,,234999,1,0,117384,1,0
+233390,,234999,1,0,117385,2,0
+233391,12.1.7 GM3 - Quest - Quillgrave - Complete a Tale as a Witch on Any Difficulty,0,1,8,0,0,4096
+233392,,233393,1,0,117391,0,0
+233393,Greenthistle Wood,233391,0,4,0,0,0
+233394,,233393,1,0,117390,2,0
+233395,12.1.7 GM3 - Quest - Quillgrave - Complete a Tale as a Inquisitor on Any Difficulty,0,1,8,0,0,4096
+233396,,234989,1,0,117395,0,0
+233397,,234989,1,0,117396,2,0
+233398,,234989,1,0,117397,1,0
+233399,12.1.7 GM3 - Achievement - Quillgrave - Slayer Class - The Final Confrontation,0,0,4,0,0,2
+233400,Face the Final Confrontation as a Slayer,233399,1,0,117398,0,0
+233401,12.1.7 GM3 - Achievement - Quillgrave - Slayer Class - The Final Confrontation Veteran,0,0,4,0,0,2
+233402,Face the Final Confrontation as a Slayer on Veteran Difficulty,233401,1,0,117399,0,0
+233403,12.1.7 GM3 - Achievement - Quillgrave - Slayer Class - The Final Confrontation Heroic,0,0,4,0,0,2
+233404,Face the Final Confrontation as a Slayer on Heroic Difficulty,233403,1,0,117400,0,0
+233405,12.1.7 GM3 - Achievement - Quillgrave - Slayer Class - The Final Confrontation Mythic,0,0,4,0,0,2
+233406,Face the Final Confrontation as a Slayer on Mythic Difficulty,233405,1,0,117401,0,0
+233407,12.1.7 GM3 - Achievement - Quillgrave - Witch Class - The Final Confrontation,0,0,4,0,0,2
+233408,Face the Final Confrontation as a Witch,233407,1,0,117402,0,0
+233409,12.1.7 GM3 - Achievement - Quillgrave - Witch Class - The Final Confrontation Veteran,0,0,4,0,0,2
+233410,Face the Final Confrontation as a Witch on Veteran Difficulty,233409,1,0,117403,0,0
+233411,12.1.7 GM3 - Achievement - Quillgrave - Witch Class - The Final Confrontation Heroic,0,0,4,0,0,2
+233412,Face the Final Confrontation as a Witch on Heroic Difficulty,233411,1,0,117404,0,0
+233413,12.1.7 GM3 - Achievement - Quillgrave - Witch Class - The Final Confrontation Mythic,0,0,4,0,0,2
+233414,Face the Final Confrontation as a Witch on Mythic Difficulty,233413,1,0,117405,0,0
+233415,12.1.7 GM3 - Achievement - Quillgrave - Inquisitor Class - The Final Confrontation,0,0,4,0,0,2
+233416,Face the Final Confrontation as a Inquisitor,233415,1,0,117406,0,0
+233417,12.1.7 GM3 - Achievement - Quillgrave - Inquisitor Class - The Final Confrontation Veteran,0,0,4,0,0,2
+233418,Face the Final Confrontation as a Inquisitor on Veteran Difficulty,233417,1,0,117407,0,0
+233419,12.1.7 GM3 - Achievement - Quillgrave - Inquisitor Class - The Final Confrontation Heroic,0,0,4,0,0,2
+233420,Face the Final Confrontation as a Inquisitor on Heroic Difficulty,233419,1,0,117408,0,0
+233421,12.1.7 GM3 - Achievement - Quillgrave - Inquisitor Class - The Final Confrontation Mythic,0,0,4,0,0,2
+233422,Face the Final Confrontation as a Inquisitor on Mythic Difficulty,233421,1,0,117409,0,0
 233423,12.1.5 Labyrinth - Chamber 4 - Speak to Kinduru (BAK),0,0,4,0,0,0
 233424,Speak to Kinduru,233423,1,0,117410,0,0
 233425,12.1.5 - Labyrinth Event- Generic Activity 2 (CTR) - 3c,0,0,4,0,0,1
@@ -121449,6 +121866,24 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233431,Head Ritualist Malakk slain,233430,1,0,113680,0,0
 233432,12.1.5 - Labyrinth Event - Generic Scenario 2 -  Kill Boss - 3c,0,1,4,0,0,0
 233433,Sha'Kuro slain,233432,1,0,119153,0,0
+233434,12.1.7 GM3 - Achievement - Currency Collect - 01 Ducats,0,0,4,0,0,2
+233435,,233434,100000,0,117412,0,1
+233436,12.1.7 GM3 - Achievement - Currency Collect - 02 Ducats,0,0,4,0,0,2
+233437,,233436,200000,0,117412,0,1
+233438,12.1.7 GM3 - Achievement - Currency Collect - 03 Ducats,0,0,4,0,0,2
+233439,,233438,300000,0,117412,0,1
+233440,12.1.7 GM3 - Achievement - Currency Collect - 04 Ducats,0,0,4,0,0,2
+233441,,233440,400000,0,117412,0,1
+233442,12.1.7 GM3 - Achievement - Currency Collect - 05 Ducats,0,0,4,0,0,2
+233443,,233442,500000,0,117412,0,1
+233444,Puzzle Completed,0,0,4,0,0,0
+233445,12.1.7 GM3 - Achievement - Complete all the Puzzle,0,0,4,0,0,0
+233446,12.1.7 GM3 - Achievement - Unlock every Slayer ability at the Scribe,0,0,4,0,0,2
+233447,12.1.7 GM3 - Achievement - Unlock every Witch ability at the Scribe,0,0,4,0,0,2
+233448,12.1.7 GM3 - Achievement - Unlock every Inquisitor ability at the Scribe,0,0,4,0,0,2
+233449,12.1.7 GM3 - Achievement - Fully upgrade your armor at the Outfitter,0,0,4,0,0,2
+233450,12.1.7 GM3 - Achievement - Unlock every formula at the Arcanist,0,0,4,0,0,2
+233451,12.1.7 GM3 - Achievement - Enable every relic at the Antiquarian,0,0,4,0,0,2
 233466,12.1.5 Labyrinth - Chamber 4 - Kill Final Boss (BAK),0,0,4,0,0,0
 233467,Kindo'jan defeated,233466,1,0,114815,0,0
 233468,12.1.5 Labyrinth - Chamber 4 - Speak to Kinduru (BAK),0,0,4,0,0,0
@@ -121471,8 +121906,43 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233523,,233000,1,0,117440,42,2
 233528,,207767,0,0,115824,1,0
 233529,,206696,0,0,115825,1,0
+233530,,219087,1,0,117445,1,0
+233531,,219087,1,0,117446,2,0
+233532,,219091,1,0,117447,1,0
+233533,,219091,1,0,117448,2,0
+233566,12.1.7 GM3 - Quest - Quillgrave - Greenthistle Wood Bosses - Any Difficulty,0,0,4,0,0,4096
+233567,,233566,1,0,117469,0,0
+233568,,233566,1,0,117470,1,0
+233569,,233566,1,0,117471,2,0
+233570,12.1.7 GM3 - Quest - Quillgrave - Any Tale - Any Difficulty,0,1,8,0,0,4096
+233571,Greenthistle Wood Tale,233570,0,4,0,0,0
+233572,,233571,1,0,117483,0,0
+233573,,233571,1,0,117482,1,0
+233574,,233571,1,0,117481,2,0
+233575,Darkhaven Tale,233570,0,4,0,1,0
+233576,,233575,1,0,117475,0,0
+233577,,233575,1,0,117476,1,0
+233578,Court of Night Tale,233570,0,4,0,2,0
+233579,,233578,1,0,117477,0,0
+233580,,233578,1,0,117478,1,0
+233581,Greywake Expedition Tale,233570,0,4,0,3,0
+233582,,233581,1,0,117479,0,0
+233583,,233581,1,0,117480,1,0
+233584,12.1.7 GM3 - Quest - Quillgrave - Any 10 Bosses,0,6,5,0,0,4112
+233585,,233584,0,0,117488,0,0
+233586,,233584,0,0,117486,6,0
+233588,,233584,0,0,117487,1,0
+233590,,233584,0,0,117484,4,0
+233592,,233584,0,0,117490,8,0
+233594,,233584,0,0,117492,2,0
+233595,,233584,0,0,117485,5,0
+233596,,233584,0,0,117491,3,0
+233597,,233584,0,0,117489,7,0
 233621,Reach rank 20 with Zul'jarra's Forces,0,0,4,0,0,0
 233622,,233621,20,0,117503,0,1
+233623,12.1.7 GM3 - Quest - Quillgrave - Final Confrontation on Heroic or Mythic,0,1,8,0,0,4112
+233624,,233623,0,0,117504,0,0
+233625,,233623,0,0,117505,1,0
 233637,12.1.5 Kithix - Campaign - Ch 1 - Player IN Kith'ix Raid (AOC),0,0,4,0,0,4096
 233638,,233637,0,0,117516,0,0
 233662,12.1.5 Raid - Kithix - LFR,0,0,4,0,0,0
@@ -121548,19 +122018,19 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 234276,You Remind Me of the Bird,234273,0,0,117830,2,0
 234277,The Way Forward...,234273,0,0,117831,3,0
 234278,...Is Sometimes the Way Back,234273,0,0,117832,4,0
-234279,Locked door opened.,0,1,8,0,0,8193
+234279,Locked door opened,0,1,8,0,0,8193
 234280,,234279,1,0,117838,0,2
 234281,,234279,1,0,117839,1,2
 234282,,234279,1,0,117840,2,2
 234283,,234279,1,0,117841,3,2
 234284,,234279,1,0,117842,4,2
-234285,Mislaid Treasure looted.,0,1,5,0,0,8193
+234285,Mislaid Treasure looted,0,1,5,0,0,8193
 234286,,234285,0,0,117836,0,0
-234287,Chambers completed.,0,3,5,0,0,8193
+234287,Chambers completed,0,3,5,0,0,8193
 234288,,234287,0,0,117837,0,0
-234289,Chambers completed.,0,10,5,0,0,8193
+234289,Chambers completed,0,10,5,0,0,8193
 234290,,234289,0,0,117837,0,0
-234291,Chambers completed.,0,20,5,0,0,8193
+234291,Chambers completed,0,20,5,0,0,8193
 234292,,234291,0,0,117837,0,0
 234293,Collect Candy Bucket Treats in Midnight Zones,0,5,5,0,0,8193
 234295,Drustvar Choc-O-Drops collected,0,15,5,0,0,8193
@@ -121617,6 +122087,15 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 234562,Jun'ala slain,234561,1,0,119154,0,0
 234563,Ride a Delivery Broom,0,0,4,0,0,4096
 234564,,234563,1,0,117915,0,0
+234574,12.1.7 GM3 - Achievement - Collect the Tale of Greenthistle Wood,0,0,4,0,0,2
+234575,12.1.7 GM3 - Achievement - Collect the Tale of Darkhaven,0,0,4,0,0,2
+234576,12.1.7 GM3 - Achievement - Collect the Tale of the Court of Night,0,0,4,0,0,3
+234577,12.1.7 GM3 - Achievement - Collect the Tale of Greywake's Expedition,0,0,4,0,0,2
+234578,12.1.7 GM3 - Achievement - Collect the Stories of the Storyteller,0,0,4,0,0,0
+234579,,234578,1,0,117922,0,32
+234580,,234578,1,0,117923,1,32
+234581,,234578,1,0,117924,2,32
+234582,,234578,1,0,117925,3,32
 234587,Equip Ghost Gear,0,0,4,0,0,12288
 234588,,234587,1,0,117928,0,0
 234594,Login,0,0,4,0,0,0
@@ -121789,6 +122268,36 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 234932,Kith'ix,234931,1,0,116992,0,2
 234933,12.1.5 Raid - Kithix - Story Mode,0,0,4,0,0,0
 234934,Kith'ix defeated,234933,1,0,118147,0,0
+234979,,233393,1,0,117389,1,0
+234980,,234982,1,0,118171,0,0
+234981,,234982,1,0,118172,1,0
+234982,Darkhaven,233391,0,4,0,3,0
+234983,Court of Night,233391,0,4,0,1,0
+234984,,234983,1,0,118173,0,0
+234985,,234983,1,0,118174,1,0
+234986,Greywake's Expedition,233391,0,4,0,2,0
+234987,,234986,1,0,118175,0,0
+234988,,234986,1,0,118176,1,0
+234989,Unnamed Branch,233395,0,4,0,0,0
+234990,Darkhaven,233395,0,4,0,1,0
+234991,,234990,1,0,118177,0,0
+234992,,234990,1,0,118178,1,0
+234993,Court of Night,233395,0,4,0,2,0
+234994,,234993,1,0,118179,0,0
+234995,,234993,1,0,118180,1,0
+234996,Greywake's Expedition,233395,0,4,0,3,0
+234997,,234996,1,0,118181,0,0
+234998,,234996,1,0,118182,1,0
+234999,Greenthistle Wood,233387,0,4,0,0,0
+235000,Darkhaven,233387,0,4,0,1,0
+235001,,235000,1,0,118183,0,0
+235002,,235000,1,0,118184,1,0
+235003,Greywake's Expedition,233387,0,4,0,2,0
+235004,,235003,1,0,118185,0,0
+235005,,235003,1,0,118186,1,0
+235006,Court of Night,233387,0,4,0,3,0
+235007,,235006,1,0,118187,0,0
+235008,,235006,1,0,118188,1,0
 235020,Guild Achievement - Kith'ix,0,0,4,0,0,0
 235021,,235020,1,0,118195,0,2
 235022,Guild Achievement - Kith'ix (Heroic),0,0,4,0,0,0
@@ -121797,6 +122306,12 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 235025,,235024,1,0,118197,0,2
 235027,,138490,25,0,118207,15,0
 235028,,138490,7,0,118208,16,0
+235039,"Proud owner of the 2026 Vintage Winter Veil gift, the Throw Bow.",0,1,8,0,0,0
+235040,,235039,1,0,118212,0,2
+235041,,235039,1,0,118213,1,2
+235042,,235039,1,0,118214,2,2
+235043,Use the Throw Bow toy.,0,5,5,0,0,8193
+235044,,235043,0,0,118215,0,0
 235103,Vessel found 2b,0,0,4,0,0,0
 235104,Vessel found,235103,1,0,117035,0,0
 235105,True vessel found 2b,0,0,4,0,0,0
@@ -121807,16 +122322,486 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 235110,Vessel found,235109,1,0,117035,0,0
 235115,Complete 3+ Chambers within a single run of Kindo'jan's Labyrinth.,0,0,4,0,0,0
 235116,,235115,0,0,118247,0,2
+235124,Naga sanctum cleared,225678,2,0,118251,0,0
+235125,Eldritch sanctum cleared,225678,3,0,118253,2,0
+235130,,234576,5,0,118258,0,1
+235131,,234577,20,0,118259,0,1
+235132,,234575,16,0,118260,0,1
+235133,,234574,11,0,118261,0,1
 235187,Open 20 locked doors hidden within Kindo'jan's Labyrinth.,0,20,5,0,0,1
 235188,,235187,1,0,118290,0,2
 235189,Open the locked door hidden within Kindo'jan's Labyrinth.,0,1,8,0,0,0
 235190,,235189,1,0,118290,0,2
 235209,12.1.5 Labyrinth - Intermission to End (No Boss) - TSH,0,0,4,0,0,0
 235210,Speak to Kinduru to end your run,235209,1,0,118299,0,0
+235235,Gain Mastery of Timeways for 4 weeks during Turbulent Timeways VI,0,0,4,0,0,0
+235236,Gain Mastery of Timeways for 4 weeks during Turbulent Timeways VI,235235,4,0,118375,0,1
+235567,Tale Completed,0,1,8,0,0,8193
+235571,,235567,0,0,119890,0,0
+235586,Potions Consumed,0,5,5,0,0,8193
+235587,,235586,0,0,118666,0,0
+235753,Tales Completed,0,5,5,0,0,8193
+235764,,235753,0,0,119890,0,0
+235767,Tales Completed,0,10,5,0,0,8193
+235771,,235767,0,0,119890,0,0
+235781,Potions Consumed,0,15,5,0,0,8193
+235782,,235781,0,0,118666,0,0
+235783,Potions Consumed,0,30,5,0,0,8193
+235784,,235783,0,0,118666,0,0
+235785,Potions Consumed,0,50,5,0,0,8193
+235786,,235785,0,0,118666,0,0
+235789,Greenthistle Wood Tale Completed,0,1,4,0,0,8193
+235790,Greenthistle Wood Tale,235789,0,4,0,0,0
+235791,,235790,1,0,118653,0,0
+235792,,235790,1,0,118654,1,0
+235793,,235790,1,0,118655,2,0
+235794,Darkhaven Tale Completed,0,1,4,0,0,8193
+235795,Darkhaven Tale,235794,0,4,0,0,0
+235796,,235795,1,0,118656,0,0
+235797,,235795,1,0,118657,1,0
+235798,Greywake's Expedition Tale Completed,0,1,4,0,0,8193
+235799,Greywake Expedition Tale,235798,0,4,0,0,0
+235800,,235799,1,0,118660,0,0
+235801,,235799,1,0,118661,1,0
+235802,Court of Night Tale Completed,0,1,8,0,0,8193
+235803,Court of Night Tale,235802,0,4,0,0,0
+235804,,235803,1,0,118658,0,0
+235805,,235803,1,0,118659,1,0
+235817,Ducats acquired,0,2500,5,0,0,8193
+235818,,235817,0,0,118712,0,1
+235819,Ducats acquired,0,5000,5,0,0,8193
+235820,,235819,0,0,118712,0,1
+235821,Ducats acquired,0,10000,5,0,0,8193
+235822,,235821,0,0,118712,0,1
+235823,Tale Completed on Heroic,0,2,8,0,0,8193
+235824,Greenthistle Wood Tale,235823,0,4,0,0,0
+235825,,235824,1,0,118713,0,0
+235826,,235824,1,0,118714,1,0
+235827,,235824,1,0,118715,2,0
+235828,Darkhaven Tale,235823,0,4,0,1,0
+235829,,235828,1,0,118716,0,0
+235830,,235828,1,0,118717,1,0
+235831,Court of Night Tale,235823,0,4,0,2,0
+235832,,235831,1,0,118718,0,0
+235833,,235831,1,0,118719,1,0
+235834,Greywake Expedition Tale,235823,0,4,0,3,0
+235835,,235834,1,0,118720,0,0
+235836,,235834,1,0,118721,1,0
+235837,Tales Completed on Heroic,0,6,8,0,0,8193
+235838,Greenthistle Wood Tale,235837,0,4,0,0,0
+235839,,235838,1,0,118713,0,0
+235840,,235838,1,0,118714,1,0
+235841,,235838,1,0,118715,2,0
+235842,Darkhaven Tale,235837,0,4,0,1,0
+235843,,235842,1,0,118716,0,0
+235844,,235842,1,0,118717,1,0
+235845,Court of Night Tale,235837,0,4,0,2,0
+235846,,235845,1,0,118718,0,0
+235847,,235845,1,0,118719,1,0
+235848,Greywake Expedition Tale,235837,0,4,0,3,0
+235849,,235848,1,0,118720,0,0
+235850,,235848,1,0,118721,1,0
+235851,Puzzle Completed,0,15,5,0,0,8193
+235852,Puzzles Completed,0,0,4,0,0,8193
+235853,Puzzles Completed,0,30,5,0,0,8193
+235854,Introduction Chapter Completed,0,0,4,0,0,8193
+235855,,235854,0,0,118722,0,0
+235856,,235851,0,0,118716,0,0
+235857,,235852,1,0,118716,0,0
+235858,,235853,0,0,118716,0,0
+235861,12.1.7 GM3 - Quillgrave - Scenario - Antiquarian,0,0,4,0,0,2
+235862,Antiquarian defeated,235861,0,0,117140,0,0
+235863,Puzzle Completed,233444,1,0,118724,0,0
+235864,Darkhaven Puzzles Completed,0,0,4,0,0,0
+235865,First Darkhaven Mirror,235864,1,0,118728,0,0
+235866,Greenthistle Woods Puzzles Completed,0,0,4,0,0,0
+235867,First Vines Out Completed,235866,1,0,118733,0,0
+235870,Greywake's Expedition Puzzles Completed,0,0,4,0,0,0
+235871,First Purifying Totem Completed,235870,1,0,118739,0,0
+235872,Court of Night Puzzles Completed,0,0,4,0,0,0
+235873,First Dream Jumper Completed,235872,1,0,118746,0,0
+235874,Second Darkhaven Mirror,235864,1,0,118729,1,0
+235875,First Blood Crate,235864,1,0,118730,2,0
+235876,Second Blood Crate,235864,1,0,118731,3,0
+235877,Third Blood Crate,235864,1,0,118732,4,0
+235878,Second Vines Out Completed,235866,1,0,118734,1,0
+235879,Third Vines Out Completed,235866,1,0,118735,2,0
+235880,First Garden Trails Completed,235866,1,0,118736,3,0
+235881,Second Garden Trails Completed,235866,1,0,118737,4,0
+235882,Third Garden Trails Completed,235866,1,0,118738,5,0
+235883,Second Purifying Totem Completed,235870,1,0,118739,1,0
+235884,Third Purifying Totem Completed,235870,1,0,118739,2,0
+235885,First Leaky Pipe Completed,235870,1,0,118743,3,0
+235886,Second Leaky Pipe Completed,235870,1,0,118739,4,0
+235887,Third Leaky Pipe Completed,235870,1,0,118739,5,0
+235888,Watcher's Puzzle Completed,235870,1,0,118742,6,0
+235889,Second Dream Jumper Completed,235872,1,0,118747,1,0
+235890,First Rubies Cube Completed,235872,1,0,118748,2,0
+235891,Second Rubies Cube Completed,235872,1,0,118749,3,0
+235892,First Flower Match Completed,235872,1,0,118750,4,0
+235893,Second Flower Match Completed,235872,1,0,118751,5,0
+235896,,233445,1,0,118753,0,32
+235897,,233445,1,0,118754,1,32
+235898,,233445,1,0,118755,2,32
+235899,,233445,1,0,118756,3,32
+236086,Recover a Fragment of Alien Void or Arcane Magic,0,1,5,0,0,4096
+236087,,236086,1,0,118803,0,0
+236088,,236086,1,0,118804,1,0
+236089,Complete 3 World Quests on either Val or Naigtal,0,3,5,0,0,4096
+236090,,236089,3,0,118805,0,0
+236091,,236089,3,0,118806,1,0
+236092,,236089,1,0,118807,2,0
+236093,Recover a Fragment of Alien Void or Arcane Magic,0,1,5,0,0,4096
+236094,,236093,1,0,118813,0,0
+236095,,236093,1,0,118814,1,0
+236096,Complete 3 World Quests on either Val or Naigtal,0,3,5,0,0,4096
+236097,,236096,3,0,118815,0,0
+236098,,236096,3,0,118816,1,0
+236099,,236096,1,0,118817,2,0
+236100,Complete Omnium Unlock 6,0,0,4,0,0,0
+236101,Sixth Omnium Point,236100,1,0,118818,0,32
+236102,Complete Omnium Unlock 7,0,1,8,0,0,0
+236103,Seventh Omnium Point,236102,1,0,118819,0,32
+236222,Use the /greet emote on Quillgrave citizens,0,0,4,0,0,1
+236223,The Arcanist,236222,1,0,118907,0,0
+236224,The Outfitter,236222,1,0,118908,1,0
+236225,The Merchant,236222,1,0,118909,2,0
+236226,The Antiquarian,236222,1,0,118910,3,0
+236227,The Scribe,236222,1,0,118911,4,0
+236408,12.1.7 GM3 - Ardenweald - Scenario - Nightmare King,0,0,4,0,0,2
+236409,"Maernok, the Nightmare King defeated",236408,1,0,117258,0,0
+236423,12.1.7 GM3 - Ardenweald - Scenario - Unseelie Princes,0,0,4,0,0,2
+236424,Unseelie Princes defeated,236423,3,0,119074,0,0
+236448,12.1.7 GM3 - Revendreth - Scenario - Crusader Boss,0,0,4,0,0,2
+236449,Konrad von Sonnesheim defeated,236448,1,0,117147,0,0
+236450,12.1.7 GM3 - Revendreth - Scenario - Templars,0,0,4,0,0,2
+236451,Sanctified Templars defeated,236450,3,0,119086,0,0
+236478,Prologue Complete,0,0,4,0,0,4096
+236479,,236478,1,0,119098,0,0
+236480,New Criteria Tree,0,0,4,0,0,4096
+236481,,236480,0,0,119099,0,0
+236495,New Criteria Tree,0,0,4,0,0,4096
+236496,,236495,0,0,119107,0,0
+236515,,225758,1,0,119118,1,0
+236741,Successfully Ring Bells,0,60,5,0,0,8193
+236742,,236741,0,0,119325,0,0
+236743,Festive Presents returned,0,10,5,0,0,8193
+236744,,236743,0,0,119326,0,0
+236745,Attackers punted,0,100,5,0,0,8193
+236746,,236745,0,0,119327,0,0
+236747,Get Pummeled,0,10,5,0,0,8193
+236748,,236747,0,0,119328,0,0
+236749,Gifts Given,0,12,5,0,0,8193
+236750,,236749,0,0,119329,0,0
+236751,Crumpled Present retrieved,0,1,5,0,0,8193
+236752,,236751,0,0,119330,0,0
 236760,Player has quest 92518 flagged but doesn't have Potatoad Egg Toy unlock or in bag or bank,0,0,4,0,0,0
 236761,,236760,0,0,119334,0,0
+236768,12.1.7 GM3 - Stormsong - BOSS 01 - Shrines,0,0,4,0,0,2
+236769,Naga sanctum cleared,236768,2,0,118251,0,0
+236773,12.1.7 GM3 - Stormsong - BOSS 01 - Boss Fight,0,0,4,0,0,2
+236775,Zzyg'th defeated,236773,1,0,117261,0,0
+236778,12.1.7 GM3 - Stormsong - BOSS 02 - Boss Fight,0,0,4,0,0,2
+236782,Chathoa defeated,236778,1,0,117265,0,0
+236783,12.1.7 GM3 - Stormsong - BOSS 02 - Shrines,0,0,4,0,0,2
+236786,Eldritch sanctum cleared,236783,3,0,118253,0,0
 236817,"[DNT] Defeat Kindo'jan in the Labyrinth on Tier 11 without any other players in your party, before the end of Midnight Season 2.",0,0,4,0,0,0
 236818,,236817,1,0,119348,0,2
 236819,"[DNT] Defeat Kindo'jan in the Labyrinth on Tier 11 without any other players in your party, before the end of Midnight Season 2.",0,0,4,0,0,0
 236820,,236819,1,0,119349,0,2
 236825,,223755,0,0,119352,1,0
+236847,<DNT> Talebound - Champ Item,0,0,4,0,0,0
+236848,,236847,0,0,119371,0,0
+236849,<DNT> Talebound - Hero Item 1,0,0,4,0,0,0
+236850,,236849,0,0,119372,0,0
+236851,<DNT> Talebound - Hero Item 2,0,0,4,0,0,0
+236852,,236851,0,0,119373,0,0
+236853,<DNT> Talebound - Hero Item 3,0,0,4,0,0,0
+236854,,236853,0,0,119374,0,0
+236855,<DNT> Talebound - Hero Item 4,0,0,4,0,0,0
+236856,,236855,0,0,119375,0,0
+236857,<DNT> Talebound - Hero Item 5,0,0,4,0,0,0
+236858,,236857,0,0,119376,0,0
+236859,<DNT> Talebound - Myth Item 1,0,0,4,0,0,0
+236860,,236859,0,0,119377,0,0
+236861,<DNT> Talebound - Myth Item 2,0,0,4,0,0,0
+236862,,236861,0,0,119378,0,0
+236863,<DNT> Talebound - Champ Crests,0,0,4,0,0,0
+236864,,236863,0,0,119379,0,0
+236865,<DNT> Talebound - Hero Crests 1,0,0,4,0,0,0
+236866,,236865,0,0,119380,0,0
+236867,<DNT> Talebound - Hero Crests 2,0,0,4,0,0,0
+236868,,236867,0,0,119381,0,0
+236869,<DNT> Talebound - Myth Crests 1,0,0,4,0,0,0
+236870,,236869,0,0,119382,0,0
+236871,<DNT> Talebound - Myth Crests 2,0,0,4,0,0,0
+236872,,236871,0,0,119383,0,0
+236873,<DNT> Talebound - Marl Small,0,0,4,0,0,0
+236874,,236873,0,0,119384,0,0
+236875,<DNT> Talebound - Marl Large 1,0,0,4,0,0,0
+236876,,236875,0,0,119385,0,0
+236877,<DNT> Talebound - Marl Large 2,0,0,4,0,0,0
+236878,,236877,0,0,119386,0,0
+236879,<DNT> Talebound - Outfitter,0,0,4,0,0,0
+236880,,236879,0,0,119387,0,0
+236881,<DNT> Talebound - Alchemy,0,0,4,0,0,0
+236882,,236881,0,0,119388,0,0
+236883,<DNT> Talebound - Venomstone 1,0,0,4,0,0,0
+236884,,236883,0,0,119389,0,0
+236885,<DNT> Talebound - Venomstone 2,0,0,4,0,0,0
+236886,,236885,0,0,119390,0,0
+236887,<DNT> Talebound - Venomstone 3,0,0,4,0,0,0
+236888,,236887,0,0,119391,0,0
+236889,<DNT> Talebound - Venomstone 4,0,0,4,0,0,0
+236890,,236889,0,0,119392,0,0
+236891,<DNT> Talebound - Nebulous Void 1,0,0,4,0,0,0
+236892,,236891,0,0,119393,0,0
+236893,<DNT> Talebound - Nebulous Void 2,0,0,4,0,0,0
+236894,,236893,0,0,119394,0,0
+236895,<DNT> Talebound - Nebulous Void 3,0,0,4,0,0,0
+236896,,236895,0,0,119395,0,0
+236897,<DNT> Talebound - XP Potion 1,0,0,4,0,0,0
+236898,,236897,0,0,119396,0,0
+236899,<DNT> Talebound - XP Potion 2,0,0,4,0,0,0
+236900,,236899,0,0,119397,0,0
+236901,<DNT> Talebound - XP Potion 3,0,0,4,0,0,0
+236902,,236901,0,0,119398,0,0
+236903,<DNT> Talebound - XP Potion 4,0,0,4,0,0,0
+236904,,236903,0,0,119399,0,0
+236926,Talk to the Traveling Raven,0,0,4,0,0,0
+236927,,236926,1,0,119410,0,0
+236932,Puzzle Completed,0,0,4,0,0,0
+236933,Puzzle Completed,236932,1,0,119937,0,0
+236958,Thrall Lorewalking completed,0,0,4,0,0,8192
+236959,,236958,1,0,119425,0,0
+236960,Jaina Lorewalking completed,0,0,4,0,0,8192
+236961,,236960,1,0,119426,0,0
+236962,Tyr Lorewalking completed,0,0,4,0,0,8192
+236963,,236962,1,0,119427,0,0
+236964,Titans Lorewalking completed,0,0,4,0,0,8192
+236965,,236964,1,0,119428,0,0
+236966,Use the /wave emote on Trading Post Merchants,0,0,4,0,0,1
+236967,Andee Seabraide,236966,1,0,119433,0,1
+236968,Teha,236966,1,0,119429,1,1
+236981,Use the /listen emote,0,0,4,0,0,1
+236982,Traveling Supplier,236981,1,0,119440,0,1
+236983,Traveling Raven,236981,1,0,119441,1,1
+236984,Traveling Owl,236981,1,0,119443,2,1
+237012,Trading Post - Complete 12.1.5 Labyrinth - Intro Campaign,0,0,4,0,0,1
+237013,The Coreway Advance,237012,0,0,119452,0,0
+237014,No Stalling,237012,0,0,119453,1,0
+237015,Repair and Resist,237012,0,0,119454,2,0
+237016,Draw Its Ire,237012,0,0,119455,3,0
+237017,Path of the Keeper,237012,0,0,119456,4,0
+237018,Access Granted,237012,0,0,119457,5,0
+237019,Family Road Trip,237012,0,0,119458,6,0
+237020,Clearance Chase,237012,0,0,119459,7,0
+237021,No Competition,237012,0,0,119460,8,0
+237022,To the Core of the Matter,237012,0,0,119461,9,0
+237023,Security Training,237012,0,0,119462,10,0
+237024,Synthesis Scrap,237012,0,0,119463,11,0
+237025,Final Thoughts,237012,0,0,119464,12,0
+237026,Worldcore Revealed,237012,0,0,119465,13,0
+237028,Pet battle won,0,0,4,0,0,8193
+237029,,237028,0,0,119466,0,0
+237034,Ula'tek,136359,1,0,119467,16,0
+237035,Charonus,136359,1,0,119470,17,0
+237036,Zul'jan,136359,1,0,119471,18,0
+237037,Lithiel Cinderfury,136359,1,0,119472,19,0
+237038,Charonus,149883,1,0,119470,16,0
+237039,Ula'tek,149883,1,0,119467,17,0
+237040,Lithiel Cinderfury,149883,1,0,119472,18,0
+237041,Zul'jan,149883,1,0,119471,19,0
+237042,Charonus,149897,1,0,119470,16,0
+237043,Ula'tek,149897,1,0,119467,17,0
+237044,Lithiel Cinderfury,149897,1,0,119472,18,0
+237045,Zul'jan,149897,1,0,119471,19,0
+237050,Bow thrown,0,0,4,0,0,8193
+237051,,237050,0,0,119478,0,0
+237054,Bells rung,0,5,5,0,0,8193
+237055,,237054,0,0,119480,0,0
+237056,Gifts given,0,3,5,0,0,8193
+237057,,237056,0,0,119481,0,0
+237058,Attackers punted,0,6,5,0,0,8193
+237059,,237058,0,0,119482,0,0
+237060,Pummeled,0,3,5,0,0,8193
+237061,,237060,0,0,119483,0,0
+237062,Enchanted Snowflakes earned,0,200,5,0,0,8193
+237063,,237062,0,0,119484,0,1
+237064,,237062,0,0,119485,1,0
+237065,Enchanted Snowflakes earned,0,500,5,0,0,8193
+237066,,237065,0,0,119484,0,1
+237067,,237065,0,0,119485,1,0
+237077,Darkhaven Puzzles Completed,0,0,4,0,0,0
+237078,First Darkhaven Mirror,237077,1,0,118753,0,0
+237083,Greywake's Expedition Puzzles Completed,0,0,4,0,0,0
+237084,First Purifying Totem Completed,237083,1,0,118755,0,0
+237091,Court of Night Puzzles Completed,0,0,4,0,0,0
+237092,First Dream Jumper Completed,237091,1,0,118756,0,0
+237098,12.1.7 GM3 - Achievement - Complete all the Puzzle,0,0,4,0,0,0
+237099,,237098,1,0,118753,0,32
+237100,,237098,1,0,118754,1,32
+237101,,237098,1,0,118755,2,32
+237102,,237098,1,0,118756,3,32
+237103,<DNT> Complete any Tale on Normal,0,1,8,0,0,0
+237104,,237103,1,0,117334,0,32
+237105,,237103,1,0,117330,1,32
+237106,,237103,1,0,117342,2,32
+237107,,237103,1,0,117338,3,32
+237108,<DNT> Complete any Talebound Story on Veteran Difficulty.,0,1,8,0,0,0
+237109,,237108,1,0,117335,0,32
+237110,,237108,1,0,117331,1,32
+237111,,237108,1,0,117343,2,32
+237112,,237108,1,0,117339,3,32
+237113,<DNT> Complete any Story on Heroic Difficulty.,0,1,8,0,0,0
+237114,,237113,1,0,117336,0,32
+237115,,237113,1,0,117332,1,32
+237116,,237113,1,0,117344,2,32
+237117,,237113,1,0,117340,3,32
+237118,<DNT> Complete any Talebound Story on Mythic Difficulty,0,1,8,0,0,0
+237119,,237118,1,0,117337,0,32
+237120,,237118,1,0,117333,1,32
+237121,,237118,1,0,117345,2,32
+237122,,237118,1,0,117341,3,32
+237123,12.1.7 GM3 - Achievement - Quillgrave - The Final Confrontation,0,0,4,0,0,2
+237124,Face the Final Confrontation,237123,1,0,117324,0,0
+237125,12.1.7 GM3 - Achievement - Quillgrave - The Final Confrontation Veteran,0,0,4,0,0,2
+237126,Face the Final Confrontation on Veteran Difficulty,237125,1,0,117325,0,0
+237129,12.1.7 GM3 - Achievement - Quillgrave - The Final Confrontation Heroic,0,0,4,0,0,2
+237130,Face the Final Confrontation on Heroic Difficulty,237129,1,0,117326,0,0
+237131,12.1.7 GM3 - Achievement - Quillgrave - The Final Confrontation Mythic,0,0,4,0,0,2
+237132,Face the Final Confrontation on Mythic Difficulty,237131,1,0,117327,0,0
+237133,<DNT> Complete the Final Confrontation on all 3 classes on Normal Difficulty.,0,0,4,0,0,0
+237134,,237133,1,0,119486,0,32
+237135,,237133,1,0,119487,1,32
+237136,,237133,1,0,119488,2,32
+237137,<DNT> Complete the Final Confrontation on all 3 classes on Veteran Difficulty.,0,0,4,0,0,0
+237138,,237137,1,0,119489,0,32
+237139,,237137,1,0,119490,1,32
+237140,,237137,1,0,119491,2,32
+237141,<DNT> Complete the Final Confrontation on all 3 classes on Heroic difficulty.,0,0,4,0,0,0
+237142,,237141,1,0,119492,0,32
+237143,,237141,1,0,119493,1,32
+237144,,237141,1,0,119494,2,32
+237145,<DNT> Complet the Final Confrontation on all 3 classes on Mythic Difficulty.,0,0,4,0,0,0
+237146,,237145,1,0,119495,0,32
+237147,,237145,1,0,119496,1,32
+237148,,237145,1,0,119497,2,32
+237149,12.1.7 GM3 - Achievement - Currency Collect - 01 Ducats,0,0,4,0,0,2
+237150,,237149,1,0,119940,0,32
+237151,12.1.7 GM3 - Achievement - Currency Collect - 02 Ducats,0,0,4,0,0,2
+237152,,237151,1,0,119941,0,32
+237153,12.1.7 GM3 - Achievement - Currency Collect - 03 Ducats,0,0,4,0,0,2
+237154,,237153,1,0,119942,0,32
+237155,12.1.7 GM3 - Achievement - Currency Collect - 04 Ducats,0,0,4,0,0,2
+237156,,237155,1,0,119943,0,32
+237157,12.1.7 GM3 - Achievement - Currency Collect - 05 Ducats,0,0,4,0,0,2
+237158,,237157,1,0,119944,0,32
+237159,12.1.7 GM3 - Achievement - Fully upgrade your armor at the Outfitter,0,0,4,0,0,2
+237160,12.1.7 GM3 - Achievement - Unlock every formula at the Arcanist,0,0,4,0,0,2
+237161,12.1.7 GM3 - Achievement - Unlock every Slayer ability at the Scribe,0,0,4,0,0,2
+237162,12.1.7 GM3 - Achievement - Unlock every Witch ability at the Scribe,0,0,4,0,0,2
+237163,12.1.7 GM3 - Achievement - Unlock every Inquisitor ability at the Scribe,0,0,4,0,0,2
+237164,12.1.7 GM3 - Achievement - Collect the Stories of the Storyteller,0,0,4,0,0,0
+237165,,237164,1,0,117922,0,32
+237166,,237164,1,0,117923,1,32
+237167,,237164,1,0,117924,2,32
+237168,,237164,1,0,117925,3,32
+237169,12.1.7 GM3 - Achievement - Full tale + Final Confrontation,0,0,4,0,0,0
+237170,,237169,1,0,117324,0,32
+237171,,237169,1,0,117330,1,32
+237172,,237169,1,0,117334,2,32
+237173,,237169,1,0,117338,3,32
+237174,,237169,1,0,117342,4,32
+237175,Greenthistle Woods Puzzles Completed,0,0,4,0,0,0
+237176,First Vines Out Completed,237175,1,0,118754,0,0
+237190,12.1.7 GM3 - Revendreth - Scenario - Bishop Encounters,0,0,4,0,0,0
+237191,Bishop confronted,237190,3,0,119503,0,0
+237229,Runic Archive Orb,0,0,4,0,0,4096
+237230,,237229,1,0,119525,0,0
+237309,<DNT> Tutorial Complete and a Story Boss Defeated,0,0,4,0,0,0
+237310,Tutorial Complete,237309,1,0,119580,0,0
+237311,Story Boss Defeated,237309,1,8,0,1,8192
+237312,,237311,1,0,117304,0,0
+237313,,237311,1,0,117288,1,0
+237314,,237311,1,0,117292,2,0
+237315,,237311,1,0,117296,3,0
+237316,,237311,1,0,117300,4,0
+237317,,237311,1,0,117308,5,0
+237318,,237311,1,0,117312,6,0
+237319,,237311,1,0,117316,7,0
+237320,,237311,1,0,117320,8,0
+237644,Seventh Omnium Point,236102,1,0,119779,1,32
+237759,Unlock Epic Fit at the Outfitter,237159,1,0,119946,0,32
+237760,,233449,1,0,119893,0,0
+237763,,233446,1,0,119895,0,0
+237771,,233446,1,0,119919,1,0
+237775,,237163,1,0,119950,0,32
+237787,,233448,1,0,119901,0,0
+237788,,233448,1,0,119898,11,0
+237789,,233448,1,0,119905,7,0
+237790,,233448,1,0,119939,8,0
+237791,,233448,1,0,119900,4,0
+237792,,233448,1,0,119904,3,0
+237793,,233448,1,0,119902,1,0
+237794,,233448,1,0,119897,10,0
+237795,,233448,1,0,119906,6,0
+237796,,233448,1,0,119903,2,0
+237797,,233448,1,0,119899,5,0
+237798,,233448,1,0,119896,9,0
+237799,,233447,1,0,119907,0,0
+237800,,233447,1,0,119908,1,0
+237801,,233447,1,0,119909,2,0
+237802,,233447,1,0,119910,3,0
+237803,,233447,1,0,119911,4,0
+237804,,233447,1,0,119912,5,0
+237805,,233447,1,0,119913,6,0
+237806,,233447,1,0,119914,7,0
+237807,,233447,1,0,119915,8,0
+237808,,233447,1,0,119916,9,0
+237809,,233447,1,0,119917,10,0
+237810,,233447,1,0,119918,11,0
+237811,,233446,1,0,119920,2,0
+237812,,233446,1,0,119921,3,0
+237813,,233446,1,0,119922,4,0
+237814,,233446,1,0,119923,5,0
+237815,,233446,1,0,119924,6,0
+237816,,233446,1,0,119925,7,0
+237817,,233446,1,0,119926,8,0
+237818,,233446,1,0,119927,9,0
+237819,,233446,1,0,119928,10,0
+237820,,233446,1,0,119929,11,0
+237831,<DNT> Talebound - Antiquarian Complete,0,0,4,0,0,0
+237832,,237831,1,0,119945,0,32
+237833,,237160,1,0,119947,0,32
+237834,,237161,1,0,119948,0,32
+237835,,237162,1,0,119949,0,32
+237836,,233451,1,0,119951,0,0
+237837,,233451,1,0,119952,1,0
+237838,,233451,1,0,119953,2,0
+237839,,233451,1,0,119954,3,0
+237840,,233451,1,0,119955,4,0
+237841,,233451,1,0,119956,5,0
+237842,,233451,1,0,119957,6,0
+237843,,233451,1,0,119958,7,0
+237844,,233451,1,0,119959,8,0
+237845,,233451,1,0,119960,9,0
+237846,,233450,1,0,119961,0,0
+237847,,233450,1,0,119962,1,0
+237848,,233450,1,0,119963,2,0
+237849,,233450,1,0,119964,3,0
+237850,,233450,1,0,119965,4,0
+237851,,233450,1,0,119966,5,0
+237852,,233450,1,0,119967,6,0
+237853,,233450,1,0,119968,7,0
+237854,,233450,1,0,119969,8,0
+237855,,233450,1,0,119970,9,0
+237856,,233450,1,0,119971,10,0
+237857,,233450,1,0,119972,11,0
+238229,Unarmed skill raised to 400,6318,400,1,167,1,0
+238232,Pandaren Ambassador (H),22529,1,1,19737,2,2
+238233,Pandaren Ambassador (A),22529,1,1,19738,3,2
+238234,The Wyrmrest Accord,8087,0,1,2419,4,2
+238235,The Kirin Tor,8087,0,1,2420,5,2
+238236,Knights of the Ebon Blade,8087,0,1,2421,6,2
+238237,The Argent Crusade,8087,0,1,2024,7,2
