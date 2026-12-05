@@ -9117,9 +9117,9 @@ Attack speed increased by $s2%."
 16811,Rank 3,The next $n melee $Lattack:attacks; that $Lstrikes:strike; the caster will afflict the attacker with Entangling Roots (Rank 3). Castable while shapeshifted. Lasts $d.,Melee damage you take will entangle the enemy.
 16812,Rank 4,The next $n melee $Lattack:attacks; that $Lstrikes:strike; the caster will afflict the attacker with Entangling Roots (Rank 4). Castable while shapeshifted. Lasts $d.,Melee damage you take will entangle the enemy.
 16813,Rank 5,The next $n melee $Lattack:attacks; that $Lstrikes:strike; the caster will afflict the attacker with Entangling Roots (Rank 5). Castable while shapeshifted. Lasts $d.,Melee damage you take will entangle the enemy.
-16814,,Reduces the cast time of your Wrath spell by $/1000;S1 sec and its Mana cost by $s2%.,
+16814,,Reduces the cast time of your Wrath and Starfire spells by $/1000;S1 sec and the Mana cost of your Wrath spell by $s2%.,
 16819,,Increases the range of your offensive Balance spells by $m1% and improves your chance to hit by $m2%.,
-16821,,Increases the damage and critical strike chance of your Moonfire spell by $s1%.,
+16821,,Increases the damage and critical strike chance of your Moonfire spell by $s1% and gives your Starfire spell a $s4% chance not to lose casting time from taking damage.,
 16827,Rank 1,"Claw the enemy, causing $s1 damage.",
 16828,Rank 2,"Claw the enemy, causing $s1 damage.",
 16829,Rank 3,"Claw the enemy, causing $s1 damage.",
@@ -9134,7 +9134,7 @@ Attack speed increased by $s2%."
 16843,,Gives the caster $s1 extra attacks and causes it to inflict additional Fire damage on each successful hit. Lasts $d.,Inflicting additional Fire damage on attack.
 16844,,,
 16845,Rank 1,Reduces the Mana cost of your damaging spells by $s1%.,
-16850,,"Reduces the cast time of Starfire by $/1000;S1 sec and Starfire has a $s2% chance to stun its target for $16922d.
+16850,,"Your Starfire spell has a $s2% chance to stun its target for $16922d.
 ",
 16856,,"Inflicts $s1% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by $s2% for $d.",Healing effects reduced by $s2%.
 16858,Rank 1,Increases the Attack Power reduction of your Demoralizing Roar by $s1% and the damage caused by your Ferocious Bite by $s2%.,
@@ -14512,9 +14512,9 @@ Holy damage from spells and effects increased by up to $s2 against Undead."
 24853,,Gaining $s1 Mana every $t1 sec.,Gain $s1 Mana every $t1 sec.
 24854,,"Summons a Mana Spring Totem for $d, restoring $24853s1 Mana every $24853t1 sec to party members within $24853a1 yards.",
 24857,,"Blasts an enemy with Arcane magic, inflicting normal damage plus $s2 and knocking the enemy back.",
-24858,Shapeshift,"Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by $s5%, Armor contribution from items by $24905s1%, and all party or raid members within $24907a1 yards have their Critical Strike chance increased by $24907s1%. Also protects the caster from Polymorph effects and prevents the use of healing spells.
+24858,Shapeshift,"Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by $24905s4%, Omen of Clarity's chance to trigger by $s5%, Armor contribution from items by $24905s1%, and all party or raid members within $24907a1 yards have their Critical Strike chance increased by $24907s1%. Also protects the caster from Polymorph effects and prevents the use of healing spells.
 
-The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",Immune to Polymorph effects. Omen of Clarity trigger chance increased. Armor contribution from items is increased by $24905s1%.
+The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",Immune to Polymorph effects. Arcane and Nature damage done increased by $24905s4%. Omen of Clarity trigger chance increased. Armor contribution from items is increased by $24905s1%.
 24863,,,
 24865,,Restores $s1 Mana. This effect is doubled in Wasteland and Haunted areas.,
 24867,,The Druid's movmement speed will increase by $s1%.,Increases movement speed while in Cat Form by $w1%.
@@ -17037,7 +17037,7 @@ Nature damage inflicted every $t2 sec."
 29162,,When struck has a 15% chance of reducing the attacker's movement speed by 50% for 5 secs.,
 29163,Rank 1,"Launches a bolt of frost at the enemy, causing $s2 Frost damage and slowing movement speed by $s1% for $d.",Movement slowed by $s1%.
 29164,,,Movement slowed by $s1%.
-29166,,Increases the target's Mana regeneration by $s2% and allows $s1% of the target's Mana regeneration to continue while casting.  Lasts $d.,Mana regeneration increased by $s2%.  $s1% Mana regeneration may continue while casting.
+29166,,Increases the target's Mana regeneration by $s2% and allows $s1% of the target's Mana regeneration to continue while casting.  Lasts $d.,Mana regeneration increased by $w2%.  $w1% Mana regeneration may continue while casting.
 29168,,"Strikes fear in an enemy, causing it to flee in terror for $d. Only 1 target can be feared at a time.",Fleeing in fear.
 29169,,"Shoots poison at an enemy, inflicting Nature damage, then additional damage every $t2 sec. for $d.",Nature damage inflicted every $t2 sec.
 29171,,Increases the mana gained from your Mana Spring totems by $s1%.,
@@ -19079,9 +19079,9 @@ In addition, you regenerate $417051s2 rage every time you dodge while in Bear Fo
 408245,,"Heals the target over 7 sec.  When Lifebloom completes its duration or is dispelled, the target instantly heals.  This effect can stack up to 3 times on the same target.",
 408246,,Gaining mana when Lifebloom expires.,
 408247,,"Heals a friendly target for ${$m1/100*$<healpower>} to ${$M1/100*$<healpower>}. Heals for an additional 20% if you have a Rejuvenation, Regrowth, Lifebloom, or Wild Growth effect active on the target. This spell benefits from and triggers all effects associated with Healing Touch or Regrowth.",
-408248,,Your Wrath spell reduces the cast time of your next $s3 Starfire spells by ${$m2/-1000}.2 sec. Stores up to $408255u charges. Lasts $408255d.,
+408248,,"Increases the critical strike chance of your Wrath spell by $s5%, and your Wrath spell reduces the cast time of your next $s3 Starfire spells by ${$m2/-1000}.2 sec. Stores up to $408255u charges. Lasts $408255d.",
 408255,,,Your next $m2 Starfire $Lcast has:casts have; ${$w1/$w2/1000}.1 sec reduced cast time.
-408258,,Your damaging non-periodic spell critical strikes grant you $m1% of your mana regeneration while casting for $408261d.,
+408258,,"When you cast Innervate on a target other than yourself, you gain $s1% of the effect as well.",
 408261,,Allows $s1% of your Mana regeneration to continue while casting.,Regenerating $w1% of your normal Mana regeneration while casting spells.
 408307,,Increases your healing power by $s2% of your Nature spell damage for $d.,Healing power increased by $w2.
 408309,,Increases your spell damage by $s2% of the difference between your healing power and spell damage. Lasts $d.,Spell damage increased by $w2.
@@ -32929,11 +32929,9 @@ Upon expiration, inflicts $1271008s1 Shadow damage to players within $1271008A1 
 1270784,,,
 1270802,,"Charges at an enemy, knocking it back and inflicting normal damage plus $s3.",
 1270803,,,
-1270810,,"The power of the Emerald Dream seeps out of Nythus, increasing mana regeneration for all players by $S1% but increasing all the damage they receive by $S2%.
+1270810,,"The power of the Emerald Dream seeps out of Nythus, increasing mana regeneration for all players by $S1%.
 
 Haste is also increased by $S4%.","Mana regeneration increased by $S1%. 
-
-All damage received is increased by $S2%.
 
 Haste increased by $S4%."
 1270811,,"Shouts at an enemy, paralyzing it with terror for $d. and causing all other nearby enemies to flee in fear.",Intimidated.
@@ -34997,23 +34995,23 @@ Damage may break this effect."
 1300925,,Reduces the hit chance of Charm effects against you by $s1%.,
 1300934,,Increases your attack speed and casting speed by $s1%.,
 1300940,,Improves your chance to hit by ${$s1}.1%.,
-1300942,,Increased Defense +$s1,
-1300943,,Increased Spirit +$s1,
+1300942,,Increases Defense by $s1.,
+1300943,,Increases Spirit by $s1.,
 1300945,,Increases your attack speed and casting speed by $s1%.,
 1300947,,Improves your chance to hit by ${$s1}.1%.,
-1300948,,Increased Spirit +$s1,
-1300949,,Increased Defense +$s1,
+1300948,,Increases Spirit by $s1.,
+1300949,,Increases Defense by $s1.,
 1300951,,Increases your attack speed and casting speed by $s1%.,
 1300952,,,
-1300954,,Increased Spirit +$s1,
+1300954,,Increases Spirit by $s1.,
 1300955,,Improves your chance to hit by ${$s1}.1%.,
 1300956,,Improves your chance to hit by ${$s1}.1%.,
 1300957,,Increases your attack speed and casting speed by $s1%.,
 1300959,,Improves your chance to hit by ${$s1}.1%.,
-1300960,,Increased Spirit +$s1,
+1300960,,Increases Spirit by $s1.,
 1300966,,Improves your chance to hit by ${$s1}.1%.,
 1300968,,Increases your attack speed and casting speed by $s1%.,
-1300970,,Increased Defense +$s1,
+1300970,,Increases Defense by $s1.,
 1300975,,Reduces the cooldown of your Nature's Grasp spell by ${$m1/-1000} sec.,
 1300979,,,
 1300988,,,
@@ -35023,10 +35021,10 @@ Damage may break this effect."
 ",Cannot attack or cast spells.
 1300999,,"Your Hibernate spell is now castable in Cat Form and its cast time is reduced by ${$m1/-1000}.1 sec while you are in Cat Form, but Hibernate gains a cooldown of ${$m2/1000} sec.",
 1301001,,Increases nearby targets' attack speed and attack power by $s2% for $t sec.,Attack speed and power increased by $s2%.
-1301005,,Your Rebirth spell is now castable in Bear Form and Dire Bear Form and its cast time is reduced by ${$m1/-1000}.1 sec while you are in Bear Form or Dire Bear Form.,
-1301006,,Reduces the cooldown of your Barkskin spell by ${$m1/-1000} sec.,
+1301005,,Reduces the cooldown on your Challenging Roar ability by ${$m1/-1000} sec.,
+1301006,,Increases the range of your Rebirth spell by $s1 yards and reduces its Mana cost by $s2%.,
 1301011,,,
-1301012,,Reduces the cooldown of your Frost Trap and Freezing Trap abilities by ${$m1/-1000} sec.,
+1301012,,Reduces the cooldown of your Trap abilities by ${$m1/-1000} sec.,
 1301013,,Reduces the cooldown of your Counterspell by ${$m1/-1000} sec.,
 1301014,,Reduces the cooldown of your Blessing of Protection spell by ${$m1/-1000} sec.,
 1301015,,Reduces the cast time on your Turn Undead spell by ${$m1/-1000}.1 sec.,
@@ -35046,24 +35044,24 @@ Damage may break this effect."
 1301059,,Increases the radius of effect of your beneficial Fire and Water totems by $s1 yds.,
 1301068,,Reduces the cast time of your Banish spell by ${$m1/-1000}.1 sec.,
 1301069,,Reduces the cooldown of your Intimidating Shout ability by ${$m1/-1000} sec.,
-1301071,,Reduces the cooldown of your Intervene ability by ${$m1/-1000} sec.,
+1301071,,Reduces the cooldown of your Challenging Shout ability by ${$m1/-1000} sec.,
 1301073,,Increases damage done by your spells and effects by up to $s1 when fighting Demons.,
-1301075,,+$s1 Attack Power against Demons.,
+1301075,,Increases Attack Power against Demons by $s1.,
 1301076,,Reduces the chance for your melee attacks to be Dodged or Parried by ${$m1/10}.1%.,
 1301077,,Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects.,
-1301078,,+$s1 Attack Power against Beasts.,
+1301078,,Increases Attack Power against Beasts by $s1.,
 1301079,,Increases damage done by your spells and effects by up to $s1 when fighting Elementals.,
 1301080,,Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects.,
 1301083,,Reduces the chance for your melee attacks to be Dodged or Parried by ${$m1/10}.1%.,
-1301084,,+$s1 Attack Power against Undead.,
+1301084,,Increases Attack Power against Undead by $s1.,
 1301085,,Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects.,
 1301087,,Increases damage done by your spells and effects by up to $s1 when fighting Undead.,
-1301088,,+$s1 Attack Power against Humanoids.,
-1301090,,+$s1 Attack Power against Elementals.,
+1301088,,Increases Attack Power against Humanoids by $s1.,
+1301090,,Increases Attack Power against Elementals by $s1.,
 1301092,,Increases damage done by your spells and effects by up to $s1 when fighting Elementals.,
 1301093,,Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects.,
 1301094,,Increases damage done by your spells and effects by up to $s1 when fighting Demons.,
-1301095,,+$s1 Attack Power against Humanoids.,
+1301095,,Increases Attack Power against Humanoids by $s1.,
 1301096,,Reduces the chance for your melee attacks to be Dodged or Parried by ${$m1/10}.1%.,
 1301106,,,
 1301121,,Reduces the duration of all movement impairing effects on you by $m2%.,
@@ -35080,7 +35078,7 @@ Damage may break this effect."
 1301234,,,
 1301242,,Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.,
 1301247,,Reduces the cooldown of your Shifting Power ability by ${$m1/-1000}.1 sec.,
-1301249,,Reduces the cooldown of your Berserk ability by ${$m1/-1000}.1 sec.,
+1301249,,Reduces the cooldown of your Barkskin ability by ${$m1/-1000} sec.,
 1301250,,Reduces the cooldown of your Swiftmend spell by ${$m1/-1000}.1 sec.,
 1301252,,Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.,
 1301264,,,
@@ -35138,7 +35136,7 @@ Damage may break this effect."
 1301468,,,
 1301469,,,
 1301471,,,
-1301488,,"Your Frostfire Bolt spell has a $s1% increased chance to trigger Missile Barrage, gains $s2% increased critical strike chance while your Combustion spell is active, and has a $s3% increased chance to trigger Fingers of Frost.",
+1301488,,"Reduces the cooldown on Arcane Power by ${$m1/-1000} sec, causes Combustion to last until you have dealt ${3+$m2} critical strikes, and increases your chance to trigger Fingers of Frost by $s3%.",
 1301526,,,
 1301527,,,
 1301528,,,
@@ -35169,11 +35167,11 @@ Damage may break this effect."
 1301707,,Unable to be tracked.,Untrackable.
 1301708,,Reduces the cost of your Eviscerate and Death Mark abilities by $s1 Energy.,
 1301709,,Reduces the cooldown of your Stormstrike ability by ${$m1/-1000}.1 sec.,
-1301711,,Reduces the cooldown of your Lava Burst spell by ${$m1/-1000} sec.,
+1301711,,Reduces the cooldown of your Lightning Mastery spell by ${$m1/-1000} sec.,
 1301713,,Reduces the cooldown of your Riptide spell by ${$m1/-1000} sec.,
 1301715,,Your Life Tap generates $s1% more Mana at no additional Health cost.,
-1301721,,Reduces the cooldown of your Recklessness ability by ${$m1/-1000} sec.,
-1301722,,Reduces the cooldown of your Shield Wall ability by ${$m1/-1000} sec.,
+1301721,,Reduces the cooldown of your Bloodrage ability by ${$m1/-1000} sec.,
+1301722,,Reduces the cooldown of your Last Stand ability by ${$m1/-1000} sec.,
 1301784,,Place outside the door on the second floor of Trias' Cheese.,
 1301805,,,
 1301806,,,
@@ -36679,7 +36677,9 @@ Ensure you have ample inventory space before opening. Excess items can be retrie
 1315218,,Fills targets with holiday cheer.,
 1315226,,,
 1315234,,,
-1315237,,"Breathes putrid rot and decay, inflicting $S1 Nature damage to all players within $r yds.",
+1315237,,"Breathes putrid rot and decay, inflicting $S1 Nature damage to all players within $r yds.
+
+Increased Nature damage taken by $S2%.",Increased Nature damage taken by $S2%.
 1315246,,,
 1315261,,,
 1315267,,Right Click to summon and dismiss your Tallstrider Hatchling.,
@@ -37689,8 +37689,30 @@ Attack speed increased by $s2%."
 1331288,,,
 1331318,,"Smashes the ground, inflicting $s1 damage to nearby enemies.",
 1331324,,Increases the Fire damage taken by an enemy by $s1 for $d.,Fire damage dealt is increased by $s1.
+1331365,,,
 1331408,,,
 1331671,,Resting.,Resting.
 1331725,,"When applied to your fishing pole, increases Fishing by $ec1 for 5 minutes.",
 1331727,,Increased Fishing +$s1.,
 1332188,,,
+1333971,,,
+1333976,,,
+1334174,,"Increases health by $s1%, Attack speed by $s2%, and Damage done by $s3%.","Health increased by $s1%
+Attack speed increased by $s2%
+Damage done increased by $s3%."
+1334175,,"Increases health by $s1%, Attack speed by $s2%, and Damage done by $s3%.","Health increased by $s1%
+Attack speed increased by $s2%
+Damage done increased by $s3%."
+1334176,,,
+1334177,,,
+1334284,,"Inflicts normal damage plus $s1 to an enemy and its nearest allies, affecting up to $x1 targets.",
+1334285,,,
+1334295,,Increases the caster's attack speed by $s2% and the Physical damage it deals by $s1 for $d.,"Physical damage dealt is increased by $s1.
+Attack speed increased by $s2%."
+1334297,,Increases the Physical damage dealt by the caster by $s1% and enhances its armor by $s2% for $d.,"Physical damage dealt is increased by $s1%.
+Armor increased by $s2%."
+1334458,,,
+1334459,,,
+1334663,,,
+1334681,,,Fixated.
+1334687,,,
