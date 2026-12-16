@@ -5374,7 +5374,7 @@ ID,BaseTag,TagText_lang,Flags
 16883,WEAPON_SKILL_RATING_BONUS,(+%s skill),1
 16884,FOCUSTARGET,Set Focus Target,1
 16885,TARGETFOCUS,Target Focused Unit,1
-16886,ERR_AUCTION_USED_CHARGES,You cannot auction an item with used charges,1
+16886,ERR_AUCTION_USED_CHARGES,You cannot auction an item with used charges.,1
 16887,STAT_ATTACK_POWER,Attack Power,1
 16888,STAT_BLOCK_TOOLTIP,Increases Block Value by %d,1
 16890,REWARD_AURA,The following will be cast on you:,1
@@ -9106,7 +9106,7 @@ ID,BaseTag,TagText_lang,Flags
 20992,STAT_HASTE_MELEE_TOOLTIP,Increases attack speed.,1
 20993,STAT_HASTE_RANGED_TOOLTIP,Increases attack speed.,1
 20994,STAT_HASTE_SPELL_TOOLTIP,Increases spell casting speed.,1
-20995,STAT_HEALTH_TOOLTIP,Used for |cFFFFFFFFTaking Damage|r\nResults in death when reduced to 0\n\nMaximum increased by |cFFFFFFFFStamina|r\nRegeneration increased by |cFFFFFFFFSpirit|r\n\n|cFFBCBCBCReplenishes automatically while out of combat\n\nEvery 1 Stamina adds 10 Health|r,1
+20995,STAT_HEALTH_TOOLTIP,Used for |cFFFFFFFFTaking Damage|r\nResults in death when reduced to 0\n\nMaximum increased by |cFFFFFFFFStamina|r\nRegeneration increased by |cFFFFFFFFSpirit|r\n\n|cFFBCBCBCReplenishes automatically while out of combat\n\nEvery 1 Stamina adds 15 Health|r,1
 20996,STAT_HIT_CHANCE,Hit Chance,1
 20997,STAT_HIT_MELEE_TOOLTIP,Hit %s (+%.2f%% hit chance),1
 20998,STAT_HIT_RANGED_TOOLTIP,Hit %s (+%.2f%% hit chance),1
@@ -9688,11 +9688,11 @@ ID,BaseTag,TagText_lang,Flags
 21618,OPTION_TOOLTIP_RESOLUTION,Sets the resolution of the game window.,3
 21619,OPTION_TOOLTIP_REFRESH_RATE,Refers to the number of times the image is drawn to the monitor.  Some players may see a flicker if the refresh rate is too low.,3
 21620,OPTION_TOOLTIP_GROUND_CLUTTER,"Controls the density and the distance at which ground clutter items, like grass and foliage, are placed. Decrease to improve performance.",3
-21621,VIDEO_OPTIONS_SHADOW_QUALITY_LOW,Blob shadows.,3
-21622,VIDEO_OPTIONS_SHADOW_QUALITY_FAIR,Low-resolution unit shadows. Close distance.,3
-21623,VIDEO_OPTIONS_SHADOW_QUALITY_MEDIUM,Low-resolution environment and unit shadows. Medium distance.,3
-21624,VIDEO_OPTIONS_SHADOW_QUALITY_HIGH,High-resolution environment and unit shadows. Far distance.,3
-21625,VIDEO_OPTIONS_SHADOW_QUALITY_ULTRA,High-resolution environment and unit soft shadows. Far distance.,3
+21621,VIDEO_OPTIONS_SHADOW_QUALITY_LOW,Low-resolution shadows. Medium distance.,3
+21622,VIDEO_OPTIONS_SHADOW_QUALITY_FAIR,Fair-resolution shadows. Medium distance.,3
+21623,VIDEO_OPTIONS_SHADOW_QUALITY_MEDIUM,Good-resolution shadows. Medium distance.,3
+21624,VIDEO_OPTIONS_SHADOW_QUALITY_HIGH,High-resolution shadows. Far distance.,3
+21625,VIDEO_OPTIONS_SHADOW_QUALITY_ULTRA,High-resolution soft shadows. Far distance.,3
 21626,VIDEO_OPTIONS_LIQUID_DETAIL_LOW,"Animated liquid textures, texture based ripples and no reflection.",3
 21627,VIDEO_OPTIONS_LIQUID_DETAIL_FAIR,"Normal map liquid textures, texture based ripples and sky reflection.",3
 21628,VIDEO_OPTIONS_LIQUID_DETAIL_MEDIUM,"Normal map liquid textures, procedural ripples and screen-based reflection.",3
@@ -9817,7 +9817,7 @@ ID,BaseTag,TagText_lang,Flags
 21752,TRADESKILL_RANK_WITH_MODIFIER,%d |cff20ff20+ %d|r/%d,1
 21753,TRADESKILL_RANK,%d/%d,1
 21754,SPELL_FAILED_CUSTOM_ERROR_123,You are too wise and powerful to gain any benefit from that item.,1
-21755,STAT_HEALTH_PET_TOOLTIP,Used for |cFFFFFFFFTaking Damage|r\nResults in death when reduced to 0\n\nIncreased by |cFFFFFFFFMaster's Stamina|r\n\n|cFFBCBCBCEvery 1 Stamina adds 2 Health|r,1
+21755,STAT_HEALTH_PET_TOOLTIP,Used for |cFFFFFFFFTaking Damage|r\nResults in death when reduced to 0\n\nIncreased by |cFFFFFFFFMaster's Stamina|r\n\n|cFFBCBCBCEvery 1 Stamina adds 2.5 Health|r,1
 21756,ERR_CANT_BUY_QUANTITY,You can't buy the specified quantity of that item.,1
 21757,AUDIO_CHANNELS_LOW,Low (%d),3
 21758,AUDIO_CHANNELS_MEDIUM,Medium (%d),3
@@ -14537,7 +14537,7 @@ You can find trainers for them in some settlements and cities.",1
 33984,CHAR_CREATE_MORE_INFO,More Info,2
 33985,CHAR_CREATE_NAME_IN_USE,That name is taken. Taken names can't be claimed (even if inactive).,2
 33986,CHAR_CREATE_ONLY_EXISTING,Only players who already have characters on this realm are currently allowed to create characters.,2
-33987,CHAR_CREATE_PVP_TEAMS_VIOLATION,You cannot have both a Horde and an Alliance character on the same PvP ruleset,2
+33987,CHAR_CREATE_PVP_TEAMS_VIOLATION,You cannot have both a Horde and an Alliance character on the same PvP ruleset.,2
 33988,CHAR_CREATE_SERVER_LIMIT,You already have the maximum number of characters allowed on this realm.,2
 33989,CHAR_CREATE_SERVER_QUEUE,This server is currently queued and new character creation is temporarily disabled. Please try again during off peak hours.,2
 33990,CHAR_CREATE_SUCCESS,Character created,2
@@ -14784,7 +14784,7 @@ You can find trainers for them in some settlements and cities.",1
 34231,CLASS_WARRIOR_SPELLNAME1,Execute,2
 34232,CLASS_WARRIOR_SPELLNAME2,Charge,2
 34233,CLASS_WARRIOR_SPELLNAME3,Shield Wall,2
-34234,CLEAR,Clear,2
+34234,CLEAR,Clear,3
 34235,CLEARMATRIX,Clear,2
 34236,CLICK_TO_LAUNCH_ADDON_URL,Click to launch addon website\n,2
 34237,CLIENT_ACCOUNT_MISMATCH_BC,"<html><body><p>Your account is authorized for the Burning Crusade expansion, but the computer you are playing on does not contain Burning Crusade data. To play on this machine with this account, you must install the Burning Crusade. Additional data is available at:<a href='http://www.worldofwarcraft.com/burningcrusade/download/'>www.worldofwarcraft.com/burningcrusade/download/</a></p></body></html>",2
@@ -15489,7 +15489,7 @@ You can find trainers for them in some settlements and cities.",1
 35010,HUNTER_PET_CUNNING_CORE_ABILITY_6,Passive ability that causes your pet to deal more damage when at low health.,1
 35011,SPELL_FAILED_CUSTOM_ERROR_305,There are no valid corpses nearby.,1
 35012,VIDEO_OPTIONS_ULTRA_HIGH,Ultra High,3
-35013,VIDEO_OPTIONS_SHADOW_QUALITY_ULTRA_HIGH,High-resolution environment and unit soft shadows. Very far distance.,3
+35013,VIDEO_OPTIONS_SHADOW_QUALITY_ULTRA_HIGH,High-resolution soft shadows. Very far distance.,3
 35014,TALENT_MICRO_BUTTON_UNSPENT_HONOR_TALENTS,You have Honor Talents available.,1
 35015,CLASS_TRIAL_TIMER_DIALOG_TEXT_HAS_REMAINING_TIME,Your character is now locked. You will be logged out automatically in %s.,1
 35016,CLASS_TRIAL_TIMER_DIALOG_TEXT_NO_REMAINING_TIME,Your character is now locked. You will be logged out soon.,1
@@ -18007,6 +18007,7 @@ You can find trainers for them in some settlements and cities.",1
 41646,QUEST_SESSION_CHECK_START_SESSION_BODY,Sync and replay quests with party members. Your level and skills will be restricted to level (%d).,1
 41647,QUEST_SESSION_CHECK_START_SESSION_BUTTON,Start,1
 41648,BNET_FRIEND_ZONE_WOW_REGULAR,WoW: %s,3
+41649,AVAILABLE_CHANNELS,Available Channels,1
 41650,ERR_QUEST_SESSION_RESULT_LEFT,You left the Party Sync.,1
 41651,QUEST_SESSION_CHECK_JOIN_SESSION_TITLE,Join an ongoing Party Sync session,1
 41652,QUEST_SESSION_CHECK_JOIN_SESSION_BODY,"Continue request to Party Sync?\n\n|cffffd200- Your quests will temporarily rewind based on the earliest shared quest state.\n- Some of your current quests may pause.\n- Your level and skills will be restricted based on the lowest level party member.\n- You will be able to accept Replay Quests.|r\n\nWhile Party Sync is active, you gain rewards relevant to your true level.",1
@@ -21611,13 +21612,14 @@ Failed to load, next attempt on restart.",3
 50404,EXPANSION_TRIAL_THANKS_TEXT_GAINED_BANKED_LEVEL,"You can't level past 60 during this trial, but any experience you earn will be banked.|n|nBuy Dragonflight to apply your banked XP and continue leveling to 70!",1
 50405,SPELL_FAILED_CUSTOM_ERROR_831,Requires a Djaradin Pillar Shard.,1
 50406,HARDCORE_WARNING,"|cffffffffDeath is permanent|r|n|n|cffffd200Hold, adventurer. The realm you are selecting is a HARDCORE realm. If you choose to play on this realm, character death is permanent.|r|n|n|cffffffffCustomer Support will not restore fallen hardcore characters for any reason.",2
-50407,HARDCORE_CHARACTER_CREATE_WARNING,"Welcome to WoW Classic Hardcore Realms. Any character that dies on a Hardcore realm can never resurrect on that realm for ANY reason. Customer Support cannot resurrect a dead Hardcore character.|n|nBy agreeing to play on these realms, you accept that your character's death is permanent for whatever reason. This includes disconnections, lag, server outages, gameplay bugs, or any other reason. Dying due to consensual PvP activity--such as a Duel to the Death or deliberately PvP flagging--is part of the game.|n|n",2
+50407,HARDCORE_CHARACTER_CREATE_WARNING,"Welcome to WoW Forever Hardcore Realms. Any character that dies on a Hardcore realm can never resurrect on that realm for ANY reason. Customer Support cannot resurrect a dead Hardcore character.|n|nBy agreeing to play on these realms, you accept that your character's death is permanent for whatever reason. This includes disconnections, lag, server outages, gameplay bugs, or any other reason. Dying due to consensual PvP activity--such as a Duel to the Death or deliberately PvP flagging--is part of the game.|n|n",2
 50408,TITLE_WARNING,Warning!,2
 50409,VISITABLE_URL58,https://support-api.battlenet.com.cn/auth/home/index,2
 50410,VISITABLE_URL59,https://support-api.battlenet.com.cn/auth/home/service,2
 50411,VISITABLE_URL60,https://support-api.battlenet.com.cn/auth/home/question,2
 50420,HARDCORE_REALM_NAME,Hardcore,2
 50422,HUD_EDIT_MODE_ENABLE_ADVANCED_OPTIONS,Advanced Options,1
+50423,AGREE,I agree,2
 50424,HARDCORE_REALM_TOOLTIP,Hardcore realms feature perma-death of characters.,2
 50425,HUD_EDIT_MODE_SETTINGS_CATEGORY_TITLE_FRAMES,Frames,1
 50426,HUD_EDIT_MODE_SETTINGS_CATEGORY_TITLE_COMBAT,Combat,1
@@ -21708,7 +21710,7 @@ You can't do outdoor and queued content with this character.",1
 50512,HUD_EDIT_MODE_SETTING_UNIT_FRAME_VIEW_ARENA_SIZE_THREE,3v3,1
 50513,HUD_EDIT_MODE_SETTING_UNIT_FRAME_VIEW_ARENA_SIZE_FIVE,5v5,1
 50514,DUEL_TO_THE_DEATH_REQUESTED,|Hplayer:%s|h[%s]|h has challenged you to a duel to the death.,1
-50515,DUEL_TO_THE_DEATH_REQUEST_CONFIRM,"Are you sure you want to accept this duel to the death?\n\nYour opponent will be able to kill you, and death is permanent on Hardcore Realms.\n\nType ""I Agree"" to accept the challenge.",1
+50515,DUEL_TO_THE_DEATH_REQUEST_CONFIRM,"Are you sure you want to accept this duel to the death?\n\nYour opponent will be able to kill you, and death is permanent on Hardcore Realms.",1
 50516,ITEM_UPGRADE_DISCOUNT_TOOLTIP_CURRENT_CHARACTER,This upgrade costs fewer %s because you have already acquired an item with higher item level (%d) in this slot.,1
 50517,ITEM_UPGRADE_DISCOUNT_TOOLTIP_OTHER_CHARACTER,This upgrade costs fewer %s because a character on your Account has already acquired an item with higher item level (%d) in this slot.,1
 50518,ITEM_UPGRADE_DISCOUNT_TOOLTIP_TWO_SLOT_CURRENT_CHARACTER,This upgrade costs fewer %s because you have already acquired two %s with higher item level (%d).,1
@@ -21722,7 +21724,7 @@ You can't do outdoor and queued content with this character.",1
 50526,ITEM_UPGRADE_DISCOUNT_ITEM_TYPE_ONE_HANDED_WEAPON,one-handed weapons,1
 50527,HUD_EDIT_MODE_PVP_FRAME_SETTINGS,Arena Enemy Frames Settings,1
 50528,HARDCORE_DUEL_CONFIRMATION,I AGREE,1
-50529,DUEL_TO_THE_DEATH_CHALLENGE_CONFIRM,"Are you sure you want to challenge %s to a duel to the death?\n\nYour opponent will be able to kill you, and death is permanent on Hardcore Realms.\n\nType ""I Agree"" to issue the challenge.",1
+50529,DUEL_TO_THE_DEATH_CHALLENGE_CONFIRM,"Are you sure you want to challenge %s to a duel to the death?\n\nYour opponent will be able to kill you, and death is permanent on Hardcore Realms.",1
 50530,SLASH_DUEL_TO_THE_DEATH1,/makgora,1
 50531,SLASH_DUEL_TO_THE_DEATH2,/makgora,1
 50532,101_CutsceneName_Ref2,The Unbound Legacy,1
@@ -21752,6 +21754,7 @@ You can't do outdoor and queued content with this character.",1
 50594,SPELL_FAILED_CUSTOM_ERROR_2424,You can't begin a molten ritual this close to another one.,1
 50596,ITEM_UPGRADE_FRAGMENTS_TOTAL,Fragments Earned: |c%s%s/%s|r,1
 50597,WEEKLY_REWARDS_MYTHIC_KEYSTONE,Mythic Keystone,1
+50604,BROADCAST_LEVELUP,%s has reached level %d!,1
 51168,PROFESSIONS_DISALLOW_DOWNGRADE,You cannot recraft this item to use a less powerful Spark,1
 51170,SPELL_FAILED_CUSTOM_ERROR_852,Must be in a suitably quiet place within Caer Darrow.,1
 51171,SPELL_FAILED_CUSTOM_ERROR_645,You can only use that in the Flight Training area,1
@@ -21946,10 +21949,10 @@ Are you sure you want to proceed?",1
 51400,HARDCORE_ANNOUNCE_DEATH,Hardcore death announcements,1
 51401,HARDCORE_ANNOUNCE_DEATH_GUILD,Guild Deaths,1
 51402,HARDCORE_DEATHS,Hardcore Deaths,1
-51404,HARDCORE_CAUSEOFDEATH_SLIME,|Hplayer:%s|h[%s]|h was slimed to death in %s! They w,1
+51404,HARDCORE_CAUSEOFDEATH_SLIME,|Hplayer:%s|h[%s]|h was slimed to death in %s! They were a level %d %s,1
 51405,CHAT_HARDCORE_DEATHS_GET,\21,1
-51406,HARDCORE_CAUSEOFDEATH_PVP,|Hplayer:%s|h[%s]|h has been slain by %s in %s! They were level %d,1
-51407,HARDCORE_CAUSEOFDEATH_NONE,|Hplayer:%s|h[%s]|h has died at level %d,1
+51406,HARDCORE_CAUSEOFDEATH_PVP,|Hplayer:%s|h[%s]|h has been slain by %s in %s! They were a level %d %s,1
+51407,HARDCORE_CAUSEOFDEATH_NONE,|Hplayer:%s|h[%s]|h has died as a level %d %s,1
 51408,SELL_ALL_JUNK_ITEMS_EXCLUDE_FLAG,Sell Junk,1
 51409,SELL_ALL_JUNK_ITEMS_EXCLUDE_HEADER,Vendor Junk,1
 51414,PING_MODE_KEY_DOWN,Quick Ping,1
@@ -21968,6 +21971,8 @@ Are you sure you want to proceed?",1
 51427,CHARACTER_SELECT_TESTING_CONTROLS,TESTING,2
 51428,CHARACTER_SELECT_BACK,Back,2
 51429,SPELL_FAILED_TARGETS_NOT_PROFESSION,Target does not have the correct profession.,1
+51430,SHOW_MAX_LEVEL_ANNOUNCEMENT,Show Max Level Announcements,1
+51431,SHOW_MAX_LEVEL_ANNOUNCEMENT_TOOLTIP,Check this box to have a chat message display and a sound effect play when a player reaches max level on the realm.,1
 51433,PING_FAILED_SQUELCHED,Could not send ping: chat is temporarily suspended.,1
 51434,PING_SYSTEM_TUTORIAL_CONTEXTUAL,|cnTUTORIAL_BLUE_FONT_COLOR:Press|r the Ping key to drop quick pings in the world.,1
 51435,PING_SYSTEM_TUTORIAL_RADIAL,|cnTUTORIAL_BLUE_FONT_COLOR:Press and Hold|r your ping key to select a specific ping.,1
@@ -22010,20 +22015,20 @@ Are you sure you want to proceed?",1
 51478,ACCOUNT_BANK_TAB_PURCHASE_PROMPT,The Account Bank offers storage that is shared with all members of your Account.|n|nDo you wish to purchase this tab?,1
 51479,ACCOUNT_BANK_DEPOSIT_BUTTON_LABEL,Deposit all account bound items,1
 51480,PERSONALTABARDVENDORGREETING,Greetings! Choose the symbol and colors for your personal tabard.,1
-51481,HARDCORE_CAUSEOFDEATH_CREATURE,|Hplayer:%s|h[%s]|h has been slain by a %s in %s! They were level %d,1
-51482,HARDCORE_CAUSEOFDEATH_DROWNING,|Hplayer:%s|h[%s]|h drowned to death in %s! They were level %d,1
-51483,HARDCORE_CAUSEOFDEATH_DUEL,|Hplayer:%s|h[%s]|h has been slain in a duel by %s in %s! They were level %d,1
+51481,HARDCORE_CAUSEOFDEATH_CREATURE,|Hplayer:%s|h[%s]|h has been slain by a %s in %s! They were a level %d %s,1
+51482,HARDCORE_CAUSEOFDEATH_DROWNING,|Hplayer:%s|h[%s]|h drowned to death in %s! They were a level %d %s,1
+51483,HARDCORE_CAUSEOFDEATH_DUEL,|Hplayer:%s|h[%s]|h has been slain in a duel by %s in %s! They were a level %d %s,1
 51484,RAID_MANAGER_RESTRICT_PINGS_PARTY,Restrict Pings to Lead,1
 51490,REPUTATION_SORT_TYPE_SHOW_ALL,All,1
 51491,REPUTATION_SORT_TYPE_ACCOUNT,Account,1
 51492,REPUTATION_CHECKBOX_SHOW_LEGACY_REPUTATIONS,Show Legacy Reputations,1
 51495,SPELL_FAILED_CUSTOM_ERROR_1007,The target has already had some feathers plucked. It would be rude to take more.,1
 51496,WEEKLY_REWARDS_THRESHOLD_DUNGEONS,"Complete %d Heroic, Mythic, or Timewalking |4Dungeon:Dungeons",1
-51497,HARDCORE_CAUSEOFDEATH_FALLING,|Hplayer:%s|h[%s]|h fell to their death in %s! They were level %d,1
+51497,HARDCORE_CAUSEOFDEATH_FALLING,|Hplayer:%s|h[%s]|h fell to their death in %s! They were a level %d %s,1
 51498,SPELL_FAILED_CUSTOM_ERROR_859,You can only open this chest in your dreams.,1
 51499,PING_CHAT_SETTINGS,Chat Settings,1
 51500,DELVES_DIFFICULTY_PICKER_ENTER,Enter,1
-51502,HARDCORE_CAUSEOFDEATH_FATIGUE,|Hplayer:%s|h[%s]|h died of fatigue in %s! They were level %d,1
+51502,HARDCORE_CAUSEOFDEATH_FATIGUE,|Hplayer:%s|h[%s]|h died of fatigue in %s! They were a level %d %s,1
 51503,ADV_FLY_PITCH_CONTROL,Pitch Control,1
 51504,ADV_FLY_PITCH_CONTROL_FORWARD_UP,Forward/Up,1
 51505,ADV_FLY_PITCH_CONTROL_BACKWARD_UP,Backward/Up,1
@@ -22339,8 +22344,8 @@ These restrictions can be removed at any time by talking to an in-game character
 51849,WOW_LABS_VIEW_REWARDS,View Rewards,1
 51850,EXPANSION_SEASON_NAME,%s Season %d,1
 51851,ACCOUNT_LEVEL_TOY,Account Toy,1
-51852,HARDCORE_CAUSEOFDEATH_LAVA,|Hplayer:%s|h[%s]|h was burnt to a crisp by lava in %s! They were level %d,1
-51853,HARDCORE_CAUSEOFDEATH_FIRE,|Hplayer:%s|h[%s]|h was burnt to death by fire in %s! They were level %d,1
+51852,HARDCORE_CAUSEOFDEATH_LAVA,|Hplayer:%s|h[%s]|h was burnt to a crisp by lava in %s! They were a level %d %s,1
+51853,HARDCORE_CAUSEOFDEATH_FIRE,|Hplayer:%s|h[%s]|h was burnt to death by fire in %s! They were a level %d %s,1
 51854,SPELL_FAILED_CUSTOM_ERROR_873,This Delve is not available for testing. Check back later!,1
 51855,ITEM_BIND_TO_ACCOUNT_UNTIL_EQUIP,Binds to Account until equipped,1
 51856,WOW_LABS_PARTY_RESURRECTABLE_INDICATOR,Resurrectable,1
@@ -22356,11 +22361,11 @@ These restrictions can be removed at any time by talking to an in-game character
 51870,PLUNDERSTORM_INTERACT_REMINDER_TEXT,Interact,1
 51871,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_DISPLAY1,Only show guild deaths in chat,1
 51872,HARDCORE_ANNOUNCE_DEATH_ALL,All deaths,1
-51873,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_DISPLAY2,Announce all deaths on the realm,1
+51873,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_DISPLAY2,Announce all deaths,1
 51874,HARDCORE_ANNOUNCE_DEATH_ALERT,Hardcore death alerts,1
 51875,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY1,Never show a raid-style warning for any deaths,1
 51876,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY2,Only show raid-style warnings for guild member deaths,1
-51877,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY3,Show raid-style warnings for all deaths on the realm,1
+51877,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY3,Show raid-style warnings for all deaths,1
 51878,SPELL_FAILED_CUSTOM_ERROR_1026,You cannot swap spells on cooldown while in combat.,1
 51880,TRACKER_ALL_OBJECTIVES,All Objectives,1
 51881,GROUPMANAGER_GROUND_MARKER,Ground,1
@@ -23378,7 +23383,7 @@ Items from the event have been removed.
 53449,SOCIAL_DISCORD_CONNECT_SUCCESS_MESSAGE,Discord Account Connected,1
 53450,SOCIAL_DISCORD_CONNECT_FAIL_MESSAGE,Discord Connection Failed,1
 53453,SOCIAL_ENABLE_DISCORD_FUNCTIONALITY,Enable Discord %s Functionality,1
-53454,OPTION_TOOLTIP_SOCIAL_ENABLE_DISCORD_FUNCTIONALITY,<Tooltip NYI>,1
+53454,OPTION_TOOLTIP_SOCIAL_ENABLE_DISCORD_FUNCTIONALITY,Link your Discord account to allow sharing of guild chat and status sharing.,1
 53455,SOCIAL_DISCORD_DISCONNECT,Disconnect,1
 53456,SOCIAL_DISCORD_SIGN_IN,Sign In,1
 53457,SOCIAL_DISCORD_STATUS_CONNECTED,Connected,1
@@ -26090,9 +26095,9 @@ Items from the event have been removed.
 58658,ERR_LEGACY_WIPE_ERROR_CLASS_POINTS,"Unlearning your ""Talented"" legacy perk would put you at a talent point deficit. You must unlearn your class talents first.",1
 58663,LIGHTING_MODE,Secondary Lighting,3
 58664,OPTION_TOOLTIP_LIGHTING_MODE,Controls the detail level of secondary lighting effects,3
-58665,LEGACY_TREE_FRAME_TITLE,Legacy Tree,1
+58665,LEGACY_TREE_FRAME_TITLE,Legacy Trees,1
 58666,LEGACY_CHALLENGE_FRAME_TITLE,Legacy Challenges,1
-58667,LEGACY_TRACK_FRAME_TITLE,Progress Track,1
+58667,LEGACY_TRACK_FRAME_TITLE,Legacy Rewards,1
 58668,HUD_EDIT_MODE_SETTING_STATUS_TACKING_BAR_SIZE,Width,1
 58672,VIDEO_OPTIONS_ADVANCEDLIGHT_DISABLED,Secondary lighting effects are disabled.,3
 58673,VIDEO_OPTIONS_ADVANCEDLIGHT_LOW,Low number of samples used from environment lights.,3
@@ -27282,7 +27287,7 @@ Items from the event have been removed.
 60207,PREFERRED_GUILD_DATACENTER_LOCALITY_LABEL,Preferred Guild Location,1
 60208,HOUSING_CONTROLS_BLUEPRINT_COLLECTION,My Blueprints,1
 60209,HCT_FLOW_CANCEL_LABEL,Cancel,2
-60210,HCT_FLOW_FINISH_BODY_TEXT,|cnHIGHLIGHT_FONT_COLOR:Are you sure you want this |rCharacter Transfer|cnHIGHLIGHT_FONT_COLOR:? You can't change your selection after this step.|r,2
+60210,HCT_FLOW_FINISH_BODY_TEXT,|cnHIGHLIGHT_FONT_COLOR:Are you sure you want this |rHardcore Character Transfer|cnHIGHLIGHT_FONT_COLOR:? You can't change your selection after this step.|r,2
 60211,HCT_FLOW_FINISH_LABEL,Accept,2
 60212,HCT_FLOW_SLECT_DESTINATION_RESULTS,Transfer Destination,2
 60213,HCT_DESTINATION_SUPER_DISTRICT_LABEL_COMPLETE,|cffffd200Ruleset:|r %s,3
@@ -27330,7 +27335,7 @@ Items from the event have been removed.
 60269,CR_HASTE_RANGED_TOOLTIP,Increases |cFFFFFFFFRanged|r attack speed by %.2f%%,1
 60274,SHARE_IN_CHAT,Share in Chat,1
 60275,FRAME_ACTION_OPEN_MAP,Standard Map,1
-60276,STAT_WARLOCK_HEALTH_PET_TOOLTIP,The maximum amount of |cFFFFFFFFDamage|r this pet can endure before dying\n\nIncreased by |cFFFFFFFFMaster's Stamina|r\n\n|cFFBCBCBCEvery 1 Stamina adds 2 Health|r,1
+60276,STAT_WARLOCK_HEALTH_PET_TOOLTIP,The maximum amount of |cFFFFFFFFDamage|r this pet can endure before dying\n\nIncreased by |cFFFFFFFFMaster's Stamina|r\n\n|cFFBCBCBCEvery 1 Stamina adds 2.5 Health|r,1
 60277,FRAME_ACTION_CHANGE_MAP,Change Map,1
 60278,MAP_PIN_SHARING_TOOLTIP_GAMEPAD,You can share this location with other players by inserting a link into chat.,1
 60279,MAP_PIN_TOGGLE_FOCUS,Toggle Focus on Marker,1
@@ -27479,5 +27484,61 @@ Items from the event have been removed.
 60532,CLASSIC_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT,Classic Turn/Strafe Keys,1
 60533,ENHANCED_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT,Enhanced Turn/Strafe Keys,1
 60535,UNDELETE_PVP_TEAMS_VIOLATION,You cannot have both a Horde and an Alliance character on the same PvP ruleset. You can't restore this character at this time.,2
+60590,CHARACTER_LINK_CLASS_LEVEL_TOOLTIP,Level %d %s,1
+60592,HUD_EDIT_MODE_GAMEPAD_INFO_HUD_LABEL,Gamepad Info HUD,1
+60595,PRESS,Press %s,3
+60596,ICON_SELECTION_GAMEPAD,Press %s to view in the list,1
+60597,FRAME_ACTION_VIEW_ICON_IN_LIST,View Icon in List,1
+60598,FRAME_ACTION_TOGGLE_OUTFIT_LOCK,Toggle Lock Appearance,1
+60599,BLIZZARD_STORE_VAS_ERROR_PVP_TEAMS_VIOLATION,- You cannot have both a Horde and an Alliance character on the same PvP ruleset.,3
+60647,ERR_PARTY_INVITE_INCOMPATIBLE_RULE_SET,You cannot invite players from a different ruleset.,3
+60648,SOCIAL_UI_FRIENDS_LIST_CHARACTER_RULE_SET_OR_SERVER_AND_LOCATION_FORMAT,%s || %s,3
 60658,INVITATION_XSHARD,%s invites you to a group.\n\n|TInterface\\DialogFrame\\UI-Dialog-Icon-AlertNew:0:0:0:-1|t Accepting this invitation may cause the world to refresh around you.,1
 60692,COD_DISABLED,Cash on Delivery is currently disabled.,1
+60718,CONTEXT_ACTION_LABEL_SHARE_BATTLE_TAG,Share BattleTag,3
+60720,CONTEXT_ACTION_LABEL_IGNORE_NEW_PLAYER,Add to list,3
+60721,SETTINGS_HEADER_STREAMING,Streaming Options,3
+60722,SETTING_STREAMER_MODE,Streamer Mode,3
+60723,DOCKED_CHAT_UNCHANGED,Keep Docked Chat Unchanged,3
+60724,SETTING_NAME_MASKING,Name Anonymization,3
+60725,SETTING_REAL_ID_NAMES,Real ID Names,3
+60726,SETTINGS_BATTLETAGS,BattleTags,3
+60727,SETTING_GROUP_MESSAGES,Group Messages,3
+60728,SETTING_WHISPERS,Whispers,3
+60729,KEYBIND_STREAMER_MODE,Toggle Streamer Mode,3
+60730,KEYBIND_NAME_MASKING,Toggle Name Anonymization,3
+60731,OPTION_TOOLTIP_STREAMER_MODE,Enables the selected privacy settings to protect personal information while streaming.,3
+60732,OPTION_TOOLTIP_DOCKED_CHAT_UNCHANGED,Excludes docked chat windows from privacy settings. Undocked chat windows remain protected.,3
+60733,OPTION_TOOLTIP_NAME_MASKING,"Replaces selected names, identifiers, and messages with asterisks to protect private information.",3
+60734,OPTION_TOOLTIP_REAL_ID_NAMES,"Shows only the first three characters of Real ID names, replacing the rest with asterisks in Chat and Social interfaces.",3
+60735,OPTION_TOOLTIP_BATTLETAGS,"Shows only the first three characters of BattleTags, replacing the rest with asterisks.",3
+60736,OPTION_TOOLTIP_GROUP_MESSAGES,Replaces the contents of group chat messages with asterisks.,3
+60737,OPTION_TOOLTIP_WHISPERS,Replaces the contents of incoming whispers and tells with asterisks.,3
+60738,STREAMER_MODE_KEYBINDINGS,Streamer Mode Keybindings,1
+60739,TOGGLE_STREAMER_MODE,Toggle Streamer Mode,1
+60740,TOGGLE_NAME_ANONYMIZATION,Toggle Name Anonymization,1
+60743,COPY_CHARACTER_CONFIRM_SHORT,Are you sure you want to copy %s?,2
+60754,STREAMER_HIDE_BATTLETAG,Hide BattleTag,1
+60757,STREAMER_SHOW_BATTLETAG,Show BattleTag,1
+60758,CONTEXT_ACTION_LABEL_SHOW_AVAILABLE,Show Available,1
+60759,CONTEXT_ACTION_LABEL_VIEW_APPEARANCE,View Appearance,1
+60762,CONTEX_ACTION_LABEL_AUCTION_HOUSE_REFRESH,Refresh (%d),1
+60763,CONTEXT_ACTION_LABEL_BID_ON_AUCTION,Bid on auction,1
+60764,CONTEXT_ACTION_LABEL_BUYOUT_AUCTION,Buyout auction,1
+60781,SPELL_FAILED_CUSTOM_ERROR_6017,You cannot do that while in a party or raid group.,1
+60783,AUCTION_HOUSE_ITEM_PICKER_SELECT_ITEM,Select Item,1
+60784,AUCTION_HOUSE_ITEM_PICKER_NO_ITEMS,No auctionable items,1
+60786,ERR_AUCTION_NOT_AUCTIONABLE,That item cannot be auctioned.,1
+60787,ALWAYS_SHARPEN,Always Sharpen,3
+60788,OPTION_TOOLTIP_ALWAYS_SHARPEN,"Enables sharpening pass, even when upscaling is not used.",3
+60789,VRN_TEMP_DISABLE,Temporarily disabled due to unexpected issues. This feature will likely require a hotfix or patch before it will be re-enabled.,3
+60796,HARDCORE_LEGACY_REWARD_TRACK_TAB_TOOLTIP,Hardcore Legacy Rewards,1
+60797,HARDCORE_LEGACY_TRACK_FRAME_TITLE,Hardcore Legacy Rewards,1
+60798,HARDCORE_LEGACY_CHALLENGE_TAB_TOOLTIP,Hardcore Legacy Challenges,1
+60799,HARDCORE_LEGACY_CHALLENGE_FRAME_TITLE,Hardcore Legacy Challenges,1
+60800,HARDCORE_LEGACY_TREE_TAB_TOOLTIP,Hardcore Legacy Trees,1
+60801,HARDCORE_LEGACY_TREE_FRAME_TITLE,Hardcore Legacy Trees,1
+60802,HARDCORE_LEGACY_MICRO_BUTTON_LOCKED_TOOLTIP,This feature becomes available when your first hardcore character reaches level 10.,1
+60803,HARDCORE_LEGACY_BUTTON,Hardcore Legacy,1
+60804,RADIAL_LABEL_HARDCORE_LEGACY,Hardcore Legacy,1
+60818,BANK_SLOT_COST_LABEL,Bank Slot Cost:,1
