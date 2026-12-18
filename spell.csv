@@ -5350,7 +5350,7 @@ Conjured items disappear if logged out for more than 15 minutes.",
 10057,Rank 3,Restores $s1 mana.,
 10058,Rank 4,Restores $s1 mana.,
 10059,,"Creates a portal, teleporting group members that use it to Stormwind.",
-10060,,"Infuses the target with power, increasing their spell damage and healing done by $s2% for $d.",Spell damage and healing done increased by $s2%.
+10060,,"Infuses the Priest and their target with power, increasing their spell damage and healing done by $s2% for $d.",Spell damage and healing done increased by $s2%.
 10061,,,
 10072,,,Physical damage dealt is reduced by $s1.
 10073,,,
@@ -5924,7 +5924,7 @@ Immune to Physical damage."
 11165,,Reduces the cooldown of your Frost Nova spell by $/1000;s1 sec.,
 11170,,Increases the critical strike chance of all your spells against Frozen targets by $m1%.,
 11175,,Increases the duration of your Chill effects by $s1% and reduces the target's speed by an additional $s2%.,
-11180,,"Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times.",
+11180,,"Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
 11185,,Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by $m1% for $12484d.,
 11189,,"Increases the Armor and resistances granted by your Frost Armor and Ice Armor spells by $s1%, gives your Frost Ward a $s2% chance to negate the warded damage spell, and increases the amount absorbed by your Ice Barrier and Frost Ward by $s3%.",
 11190,,Increases the damage dealt by your Cone of Cold spell by $s1%.,
@@ -6571,7 +6571,7 @@ Time between attacks increased by $s2%."
 12289,,Gives your Hamstring ability a $m1% chance to immobilize the target for $23694d.,
 12290,Rank 1,Increases the critical strike chance of your Overpower ability by $s1%.,
 12292,,Your next $n melee attacks strike an additional nearby opponent.,Your next $n melee attacks strike an additional nearby opponent.
-12294,Rank 1,"A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",Healing effects reduced by $s1%.
+12294,Rank 1,"A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",Healing effects reduced by $s1%.
 12295,,Tactical Mastery lets you retain up to an additional $s1 Rage when you change stances.,
 12296,,"Generates $m2 Rage every $m3 sec while in combat, and reduces Rage loss while out of combat by $s4%.",
 12297,,Increases your Defense Skill by $m1.,
@@ -6586,7 +6586,7 @@ Time between attacks increased by $s2%."
 12311,,Gives your Shield Bash ability a $m1% chance to Silence the target for $18498d.,
 12312,,Reduces the cooldown of your Shield Wall ability by ${$m1/-60000}.1 min.,
 12313,,Reduces the cooldown of your Disarm ability by $/1000;s1 secs.,
-12317,,Gives you a $h% chance to deal $m1% increased Physical damage for $12880d after being the victim of any damaging attack.,
+12317,,"Gives you a $m2% chance to deal $m1% increased Physical damage after being the victim of any damaging attack, and a $h% chance to deal $m3% increased Physical damage after being the victim of a Critical Strike. Lasts $12880d.",
 12318,Rank 1,Increases the melee attack power bonus of your Battle Shout by $s1%.,
 12319,,Increases your melee attack speed by $m1% for your next $12966n swings after dealing a melee critical strike.,
 12320,,Improves your chance to get a critical strike with melee attacks by $s1%.,
@@ -8166,7 +8166,7 @@ Attack speed increased by $s2%."
 15366,,"Increases chance for a melee, ranged, or spell critical by $s1% and all attributes by $s2 for $d.","Increases chance for a melee, ranged, or spell critical by $s1% and all attributes by $s2. No effect while in a raid instance."
 15367,,+$s1 Armor.,
 15388,,,
-15389,,Permanently adds 100 hit points to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.,
+15389,,Permanently adds 150 hit points to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.,
 15390,,,
 15391,,Permanently adds 125 armor to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.,
 15392,,Reduces the cooldown of your Psychic Scream spell by $/1000;s1 sec.,
@@ -8715,7 +8715,7 @@ Health regeneration rate reduced by $s2%."
 16173,,Reduces the Mana cost of your totems and any spells that summon or move them by $m1%.,
 16176,,Increases your target's armor value by $m1% for $16177d after getting a critical effect from one of your healing spells.,
 16177,,Increases your armor value from items by $s1%.,Increases your armor value from items by $w1%.
-16178,,Increases the effectiveness of your healing spells by $m1%.,
+16178,,Increases the effectiveness of your healing spells by $m1% and reduces the cast time of Healing Wave and Chain Heal by ${$m3/-1000}.1 sec.,
 16179,,Reduces the Mana cost of your healing spells by $m1% and improves your chance to hit by $m2%.,
 16180,Rank 1,Improves your chance to hit by $s1%.,
 16181,,Gives your healing spells a $m1% chance to not lose casting time when you take damage.,
@@ -10623,7 +10623,7 @@ Movement speed reduced by $s2%."
 19194,,Gives the caster $s1 extra $lattack:attacks;.,
 19195,,,
 19196,,"Charges an enemy, inflicting $s3 damage to the target and any of its nearby allies, as well as knocking them all back.",
-19199,,Restores $s1 health and mana.,
+19199,,Restores $s1 health and $s2 mana.,
 19204,,Teaches you how to craft Devilsaur Gauntlets.,
 19213,,Teaches you how to craft an Onyxia Scale Cloak.,
 19223,,,
@@ -12174,9 +12174,9 @@ Nature damage inflicted every $t2 sec."
 21547,,,Deals $o1 damage over $d
 21548,,,
 21549,,Inflicts Fire damage to an enemy.,
-21551,Rank 2,"A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",Healing effects reduced by $s1%.
-21552,Rank 3,"A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",Healing effects reduced by $s1%.
-21553,Rank 4,"A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",Healing effects reduced by $s1%.
+21551,Rank 2,"A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",Healing effects reduced by $s1%.
+21552,Rank 3,"A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",Healing effects reduced by $s1%.
+21553,Rank 4,"A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",Healing effects reduced by $s1%.
 21554,,,
 21556,,,
 21559,,Deals $s1 Fire damage to all targets in a cone in front of the caster. Also causes 5% durability damage to the chest armor of your opponent.,
@@ -12403,7 +12403,7 @@ Time between attacks increased by $s3%."
 21952,,Poisons target for $s1 Nature damage every $t1 sec for $d.,$s1 Nature damage inflicted every $t1 sec.
 21953,,,
 21954,,Removes $m1 poison $leffect:effects;.,
-21955,,Restores $o1 health and mana over $d.,Restores $s1 health and mana every $t1 seconds.
+21955,,Restores $o1 health and $o2 mana over $d.,Restores $s1 health and $s2 mana every $t1 seconds.
 21956,,Absorbs $s1 Physical damage.  Lasts $d.,Absorbs $s1 Physical damage.
 21957,,Places all five of the Khans' gems in the Amulet of Spirits.,
 21958,,Reduces the hit chance of Stun and Fear effects against you by $s1%.,
@@ -21044,7 +21044,7 @@ Movement speed slowed by $s3%."
 426019,,Eat (at your own risk).,Granted a new kind of vision.
 426053,,,
 426062,,,
-426065,,Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within $437063d by ${$m1/-1000}.1 sec.,
+426065,,Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by ${$m1/-1000}.1 sec for $437063d.,
 426068,,,
 426069,,,
 426070,,,
@@ -22574,7 +22574,7 @@ $@spelldesc412096",
 437054,,Honor the archivists.,
 437055,,Honor the archivists.,
 437059,,Reduces the mana cost of your Seal spells by $s1.,
-437063,,Reduces the cast time of your next Holy Light spell by 1 sec.,Reduces the cast time of your next Holy Light spell by ${$w/1000}.1 sec.
+437063,,Reduces the cast time of your Holy Light spell.,Reduces the cast time of your Holy Light spell by ${$w/1000}.1 sec.
 437123,,A steady shot that causes $s2% ranged weapon damage.,
 437132,,,Increases Arcane and Nature damage taken by $s1%.
 437138,Rank 1,Brings a dead player back to life with $s1 health and $q1 mana. Cannot be cast when in combat.,
@@ -32389,9 +32389,9 @@ Taking hostile action will end this effect."
 1260041,,,
 1260167,,,
 1260168,,,
-1260189,Racial Passive,"Your spells and attacks have a $h% chance to drain Health from the target, up to $s1% of your maximum Health.",
-1260198,,Steals life from target enemy equal to $1260189s1% of your maximum Health.,
-1260201,Racial Passive,"Your spells and attacks have a $h% chance to drain Health from the target, up to $s1% of your maximum Health.",
+1260189,Racial Passive,"Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health.",
+1260198,,"Steals life from target enemy, dealing $1260189s1% and restoring ${$1260189s1*1.25}% of your maximum Health.",
+1260201,Racial Passive,"Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health.",
 1260248,,,
 1260270,,"Regenerate $o1% of your maximum Health over $d. Any movement, action, or damage taken will cancel the effect.",Regenerating $o1% of maximum Health over $d.
 1260282,,,
@@ -34959,7 +34959,7 @@ Fire damage taken is increased by $s2."
 1295683,,Summons and dismisses a rideable crane. This is a very fast mount.,$?j1g[Increases ground speed by $j1g%. ][]
 1295687,,"Deals $s1 Fire damage split between enemy targets within $a2 yds in front of the caster. Increases Infernal Slash damage taken to all targets affected by $s2%.
 ",Infernal Slash damage taken increased by $s2%.
-1295688,,Restores $s1 mana and health.,
+1295688,,Restores $s1 mana and $s2 health.,
 1295704,,Marks the target with Doom. Dispelling Mark of Doom causes it to detonate inflicting $1295713s1 Shadow damage to allies within $1295713A1 yds. If not dispelled the target is instantly killed.,"Marks the target for Doom, slaying them and allies within $1295713a1 yds after $d.  Removing Mark of Doom causes the curse to release its energy inflicting $1295713s1 Shadow damage to all players within $1295713A1 yds of the afflicted player."
 1295713,,$s1 Shadow damage inflicted to allies within $a1 yds.,
 1295719,,"Calls down a rain of hellfire for $D, dealing $1295722s1 Fire damage every $1295722t1 sec to enemies in the area.
@@ -36466,7 +36466,7 @@ Spell damage and healing increased by up to $s3."
 1306700,,Open a vial and place on the ground at a high vantage point.,
 1306734,,Combine $M2 Operative Insignias.,
 1306742,,,
-1306749,,,Black Value increased by $s1%.
+1306749,,,Block Value increased by $s1%.
 1306759,,Reduces ranged damage taken by $s1.,Ranged damage taken reduced by $s1.
 1306762,,,
 1306765,,Strike your ranged target with a Storm Shot for $s1 Nature damage.,
@@ -36999,7 +36999,7 @@ Targets that die while Devouring Plague is active spreads it, jumping to $s3 nea
 1310198,Rank 3,"Slams the opponent, causing weapon damage plus $s1.",
 1310199,Rank 4,"Slams the opponent, causing weapon damage plus $s1.",
 1310200,Rank 5,"Slams the opponent, causing weapon damage plus $s1.",
-1310222,,"A brutal attack that deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+1310222,,"A brutal attack that generates ${$s4/10} Rage and deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.",
 1310243,,Inflicts Physical damage to an enemy every $t1 sec. for $d.,Physical damage inflicted every $t1 sec.
 1310251,,,
 1310266,,,
@@ -38464,3 +38464,7 @@ Attack speed increased by $s2%."
 1335799,,,
 1335843,,+$s1 Attack Power.,
 1335846,,Increases damage and healing done by magical spells and effects by up to $s1.,
+1336299,,Charges an enemy and causes poison damage to all within 10 yards of the target.,$s2 Nature damage inflicted every $t2 sec.
+1336382,,Damage reduced by $s1%,
+1336677,,,
+1336678,,,
