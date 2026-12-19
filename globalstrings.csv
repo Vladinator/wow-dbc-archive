@@ -21611,8 +21611,8 @@ Failed to load, next attempt on restart.",3
 50403,EXPANSION_TRIAL_GAINED_LEVEL_TEXT,Level %d,1
 50404,EXPANSION_TRIAL_THANKS_TEXT_GAINED_BANKED_LEVEL,"You can't level past 60 during this trial, but any experience you earn will be banked.|n|nBuy Dragonflight to apply your banked XP and continue leveling to 70!",1
 50405,SPELL_FAILED_CUSTOM_ERROR_831,Requires a Djaradin Pillar Shard.,1
-50406,HARDCORE_WARNING,"|cffffffffDeath is permanent|r|n|n|cffffd200Hold, adventurer. The realm you are selecting is a HARDCORE realm. If you choose to play on this realm, character death is permanent.|r|n|n|cffffffffCustomer Support will not restore fallen hardcore characters for any reason.",2
-50407,HARDCORE_CHARACTER_CREATE_WARNING,"Welcome to WoW Forever Hardcore Realms. Any character that dies on a Hardcore realm can never resurrect on that realm for ANY reason. Customer Support cannot resurrect a dead Hardcore character.|n|nBy agreeing to play on these realms, you accept that your character's death is permanent for whatever reason. This includes disconnections, lag, server outages, gameplay bugs, or any other reason. Dying due to consensual PvP activity--such as a Duel to the Death or deliberately PvP flagging--is part of the game.|n|n",2
+50406,HARDCORE_WARNING,"|cffffffffDeath is permanent|r|n|n|cffffd200Hold, adventurer. The ruleset you are selecting is the HARDCORE ruleset. If you choose to play on this ruleset, character death is permanent.|r|n|n|cffffffffCustomer Support will not restore fallen hardcore characters for any reason.",2
+50407,HARDCORE_CHARACTER_CREATE_WARNING,"Welcome to the WoW Forever Hardcore Ruleset. Any character that dies on the Hardcore ruleset can never resurrect on that ruleset for ANY reason. Customer Support cannot resurrect a dead Hardcore character.|n|nBy agreeing to play on this ruleset, you accept that your character's death is permanent for whatever reason. This includes disconnections, lag, server outages, gameplay bugs, or any other reason. Dying due to consensual PvP activity--such as a Duel to the Death or deliberately PvP flagging--is part of the game.|n|n",2
 50408,TITLE_WARNING,Warning!,2
 50409,VISITABLE_URL58,https://support-api.battlenet.com.cn/auth/home/index,2
 50410,VISITABLE_URL59,https://support-api.battlenet.com.cn/auth/home/service,2
@@ -21882,7 +21882,7 @@ Are you sure you want to proceed?",1
 51322,RPE_UPGRADE_QUEST_CLEAR_CONFIRMATION,|cnHIGHLIGHT_FONT_COLOR:Would you like to clear your |rQuest Log|cnHIGHLIGHT_FONT_COLOR: \nfor a fresh start?|r,3
 51323,RPE_CLEAR_QUESTS,Clear Quests,3
 51324,RPE_KEEP_QUESTS,Keep Quests,3
-51325,HARDCORE_CHARACTER_CREATE_WARNING_TWO,"By agreeing to play on these realms, you agree to conduct yourself in a positive manner, not engage in harassment, hate speech, or bullying towards any other player or group. Azeroth is a dangerous place, but remember that this is a game that you are playing for fun. Be good to each other.|n|nBlizzard Entertainment reserves the right to take the most severe actions in response to deliberate negative behavior on these realms. Any players willfully and deliberately causing player death outside consensual PvP or disrupting the play environment will find their accounts subject to disciplinary action.|n|nPress ""I Agree"" to accept these conditions and continue.",2
+51325,HARDCORE_CHARACTER_CREATE_WARNING_TWO,"By agreeing to play on this ruleset, you agree to conduct yourself in a positive manner, not engage in harassment, hate speech, or bullying towards any other player or group. Azeroth is a dangerous place, but remember that this is a game that you are playing for fun. Be good to each other.|n|nBlizzard Entertainment reserves the right to take the most severe actions in response to deliberate negative behavior on this ruleset. Any players willfully and deliberately causing player death outside consensual PvP or disrupting the play environment will find their accounts subject to disciplinary action.|n|nPress ""I Agree"" to accept these conditions and continue.",2
 51326,CONFIRM_AZEROTHIANARCHIVES_PUBLICEVENT_CONTRIBUTION,This will consume your chosen resource. Continue?,1
 51327,PROFESSIONS_ORDER_FAILED_NO_CLAIMS,You have no remaining daily public orders and can only fill expiring orders at this time.,1
 51328,SPELL_FAILED_NO_HEARTH_WHILE_DIVINE_SHIELD,You cannot use Hearthstone during Divine Shield on Hardcore.,1
@@ -27515,8 +27515,8 @@ Items from the event have been removed.
 60736,OPTION_TOOLTIP_GROUP_MESSAGES,Replaces the contents of group chat messages with asterisks.,3
 60737,OPTION_TOOLTIP_WHISPERS,Replaces the contents of incoming whispers and tells with asterisks.,3
 60738,STREAMER_MODE_KEYBINDINGS,Streamer Mode Keybindings,1
-60739,TOGGLE_STREAMER_MODE,Toggle Streamer Mode,1
-60740,TOGGLE_NAME_ANONYMIZATION,Toggle Name Anonymization,1
+60739,BINDING_NAME_TOGGLESTREAMERMODE,Toggle Streamer Mode,1
+60740,BINDING_NAME_TOGGLESTREAMERNAMEMASKING,Toggle Name Anonymization,1
 60743,COPY_CHARACTER_CONFIRM_SHORT,Are you sure you want to copy %s?,2
 60754,STREAMER_HIDE_BATTLETAG,Hide BattleTag,1
 60757,STREAMER_SHOW_BATTLETAG,Show BattleTag,1
@@ -27542,3 +27542,14 @@ Items from the event have been removed.
 60803,HARDCORE_LEGACY_BUTTON,Hardcore Legacy,1
 60804,RADIAL_LABEL_HARDCORE_LEGACY,Hardcore Legacy,1
 60818,BANK_SLOT_COST_LABEL,Bank Slot Cost:,1
+60832,SLASH_STREAMING1,/streaming,1
+60833,SLASH_STREAMANON1,/streamanon,1
+60834,BLIZZARD_STORE_VAS_ERROR_FACTION_BALANCE,- This faction is currently unavailable on the destination ruleset due to population imbalance.,3
+60843,STREAMER_CHAT_UNCHANGED,Keep Chat Unchanged,3
+60844,OPTION_TOOLTIP_STREAMER_CHAT_UNCHANGED,Excludes chat windows from privacy settings.,3
+60857,LOC_TRANSFER_FLOW_FINISH_LABEL,Accept,2
+60858,LOC_TRANSFER_FLOW_CANCEL_LABEL,Cancel,2
+60859,LOC_TRANSFER_FLOW_FINISH_BODY_TEXT,|cnHIGHLIGHT_FONT_COLOR:Are you sure you want to |rUpdate Character Location|cnHIGHLIGHT_FONT_COLOR:? You can't change your selection after this step.|r,2
+60860,LOC_TRANSFER_FLOW_PITFALLS_TEXT,"Before updating your character's location, check the following:\n\n• Clear your mailbox\n• Resolve active auctions\n• Transfer leadership of your guild",2
+60864,AUCTION_HOUSE_BROWSE_FAVORITES_TIP_GAMEPAD,Tip: Press %s on items to favorite them. Favorite items appear immediately when you open the auction house.,1
+60873,BATTLE_NET_FRIEND_UPGRADE_PROMPT,You are currently friends with %s in another version of WoW. Would you like to upgrade your friendship to Battle.net?,3
