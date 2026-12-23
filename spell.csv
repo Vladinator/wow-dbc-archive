@@ -8473,7 +8473,7 @@ Stamina reduced by $s2."
 15819,,+$s1 Attack Power.,
 15820,,+$s1 Attack Power.,
 15821,,+$s1 Attack Power.,
-15822,,Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals 1200 health and 1200 mana.,Dreamless Sleep.
+15822,,Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana.,Dreamless Sleep.
 15823,,+$s1 Attack Power.,
 15824,,+$s1 Attack Power.,
 15825,,+$s1 Attack Power.,
@@ -8916,7 +8916,7 @@ Increases time between attacks by $s2%."
 16534,,,
 16536,,Inflicts $s1 Fire damage to an enemy and increases the Fire damage it takes by $s2 for $d.,Fire damage taken is increased by $s2.
 16537,,Cures $s1 poison $leffect:effects;.,
-16538,,Increases all damage you deal by $s1% while a shield is equipped.,
+16538,,Increases all Physical damage you deal by $s1% while a shield is equipped.,
 16548,,,
 16549,,Delivers a fatal wound for $s1 Physical damage. Deals $s2% increased damage to targets below $s3% health.,
 16550,Rank 1,Deals $s1 damage when you are the victim of a critical melee strike.,
@@ -14084,7 +14084,7 @@ Can only be used while swimming. Some combat actions may break this effect.",You
 24355,,Restores $s1% of your mana per second for $d.  Must remain seated while drinking.,Restores $s1% of your mana per second.
 24356,,,
 24357,,,
-24360,,Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals 2100 health and 2100 mana.,Dreamless Sleep.
+24360,,Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana.,Dreamless Sleep.
 24361,,Regenerate $s1 health every 5 sec for $d.,Regenerate $s1 health every 5 sec.
 24362,,Increased Fist Weapons +$s1.,
 24363,,Regenerate $s1 mana per 5 sec for $d.,Regenerate $s1 mana per 5 sec.
@@ -38466,5 +38466,15 @@ Attack speed increased by $s2%."
 1335846,,Increases damage and healing done by magical spells and effects by up to $s1.,
 1336299,,Charges an enemy and causes poison damage to all within 10 yards of the target.,$s2 Nature damage inflicted every $t2 sec.
 1336382,,Damage reduced by $s1%,
+1336600,,,
+1336640,,,
 1336677,,,
 1336678,,,
+1337177,Rank 1,Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.,$s2 Fire damage every $t2 seconds.
+1337178,Rank 2,Heal your target for $s1.,
+1337215,,Your next $n melee attacks generate ${$1329554s1/10/$1329554s2} additional Rage. Lasts $d.,Melee attacks grant ${$1329554s1/10/$1329554s2} additional Rage.
+1337225,,"When activated, increases your Physical damage done by $s1% and makes you immune to Fear effects, but increases all damage you take by $s3%. Lasts $d.",Increases physical damage by $12328w1%.  Reduces armor and all resistances by $12328w3%.  Immune to Fear effects.
+1337226,,"Blasts the target with energy, dealing Arcane damage. Each time you cast Arcane Blast, you gain $s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d.",Spell damage increased by $400573w1% of Intellect and mana cost of Arcane Blast increased by $400573w2%.
+1337371,,"Shoots poison at an enemy, inflicting Nature damage, then additional damage every $t2 sec. for $d.",Nature damage inflicted every $t2 sec.
+1337373,,"Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to $x1 targets, causing Nature damage to each.",
+1337374,,"Charges an enemy, knocking it back and inflicting normal damage plus $s3.",Stunned.
